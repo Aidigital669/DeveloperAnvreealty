@@ -51,7 +51,7 @@ export function ParallaxBandSection() {
       <section
         id="band"
         ref={bandRef}
-        className="relative h-screen overflow-hidden bg-[#1d1a1a]"
+        className="relative h-[100dvh] overflow-hidden bg-[#1d1a1a]"
         style={{ clipPath: "inset(0)" }}
       >
         {/* Fixed Parallax Backdrop */}
@@ -78,26 +78,29 @@ export function ParallaxBandSection() {
           className="absolute inset-0 bg-[#EDE3D8] pointer-events-none opacity-55"
         />
 
-        {/* Monumental Headline */}
-        <div className="absolute left-[6vw] bottom-[16vh] md:left-[calc(100*var(--u))] md:bottom-[calc(80*var(--u))] z-10">
-          <RevealLines
-            lines={["ANV REEALTY", "Built for Lasting Value"]}
-            className="font-editorial font-medium text-[max(38px,calc(84*var(--u)))] leading-[0.98] tracking-[-0.03em] uppercase text-[#F2EEE8]"
-          />
-        </div>
+        {/* Mobile stacked layout + Desktop positioned layout */}
+        <div className="absolute inset-x-[6vw] bottom-[7vh] flex flex-col gap-5 z-10 md:contents">
+          {/* Monumental Headline */}
+          <div className="md:absolute md:left-[calc(100*var(--u))] md:bottom-[calc(80*var(--u))] md:z-10">
+            <RevealLines
+              lines={["ANV REEALTY", "Built for Lasting Value"]}
+              className="font-editorial font-medium text-[clamp(32px,9vw,48px)] md:text-[max(38px,calc(84*var(--u)))] leading-[1.02] md:leading-[0.98] tracking-[-0.03em] uppercase text-[#F2EEE8]"
+            />
+          </div>
 
-        {/* Right Stat */}
-        <RevealFade
-          delay={0.15}
-          className="absolute left-[6vw] bottom-[7vh] md:left-auto md:right-[calc(100*var(--u))] md:bottom-[calc(86*var(--u))] md:text-right z-10 text-[#F2EEE8]"
-        >
-          <b className="block font-medium text-[26px] md:text-[calc(40*var(--u))] leading-none tabular-nums-clean">
-            Pune • Maharashtra
-          </b>
-          <span className="block mt-2 text-[10.5px] uppercase tracking-[0.26em] opacity-75">
-            Integrated Development &amp; Investment
-          </span>
-        </RevealFade>
+          {/* Right Stat */}
+          <RevealFade
+            delay={0.15}
+            className="md:absolute md:right-[calc(100*var(--u))] md:bottom-[calc(86*var(--u))] md:text-right md:z-10 text-[#F2EEE8]"
+          >
+            <b className="block font-medium text-[22px] sm:text-[26px] md:text-[calc(40*var(--u))] leading-none tabular-nums-clean">
+              Pune • Maharashtra
+            </b>
+            <span className="block mt-2 text-[10.5px] uppercase tracking-[0.26em] opacity-75">
+              Integrated Development &amp; Investment
+            </span>
+          </RevealFade>
+        </div>
       </section>
     </>
   );

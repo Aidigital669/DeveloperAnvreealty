@@ -22,6 +22,12 @@
   }
 }
 
+@media (max-width: 640px) {
+  :root {
+    --u: calc(100vw / 430);
+  }
+}
+
 @theme inline {
   --color-anv-dark: var(--anv-dark);
   --color-anv-dark-secondary: var(--anv-dark-secondary);
@@ -38,16 +44,31 @@ html {
   background-color: var(--anv-ivory);
   color: var(--anv-text);
   scroll-behavior: auto;
+  max-width: 100%;
   overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
   background-color: var(--anv-ivory);
   color: var(--anv-text);
   font-family: var(--font-manrope), system-ui, -apple-system, sans-serif;
+  max-width: 100%;
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+@media (max-width: 767px) {
+  body {
+    font-size: 15px;
+    line-height: 1.55;
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
 }
 
 /* Hero character blur & fadeup transitions */

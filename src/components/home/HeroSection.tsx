@@ -579,7 +579,7 @@ export function HeroSection() {
       ref={heroRef}
       className="relative h-[330vh] bg-[#EDE3D8] text-[#2A211B]"
     >
-      <div className="sticky top-0 h-screen overflow-hidden">
+      <div className="sticky top-0 h-[100dvh] overflow-hidden">
         {/* Media layer */}
         <div className="absolute inset-0">
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -626,14 +626,14 @@ export function HeroSection() {
         {/* Copy A (top-left on desktop, bottom on mobile) */}
         <div
           ref={copyARef}
-          className="absolute left-[6vw] right-[6vw] bottom-[9vh] md:right-auto md:bottom-auto md:left-[calc(100*var(--u))] md:top-[calc(310*var(--u))] md:w-[calc(580*var(--u))] z-20 pointer-events-none"
+          className="absolute left-[5vw] right-[5vw] bottom-[6vh] sm:left-[6vw] sm:right-[6vw] sm:bottom-[9vh] md:right-auto md:bottom-auto md:left-[calc(100*var(--u))] md:top-[calc(310*var(--u))] md:w-[calc(580*var(--u))] z-20 pointer-events-none"
         >
-          <p className="hero-fadeup text-[max(13px,calc(14.5*var(--u)))] leading-[1.62] text-[#77776E] max-w-[80vw] md:max-w-[calc(360*var(--u))] mb-5 md:mb-[calc(42*var(--u))]">
+          <p className="hero-fadeup text-[13px] sm:text-[14px] md:text-[max(13px,calc(14.5*var(--u)))] leading-[1.6] text-[#77776E] max-w-full sm:max-w-[80vw] md:max-w-[calc(360*var(--u))] mb-4 sm:mb-5 md:mb-[calc(42*var(--u))]">
             An integrated real estate development and investment enterprise
             participating across development, strategic acquisitions, asset
             aggregation and project-specific investments.
           </p>
-          <h1 className="font-editorial font-normal text-[max(36px,calc(68*var(--u)))] leading-[1.06] tracking-[-0.02em]">
+          <h1 className="font-editorial font-normal text-[clamp(30px,8.5vw,42px)] md:text-[max(36px,calc(68*var(--u)))] leading-[1.06] tracking-[-0.02em]">
             <span className="hero-line block text-[#8B7F74] font-normal">
               {splitChars("Creating Assets.")}
             </span>
@@ -646,13 +646,13 @@ export function HeroSection() {
         {/* Copy B (shown on right as the developed commercial tower glides left) */}
         <div
           ref={copyBRef}
-          className="absolute left-[6vw] right-[6vw] bottom-[9vh] md:left-auto md:bottom-auto md:right-[calc(90*var(--u))] md:top-[calc(310*var(--u))] md:w-[calc(600*var(--u))] md:text-right z-20 pointer-events-none [&.on]:pointer-events-auto"
+          className="absolute left-[5vw] right-[5vw] bottom-[6vh] sm:left-[6vw] sm:right-[6vw] sm:bottom-[9vh] md:left-auto md:bottom-auto md:right-[calc(90*var(--u))] md:top-[calc(310*var(--u))] md:w-[calc(600*var(--u))] md:text-right z-20 pointer-events-none [&.on]:pointer-events-auto"
         >
-          <p className="hero-fadeup text-[max(13px,calc(14.5*var(--u)))] leading-[1.62] text-[#2A211B]/85 max-w-[80vw] md:max-w-[calc(360*var(--u))] md:ml-auto mb-5 md:mb-[calc(42*var(--u))]">
+          <p className="hero-fadeup text-[13px] sm:text-[14px] md:text-[max(13px,calc(14.5*var(--u)))] leading-[1.6] text-[#2A211B]/85 max-w-full sm:max-w-[80vw] md:max-w-[calc(360*var(--u))] md:ml-auto mb-4 sm:mb-5 md:mb-[calc(42*var(--u))]">
             Developers | Investors | Asset Aggregators | Strategic Real Estate
             Partners — Pune, Maharashtra, India.
           </p>
-          <h1 className="font-editorial font-normal text-[max(36px,calc(68*var(--u)))] leading-[1.06] tracking-[-0.02em]">
+          <h1 className="font-editorial font-normal text-[clamp(30px,8.5vw,42px)] md:text-[max(36px,calc(68*var(--u)))] leading-[1.06] tracking-[-0.02em]">
             <span className="hero-line block text-[#8B7F74] font-normal">
               {splitChars("— Building Wealth")}
             </span>
@@ -661,17 +661,17 @@ export function HeroSection() {
             </span>
           </h1>
 
-          <div className="hero-fadeup mt-7 md:mt-[calc(34*var(--u))] flex flex-wrap items-center md:justify-end gap-4 md:gap-[calc(22*var(--u))] text-[13px] md:text-[calc(13.5*var(--u))]">
+          <div className="hero-fadeup mt-5 sm:mt-7 md:mt-[calc(34*var(--u))] flex flex-wrap items-center md:justify-end gap-3 sm:gap-4 md:gap-[calc(22*var(--u))] text-[13px] md:text-[calc(13.5*var(--u))]">
             <Link
               href="#capabilities"
-              className="inline-flex items-center gap-2 px-6 py-3 md:px-[calc(24*var(--u))] md:py-[calc(13*var(--u))] rounded-full bg-[#17211E] text-[#EDE3D8] font-medium hover:bg-[#26332E] transition-colors"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 md:px-[calc(24*var(--u))] md:py-[calc(13*var(--u))] rounded-full bg-[#17211E] text-[#EDE3D8] font-medium hover:bg-[#26332E] transition-colors"
             >
               Explore Our Capabilities
               <ArrowRight className="w-4 h-4" />
             </Link>
             <Link
               href="#investor-corridor"
-              className="inline-flex items-center gap-1.5 text-[#2A211B] hover:text-[#B9974F] font-medium transition-colors"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 py-1.5 text-[#2A211B] hover:text-[#B9974F] font-medium transition-colors"
             >
               Discover Investor Corridor
               <ArrowUpRight className="w-4 h-4" />

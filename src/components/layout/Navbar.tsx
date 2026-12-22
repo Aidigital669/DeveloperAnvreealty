@@ -76,7 +76,7 @@ export function Navbar() {
             width={180}
             height={58}
             priority
-            className="h-10 xl:h-11 w-auto object-contain"
+            className="h-9 sm:h-10 xl:h-11 w-auto object-contain"
           />
         </Link>
 
@@ -175,7 +175,7 @@ export function Navbar() {
 
       {/* Mobile Drawer */}
       {mobileOpen && (
-        <div className="lg:hidden bg-[#17211E] border-t border-[#D8D2C6]/15 max-h-[82vh] overflow-y-auto">
+        <div className="lg:hidden absolute top-[72px] left-0 right-0 bg-[#17211E] border-t border-[#D8D2C6]/15 max-h-[calc(100dvh-72px)] overflow-y-auto shadow-2xl">
           <div className="px-6 py-6 flex flex-col gap-1">
             {NAV_LINKS.map((item) => (
               <div key={item.label} className="border-b border-[#D8D2C6]/10 py-2">

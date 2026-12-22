@@ -102,7 +102,7 @@ export function LifecycleSection() {
       className="bg-[#17211E] text-[#F5F2EA] border-t border-[#F2EEE8]/10"
     >
       {/* Intro Row */}
-      <div className="max-w-[1440px] mx-auto px-6 lg:px-12 pt-28 pb-10 flex flex-col lg:flex-row lg:items-end justify-between gap-8">
+      <div className="max-w-[1440px] mx-auto px-5 sm:px-6 lg:px-12 pt-16 pb-6 lg:pt-28 lg:pb-10 flex flex-col lg:flex-row lg:items-end justify-between gap-6 lg:gap-8">
         <div>
           <p className="text-xs uppercase tracking-[0.24em] text-[#B9974F] mb-4">
             Integrated Operating Model
@@ -127,7 +127,7 @@ export function LifecycleSection() {
       </div>
 
       {/* 2-Column Sticky Clip-Path Wipe Grid */}
-      <div className="max-w-[1440px] mx-auto px-6 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-8 pb-24">
+      <div className="max-w-[1440px] mx-auto px-5 sm:px-6 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 pb-16 lg:pb-24">
         {/* Left: 5 Scrolling Stages */}
         <div className="lg:col-span-5 order-2 lg:order-1">
           {LIFECYCLE_STAGES.map((item, idx) => (
@@ -136,7 +136,7 @@ export function LifecycleSection() {
               ref={(el) => {
                 stageRefs.current[idx] = el;
               }}
-              className="min-h-[65vh] lg:min-h-[82vh] flex flex-col justify-center py-12 max-w-md"
+              className="min-h-0 py-8 lg:min-h-[82vh] lg:py-12 flex flex-col justify-center max-w-full lg:max-w-md border-b border-[#D8D2C6]/10 last:border-b-0 lg:border-b-0"
             >
               <div className="flex items-center gap-3 mb-5">
                 <span className="bg-[#B9974F] text-[#17211E] text-xs font-semibold px-2 py-1 rounded-[3px] tabular-nums-clean">
@@ -165,7 +165,7 @@ export function LifecycleSection() {
 
         {/* Right: Sticky Photo Card with Right-to-Left Clip-Path Wipe */}
         <div className="lg:col-span-7 order-1 lg:order-2">
-          <div className="sticky top-24 lg:top-[calc(50vh-min(30vh,19vw))] h-[36vh] lg:h-[min(60vh,38vw)] rounded-[14px] overflow-hidden border border-[#D8D2C6]/20 bg-[#15120F]">
+          <div className="sticky top-20 lg:top-[calc(50vh-min(30vh,19vw))] h-[30vh] sm:h-[36vh] lg:h-[min(60vh,38vw)] rounded-[14px] overflow-hidden border border-[#D8D2C6]/20 bg-[#15120F]">
             {wipeLayers.map((layer) => {
               const media = STAGE_IMAGES[layer.stageIdx] || STAGE_IMAGES[0];
               return (

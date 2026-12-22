@@ -171,7 +171,7 @@ export function PinnedGallerySection() {
       className="relative bg-[#15120F] text-[#F2EEE8] border-t border-[#F2EEE8]/10"
     >
       <div
-        className="sticky top-0 h-screen overflow-hidden"
+        className="sticky top-0 h-[100dvh] overflow-hidden"
         style={{ perspective: "1400px" }}
       >
         <div
@@ -191,9 +191,9 @@ export function PinnedGallerySection() {
                 ref={(el) => {
                   txtRefs.current[i] = el;
                 }}
-                className="absolute left-[7vw] top-[12vh] w-[86vw] md:left-[8vw] md:top-1/2 md:-translate-y-1/2 md:w-[27vw]"
+                className="absolute left-[5vw] right-[5vw] top-[84px] md:left-[8vw] md:right-auto md:top-1/2 md:-translate-y-1/2 md:w-[27vw]"
               >
-                <p className="text-[11px] uppercase tracking-[0.32em] text-[#F2EEE8]/60">
+                <p className="text-[10px] sm:text-[11px] uppercase tracking-[0.26em] md:tracking-[0.32em] text-[#F2EEE8]/60">
                   Project 0{i + 1} / 0{FEATURED_SLIDES.length} •{" "}
                   {project.category}
                 </p>
@@ -201,23 +201,23 @@ export function PinnedGallerySection() {
                   ref={(el) => {
                     titleRefs.current[i] = el;
                   }}
-                  className="font-editorial font-medium text-[max(32px,calc(58*var(--u)))] leading-[0.98] tracking-[-0.02em] uppercase mt-4 mb-6 text-white"
+                  className="font-editorial font-medium text-[clamp(24px,6.8vw,34px)] md:text-[max(32px,calc(58*var(--u)))] leading-[1.02] md:leading-[0.98] tracking-[-0.02em] uppercase mt-2 mb-3 md:mt-4 md:mb-6 text-white"
                 >
                   {project.name}
                 </h3>
-                <hr className="border-t border-[#F2EEE8]/18 mb-4" />
-                <p className="text-[11px] uppercase tracking-[0.28em] text-[#F2EEE8]/55">
+                <hr className="border-t border-[#F2EEE8]/18 mb-2.5 md:mb-4" />
+                <p className="text-[10px] sm:text-[11px] uppercase tracking-[0.24em] md:tracking-[0.28em] text-[#F2EEE8]/55">
                   Scale &amp; Status
                 </p>
-                <p className="text-2xl md:text-[calc(30*var(--u))] font-normal text-[#B9974F] tabular-nums-clean mt-2 mb-4">
+                <p className="text-lg sm:text-xl md:text-[calc(30*var(--u))] font-normal text-[#B9974F] tabular-nums-clean mt-1 mb-2 md:mt-2 md:mb-4">
                   {project.scale} • {project.status}
                 </p>
-                <p className="text-[13px] md:text-[calc(14*var(--u))] leading-[1.6] text-[#F2EEE8]/70 max-w-[340px]">
+                <p className="text-[13px] md:text-[calc(14*var(--u))] leading-[1.55] md:leading-[1.6] text-[#F2EEE8]/70 max-w-full md:max-w-[340px] line-clamp-3 md:line-clamp-none">
                   {project.summary}
                 </p>
                 <Link
                   href="/projects"
-                  className="inline-flex items-center gap-1.5 mt-7 text-[11px] uppercase tracking-[0.26em] text-[#F2EEE8] border-b border-[#F2EEE8]/40 pb-1 hover:border-[#B9974F] hover:text-[#B9974F] transition-colors"
+                  className="inline-flex items-center gap-1.5 mt-3.5 md:mt-7 text-[11px] uppercase tracking-[0.24em] md:tracking-[0.26em] text-[#F2EEE8] border-b border-[#F2EEE8]/40 pb-1 hover:border-[#B9974F] hover:text-[#B9974F] transition-colors"
                 >
                   View Portfolio
                   <ArrowUpRight className="w-3.5 h-3.5" />
@@ -229,7 +229,7 @@ export function PinnedGallerySection() {
                 ref={(el) => {
                   cardRefs.current[i] = el;
                 }}
-                className="absolute left-[7vw] w-[86vw] top-[68%] h-[36vh] md:left-[41vw] md:top-1/2 md:w-[44vw] md:h-[min(62vh,34vw)] rounded-[14px] overflow-hidden bg-[#222] shadow-[0_30px_80px_rgba(0,0,0,0.5)] border border-[#F2EEE8]/10"
+                className="absolute left-[5vw] w-[90vw] top-[76%] h-[28vh] sm:top-[74%] sm:h-[32vh] md:left-[41vw] md:top-1/2 md:w-[44vw] md:h-[min(62vh,34vw)] rounded-[14px] overflow-hidden bg-[#222] shadow-[0_30px_80px_rgba(0,0,0,0.5)] border border-[#F2EEE8]/10"
               >
                 <Image
                   src={project.imageUrl}
@@ -265,6 +265,33 @@ export function PinnedGallerySection() {
         >
           <ChevronRight className="w-6 h-6" />
         </button>
+
+        {/* Navigation Controls (Mobile) */}
+        <div className="flex md:hidden items-center justify-between absolute inset-x-[5vw] bottom-4 z-20">
+          <span className="text-[11px] uppercase tracking-[0.22em] text-[#F2EEE8]/65 tabular-nums-clean">
+            0{activeIdx + 1} / 0{FEATURED_SLIDES.length}
+          </span>
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={() => goToSlide(activeIdx - 1)}
+              disabled={activeIdx === 0}
+              aria-label="Previous project"
+              className="flex items-center justify-center w-9 h-9 rounded-full border border-[#F2EEE8]/25 bg-[#15120F]/80 text-[#F2EEE8] disabled:opacity-30"
+            >
+              <ChevronLeft className="w-4 h-4" />
+            </button>
+            <button
+              type="button"
+              onClick={() => goToSlide(activeIdx + 1)}
+              disabled={activeIdx === FEATURED_SLIDES.length - 1}
+              aria-label="Next project"
+              className="flex items-center justify-center w-9 h-9 rounded-full border border-[#F2EEE8]/25 bg-[#15120F]/80 text-[#F2EEE8] disabled:opacity-30"
+            >
+              <ChevronRight className="w-4 h-4" />
+            </button>
+          </div>
+        </div>
 
         {/* Bottom Progress Bar */}
         <div className="absolute inset-x-0 bottom-0 h-[2px] bg-[#F2EEE8]/10">
