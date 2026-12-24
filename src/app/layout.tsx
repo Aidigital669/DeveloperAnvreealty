@@ -4,6 +4,7 @@ import "./globals.css";
 import { SmoothScrollProvider } from "@/components/providers/SmoothScrollProvider";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
+import { LuxuryTickerRibbon } from "@/components/home/LuxuryTickerRibbon";
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
@@ -83,6 +84,7 @@ export default function RootLayout({
           <Navbar />
           <main className="flex-1 w-full overflow-x-clip">{children}</main>
           <Footer />
+          <LuxuryTickerRibbon />
         </SmoothScrollProvider>
       </body>
     </html>

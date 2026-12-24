@@ -6,7 +6,7 @@ import { ArrowUpRight, Phone, MapPin, Globe } from "lucide-react";
 export function Footer() {
   return (
     <footer className="bg-[#17211E] text-[#F5F2EA] border-t border-[#D8D2C6]/15">
-      <div className="max-w-[1440px] mx-auto px-6 lg:px-12 py-16 lg:py-20">
+      <div className="max-w-[1440px] mx-auto px-6 lg:px-12 pt-16 pb-24 lg:pt-20 lg:pb-24">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-14 border-b border-[#D8D2C6]/15">
           {/* Brand Column */}
           <div className="lg:col-span-4 space-y-5">
