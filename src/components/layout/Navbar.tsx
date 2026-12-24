@@ -67,7 +67,7 @@ export function Navbar() {
         {/* Brand Logo */}
         <Link
           href="/"
-          className="flex items-center shrink-0"
+          className="flex flex-col items-start shrink-0"
           aria-label="ANV REEALTY Home"
         >
           <Image
@@ -76,8 +76,11 @@ export function Navbar() {
             width={180}
             height={58}
             priority
-            className="h-9 sm:h-10 xl:h-11 w-auto object-contain"
+            className="h-8 sm:h-9 xl:h-10 w-auto object-contain"
           />
+          <span className="text-[7px] sm:text-[8px] uppercase tracking-[0.12em] text-[#D8D2C6]/85 leading-none mt-1 whitespace-nowrap">
+            INTEGRATED REAL ESTATE DEVELOPMENT, INVESTMENT
+          </span>
         </Link>
 
         {/* Desktop Navigation */}
