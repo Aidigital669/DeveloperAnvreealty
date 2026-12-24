@@ -110,28 +110,51 @@ export function BusinessVerticalsSection() {
   const active = BUSINESS_VERTICALS[activeIdx] || BUSINESS_VERTICALS[0];
 
   return (
-    <section className="relative py-24 lg:py-32 bg-[#F5F2EA] overflow-x-clip">
+    <section
+      id="capabilities"
+      className="relative py-16 sm:py-24 lg:py-32 bg-[#F5F2EA] overflow-x-clip"
+    >
       {showThree && <VerticalsThreeBackdrop />}
 
-      <div className="relative z-10 max-w-[1440px] mx-auto px-6 lg:px-12">
+      <div className="relative z-10 max-w-[1440px] mx-auto px-5 sm:px-6 lg:px-12">
         {/* Header Row */}
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14 border-b border-[#D8D2C6] pb-8">
-          <div className="max-w-2xl">
-            <p className="text-xs uppercase tracking-[0.24em] text-[#B9974F] mb-3">
-              Core Mandates
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 lg:mb-14 border-b border-[#D8D2C6] pb-8">
+          <div className="max-w-2xl space-y-4">
+            <p className="text-xs uppercase tracking-[0.24em] text-[#B9974F]">
+              Institutional Perspective • Core Mandates
             </p>
             <RevealLines
-              lines={["Our Business Verticals"]}
-              className="font-editorial text-4xl lg:text-5xl text-[#17211E] leading-[1.1]"
+              lines={[
+                "Beyond Conventional",
+                <span key="l2" className="text-[#77776E]">
+                  Real Estate Development
+                </span>,
+              ]}
+              className="font-editorial text-4xl lg:text-5xl text-[#17211E] leading-[1.08]"
             />
+            <p className="text-sm sm:text-base text-[#242824]/85 leading-relaxed max-w-xl">
+              ANV REEALTY participates across the complete real estate
+              lifecycle—from land acquisition and strategic investment to
+              development, construction governance, inventory aggregation, and
+              asset monetisation across our core business verticals.
+            </p>
           </div>
-          <Link
-            href="/business"
-            className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#17211E] hover:text-[#B9974F] transition-colors"
-          >
-            Explore All Business Verticals
-            <ArrowRight className="w-4 h-4" />
-          </Link>
+          <div className="flex flex-wrap items-center gap-6 shrink-0">
+            <Link
+              href="/about"
+              className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#77776E] hover:text-[#17211E] transition-colors"
+            >
+              About ANV REEALTY
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+            <Link
+              href="/business"
+              className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#17211E] hover:text-[#B9974F] transition-colors"
+            >
+              Explore All Business Verticals
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
         </div>
 
         {/* Editorial Split Showcase (Interactive Index + Animated Visual Frame) */}
@@ -232,7 +255,7 @@ export function BusinessVerticalsSection() {
 
           {/* Right: Sticky Editorial Architectural Visual Frame */}
           <div className="lg:col-span-6">
-            <div className="lg:sticky lg:top-28 relative h-[420px] sm:h-[520px] lg:h-[600px] w-full overflow-hidden bg-[#17211E] border border-[#D8D2C6] shadow-[0_30px_70px_-20px_rgba(23,33,30,0.28)]">
+            <div className="lg:sticky lg:top-28 relative h-[320px] sm:h-[440px] lg:h-[600px] w-full overflow-hidden bg-[#17211E] border border-[#D8D2C6] shadow-[0_30px_70px_-20px_rgba(23,33,30,0.28)]">
               <AnimatePresence mode="wait">
                 <motion.div
                   key={active.slug}

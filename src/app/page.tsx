@@ -14,7 +14,6 @@ import { BusinessVerticalsSection } from "@/components/home/BusinessVerticalsSec
 import { PinnedGallerySection } from "@/components/home/PinnedGallerySection";
 import { ParallaxBandSection } from "@/components/home/ParallaxBandSection";
 import { GlobalScrollChoreography } from "@/components/animations/GlobalScrollChoreography";
-import { RevealLines, RevealFade } from "@/components/ui/RevealText";
 import { InvestorEnquiryForm } from "@/components/forms/InvestorEnquiryForm";
 import { ContactEnquiryForm } from "@/components/forms/ContactEnquiryForm";
 import {
@@ -23,41 +22,6 @@ import {
   PARTNER_TYPES,
   VIRAJ_PROJECTS_CREDENTIALS,
 } from "@/lib/data";
-
-const INTRO_CAPABILITIES = [
-  {
-    title: "Development",
-    desc: "Residential, commercial, and mixed-use urban developments.",
-  },
-  {
-    title: "Strategic Investments",
-    desc: "Disciplined project equity and structured capital participation.",
-  },
-  {
-    title: "Asset Aggregation",
-    desc: "Bulk inventory and barter-linked property consolidation.",
-  },
-  {
-    title: "Land Transactions",
-    desc: "Land sourcing, title diligence, aggregation, and land banking.",
-  },
-  {
-    title: "Industrial Development",
-    desc: "Warehousing, logistics parks, and built-to-suit facilities.",
-  },
-  {
-    title: "Healthcare Real Estate",
-    desc: "Purpose-built hospital and diagnostic real estate assets.",
-  },
-  {
-    title: "Construction Management",
-    desc: "Engineering governance, contracting, and execution control.",
-  },
-  {
-    title: "Investor Corridor",
-    desc: "Structured project-specific co-investment opportunities.",
-  },
-];
 
 const INVESTMENT_MODELS = [
   {
@@ -99,85 +63,11 @@ export default function HomePage() {
       {/* SECTION 1 — HERO */}
       <HeroSection />
 
-      {/* SECTION 2 — COMPANY INTRODUCTION */}
-      <section
-        id="capabilities"
-        className="py-24 lg:py-32 bg-[#F5F2EA] text-[#242824]"
-      >
-        <div className="max-w-[1440px] mx-auto px-6 lg:px-12">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
-            <div data-anim="from-left" className="lg:col-span-5 space-y-6">
-              <p className="text-xs uppercase tracking-[0.24em] text-[#B9974F]">
-                Institutional Perspective
-              </p>
-              <RevealLines
-                lines={[
-                  "Beyond Conventional",
-                  <span key="l2" className="text-[#77776E]">
-                    Real Estate Development
-                  </span>,
-                ]}
-                className="font-editorial text-4xl lg:text-5xl text-[#17211E] leading-[1.08]"
-              />
-              <RevealFade delay={0.1}>
-                <p className="text-base text-[#242824]/85 leading-relaxed">
-                  ANV REEALTY participates across the complete real estate
-                  lifecycle—from land acquisition and strategic investment to
-                  development, construction governance, inventory aggregation, and
-                  asset monetisation.
-                </p>
-              </RevealFade>
-              <div
-                data-anim="image-reveal"
-                className="relative h-72 sm:h-80 w-full overflow-hidden border border-[#D8D2C6]"
-              >
-                <Image
-                  src="/images/about-architecture.jpg"
-                  alt="ANV REEALTY Architectural Atrium"
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 40vw"
-                  className="object-cover"
-                />
-              </div>
-              <Link
-                href="/about"
-                className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#17211E] hover:text-[#B9974F] transition-colors"
-              >
-                About ANV REEALTY
-                <ArrowRight className="w-4 h-4" />
-              </Link>
-            </div>
-
-            <div
-              data-anim="stagger-grid"
-              className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-px bg-[#D8D2C6] border border-[#D8D2C6]"
-            >
-              {INTRO_CAPABILITIES.map((cap, idx) => (
-                <div
-                  key={cap.title}
-                  className="bg-[#F5F2EA] p-7 lg:p-8 hover:bg-white transition-colors"
-                >
-                  <span className="text-[11px] font-semibold tracking-[0.2em] text-[#B9974F] tabular-nums-clean">
-                    0{idx + 1}
-                  </span>
-                  <h3 className="font-editorial text-2xl text-[#17211E] mt-2 mb-2">
-                    {cap.title}
-                  </h3>
-                  <p className="text-sm text-[#77776E] leading-relaxed">
-                    {cap.desc}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* SECTION 2 — CAPABILITIES & BUSINESS VERTICALS */}
+      <BusinessVerticalsSection />
 
       {/* SECTION 3 — REAL ESTATE LIFECYCLE */}
       <LifecycleSection />
-
-      {/* SECTION 4 — OUR BUSINESS VERTICALS */}
-      <BusinessVerticalsSection />
 
       {/* SECTION 6 — STRATEGIC INVESTMENTS & ASSET AGGREGATION */}
       <section className="py-24 lg:py-32 bg-[#26332E] text-[#F5F2EA]">
