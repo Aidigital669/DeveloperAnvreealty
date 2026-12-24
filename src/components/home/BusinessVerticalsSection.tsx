@@ -139,29 +139,6 @@ export function BusinessVerticalsSection() {
               asset monetisation across our core business verticals.
             </p>
           </div>
-          <div className="flex flex-wrap items-center gap-6 shrink-0">
-            <Link
-              href="/about"
-              className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#77776E] hover:text-[#17211E] transition-colors"
-            >
-              About ANV REEALTY
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-            <Link
-              href="/business"
-              className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#17211E] hover:text-[#B9974F] transition-colors"
-            >
-              Explore All Business Verticals
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-            <Link
-              href="/partnerships"
-              className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#77776E] hover:text-[#17211E] transition-colors"
-            >
-              Strategic Partnerships
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-          </div>
         </div>
 
         {/* Editorial Split Showcase (Interactive Index + Animated Visual Frame) */}
