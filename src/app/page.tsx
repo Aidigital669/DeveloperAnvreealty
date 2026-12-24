@@ -9,6 +9,7 @@ import {
   ShieldCheck,
 } from "lucide-react";
 import { HeroSection } from "@/components/home/HeroSection";
+import { LuxuryTickerRibbon } from "@/components/home/LuxuryTickerRibbon";
 import { LifecycleSection } from "@/components/home/LifecycleSection";
 import { BusinessVerticalsSection } from "@/components/home/BusinessVerticalsSection";
 import { PinnedGallerySection } from "@/components/home/PinnedGallerySection";
@@ -61,6 +62,9 @@ export default function HomePage() {
       <GlobalScrollChoreography />
       {/* SECTION 1 — HERO */}
       <HeroSection />
+
+      {/* LUXURY TICKER RIBBON */}
+      <LuxuryTickerRibbon />
 
       {/* SECTION 2 — CAPABILITIES & BUSINESS VERTICALS */}
       <BusinessVerticalsSection />
