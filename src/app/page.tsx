@@ -7,7 +7,6 @@ import {
   MapPin,
   Phone,
   ShieldCheck,
-  Check,
 } from "lucide-react";
 import { HeroSection } from "@/components/home/HeroSection";
 import { LifecycleSection } from "@/components/home/LifecycleSection";
@@ -91,17 +90,6 @@ const INVESTMENT_MODELS = [
     title: "Completed Inventory",
     desc: "Acquisition of ready inventory for strategic resale, institutional rental yield, or long-term holding.",
   },
-];
-
-const WHY_ANV_ITEMS = [
-  "Diversified real estate exposure across residential, commercial, industrial, healthcare, and land",
-  "Early-stage opportunity identification across high-conviction Pune micro-markets",
-  "Strategic sourcing through direct developer, landowner, and contractor relationships",
-  "Active and passive participation models tailored to project requirements",
-  "Construction and project management exposure backed by deep execution pedigree",
-  "Flexible investment structures including equity, bulk inventory, and barter",
-  "Multiple potential monetisation strategies across retail sale, lease, and exit",
-  "Partnership-driven business approach grounded in institutional governance",
 ];
 
 export default function HomePage() {
@@ -239,139 +227,7 @@ export default function HomePage() {
       {/* PINNED 3D HORIZONTAL PROJECT GALLERY */}
       <PinnedGallerySection />
 
-      {/* SECTION 8 — INDUSTRIAL & LOGISTICS */}
-      <section className="py-24 lg:py-32 bg-[#17211E] text-[#F5F2EA]">
-        <div className="max-w-[1440px] mx-auto px-6 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          <div data-anim="from-left" className="lg:col-span-6 space-y-6">
-            <p className="text-xs uppercase tracking-[0.24em] text-[#B9974F]">
-              Industrial &amp; Logistics Infrastructure
-            </p>
-            <h2 className="font-editorial text-4xl lg:text-5xl text-white leading-[1.1]">
-              Developing Infrastructure for Industry and Growth
-            </h2>
-            <p className="text-sm lg:text-base text-[#D8D2C6]/85 leading-relaxed">
-              We develop and aggregate land for industrial parks, warehousing,
-              logistics hubs, factory buildings, and built-to-suit facilities
-              across key manufacturing corridors.
-            </p>
-            <div className="grid grid-cols-2 gap-3 pt-2 text-xs text-[#D8D2C6]">
-              {[
-                "Industrial Parks",
-                "Industrial Land Aggregation",
-                "Grade-A Warehousing",
-                "Logistics Parks",
-                "Factory Buildings",
-                "Built-to-Suit Facilities",
-              ].map((item) => (
-                <div key={item} className="flex items-center gap-2">
-                  <span className="w-1.5 h-1.5 bg-[#B9974F]" />
-                  <span>{item}</span>
-                </div>
-              ))}
-            </div>
-            <div className="border border-[#B9974F]/40 bg-[#26332E]/60 p-5">
-              <p className="text-[11px] uppercase tracking-[0.16em] text-[#B9974F]">
-                Featured Association • Talegaon
-              </p>
-              <p className="mt-1 text-sm text-white font-medium">
-                40-Acre Industrial &amp; Logistics Park — Talegaon, Pune
-              </p>
-              <p className="mt-1 text-xs text-[#D8D2C6]/75">
-                Ongoing association mandate (current status subject to formal
-                confirmation).
-              </p>
-            </div>
-            <Link
-              href="/industrial-logistics"
-              className="inline-flex items-center gap-2 px-6 py-3.5 bg-[#B9974F] text-[#17211E] text-xs font-semibold uppercase tracking-[0.14em] hover:bg-[#cbb06e]"
-            >
-              Explore Industrial &amp; Logistics
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-          </div>
-
-          <div
-            data-anim="image-reveal"
-            className="lg:col-span-6 relative h-96 lg:h-[520px] border border-[#D8D2C6]/20 overflow-hidden"
-          >
-            <Image
-              src="/images/project-industrial.jpg"
-              alt="Industrial and Logistics Park Infrastructure"
-              fill
-              sizes="(max-width: 1024px) 100vw, 50vw"
-              className="object-cover"
-            />
-          </div>
-        </div>
-      </section>
-
-      {/* SECTION 9 — HEALTHCARE REAL ESTATE */}
-      <section className="py-24 lg:py-32 bg-white border-b border-[#D8D2C6]">
-        <div className="max-w-[1440px] mx-auto px-6 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          <div
-            data-anim="image-reveal"
-            className="lg:col-span-6 relative h-96 lg:h-[500px] border border-[#D8D2C6] overflow-hidden order-2 lg:order-1"
-          >
-            <Image
-              src="/images/project-healthcare.jpg"
-              alt="Healthcare Real Estate Infrastructure"
-              fill
-              sizes="(max-width: 1024px) 100vw, 50vw"
-              className="object-cover"
-            />
-          </div>
-
-          <div
-            data-anim="from-right"
-            className="lg:col-span-6 space-y-6 order-1 lg:order-2"
-          >
-            <p className="text-xs uppercase tracking-[0.24em] text-[#B9974F]">
-              Specialised Social Infrastructure
-            </p>
-            <h2 className="font-editorial text-4xl lg:text-5xl text-[#17211E] leading-[1.1]">
-              Creating Spaces for Healthcare Infrastructure
-            </h2>
-            <p className="text-sm lg:text-base text-[#77776E] leading-relaxed">
-              ANV REEALTY structures and develops purpose-built healthcare
-              premises—enabling medical operators to expand clinical capacity
-              without locking up operational capital in land and construction.
-            </p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-[#242824]">
-              {[
-                "Hospital Development",
-                "Multispeciality Hospital Buildings",
-                "Medical Centres",
-                "Diagnostic Facilities",
-                "Healthcare Premises on Lease",
-                "Built-to-Suit Hospital Infrastructure",
-              ].map((item) => (
-                <div
-                  key={item}
-                  className="flex items-center gap-2.5 border-b border-[#D8D2C6]/60 pb-2"
-                >
-                  <Check className="w-4 h-4 text-[#B9974F] shrink-0" />
-                  <span>{item}</span>
-                </div>
-              ))}
-            </div>
-            <div className="p-4 bg-[#F5F2EA] border-l-2 border-[#B9974F] text-xs text-[#242824]/85 leading-relaxed">
-              <strong>Role Clarity:</strong> ANV REEALTY&apos;s mandate concerns
-              real estate development, structuring, and investment. All clinical
-              and medical operations are undertaken independently by
-              appropriately qualified healthcare operators.
-            </div>
-            <Link
-              href="/healthcare-real-estate"
-              className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#17211E] hover:text-[#B9974F]"
-            >
-              Explore Healthcare Real Estate
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      {/* SECTION 10 — STRATEGIC ASSOCIATION WITH VIRAJ PROJECTS */}
+      {/* STRATEGIC ASSOCIATION WITH VIRAJ PROJECTS */}
       <section className="py-24 lg:py-32 bg-[#F5F2EA]">
         <div className="max-w-[1440px] mx-auto px-6 lg:px-12">
           <div className="border border-[#D8D2C6] bg-white p-8 lg:p-14">
@@ -469,51 +325,6 @@ export default function HomePage() {
                 estate development and investment opportunities through
                 project-specific participation models alongside ANV REEALTY.
               </p>
-
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4">
-                <div>
-                  <h3 className="text-xs uppercase tracking-[0.16em] text-[#B9974F] mb-3">
-                    Investment Categories
-                  </h3>
-                  <ul className="space-y-1.5 text-xs text-[#D8D2C6]/85">
-                    {[
-                      "Project Equity Participation",
-                      "Bulk Inventory Co-Investment",
-                      "Land Investment & Aggregation",
-                      "Plotting Project Investments",
-                      "Industrial & Logistics Investments",
-                      "Healthcare Real Estate Investments",
-                      "Redevelopment Investments",
-                    ].map((item) => (
-                      <li key={item} className="flex items-center gap-2">
-                        <span className="w-1 h-1 bg-[#B9974F]" />
-                        {item}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                <div>
-                  <h3 className="text-xs uppercase tracking-[0.16em] text-[#B9974F] mb-3">
-                    Participation Formats
-                  </h3>
-                  <ul className="space-y-1.5 text-xs text-[#D8D2C6]/85">
-                    {[
-                      "Project Equity",
-                      "Inventory Co-Acquisition",
-                      "Land Co-Investment",
-                      "Joint Development",
-                      "Rental Asset Acquisition",
-                      "Barter-Linked Investments",
-                      "Project-Specific SPV Arrangements",
-                    ].map((item) => (
-                      <li key={item} className="flex items-center gap-2">
-                        <span className="w-1 h-1 bg-[#B9974F]" />
-                        {item}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
             </div>
 
             {/* Investor Enquiry Form Card */}
@@ -641,42 +452,6 @@ export default function HomePage() {
                   Partner With Us
                   <ArrowUpRight className="w-4 h-4" />
                 </Link>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* SECTION 13 — WHY ANV REEALTY */}
-      <section className="py-24 lg:py-32 bg-white border-y border-[#D8D2C6]">
-        <div className="max-w-[1440px] mx-auto px-6 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-          <div data-anim="from-left" className="lg:col-span-5 space-y-5">
-            <p className="text-xs uppercase tracking-[0.24em] text-[#B9974F]">
-              The ANV Advantage
-            </p>
-            <h2 className="font-editorial text-4xl lg:text-5xl text-[#17211E] leading-[1.1]">
-              Why Institutional &amp; Strategic Partners Choose ANV REEALTY
-            </h2>
-            <p className="text-sm lg:text-base text-[#77776E] leading-relaxed">
-              Our integrated structure bridges the gap between physical
-              construction execution and disciplined real estate capital
-              allocation.
-            </p>
-          </div>
-
-          <div
-            data-anim="stagger-grid"
-            className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5"
-          >
-            {WHY_ANV_ITEMS.map((item, idx) => (
-              <div
-                key={idx}
-                className="border border-[#D8D2C6] bg-[#F5F2EA]/60 p-6 flex items-start gap-4"
-              >
-                <span className="font-editorial text-2xl text-[#B9974F] leading-none tabular-nums-clean">
-                  0{idx + 1}
-                </span>
-                <p className="text-sm text-[#242824] leading-relaxed">{item}</p>
               </div>
             ))}
           </div>
