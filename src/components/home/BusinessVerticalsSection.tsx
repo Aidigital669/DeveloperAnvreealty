@@ -154,6 +154,13 @@ export function BusinessVerticalsSection() {
               Explore All Business Verticals
               <ArrowRight className="w-4 h-4" />
             </Link>
+            <Link
+              href="/partnerships"
+              className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#77776E] hover:text-[#17211E] transition-colors"
+            >
+              Strategic Partnerships
+              <ArrowRight className="w-4 h-4" />
+            </Link>
           </div>
         </div>
 

@@ -19,7 +19,6 @@ import { ContactEnquiryForm } from "@/components/forms/ContactEnquiryForm";
 import {
   COMPANY_INFO,
   INVESTOR_CORRIDOR_JOURNEY,
-  PARTNER_TYPES,
   VIRAJ_PROJECTS_CREDENTIALS,
 } from "@/lib/data";
 
@@ -288,62 +287,6 @@ export default function HomePage() {
               project-specific, privately structured, and subject to formal due
               diligence, applicable regulatory frameworks, and legal review.
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* SECTION 12 — PARTNERSHIP OPPORTUNITIES */}
-      <section className="py-24 lg:py-32 bg-[#F5F2EA]">
-        <div className="max-w-[1440px] mx-auto px-6 lg:px-12">
-          <div
-            data-anim="from-up"
-            className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14"
-          >
-            <div className="max-w-2xl">
-              <p className="text-xs uppercase tracking-[0.24em] text-[#B9974F] mb-3">
-                Ecosystem Collaboration
-              </p>
-              <h2 className="font-editorial text-4xl lg:text-5xl text-[#17211E] leading-[1.1]">
-                Building Strategic Relationships Across Real Estate
-              </h2>
-            </div>
-            <Link
-              href="/partnerships"
-              className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#17211E] hover:text-[#B9974F]"
-            >
-              Visit Partnerships Desk
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-          </div>
-
-          <div
-            data-anim="stagger-grid"
-            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
-          >
-            {PARTNER_TYPES.map((partner) => (
-              <div
-                key={partner.title}
-                className="border border-[#D8D2C6] bg-white p-7 flex flex-col justify-between hover:border-[#17211E] transition-colors"
-              >
-                <div>
-                  <h3 className="font-editorial text-2xl text-[#17211E] mb-3">
-                    {partner.title}
-                  </h3>
-                  <p className="text-sm text-[#77776E] leading-relaxed mb-6">
-                    {partner.description}
-                  </p>
-                </div>
-                <Link
-                  href={`/partnerships?type=${encodeURIComponent(
-                    partner.enquiryType
-                  )}`}
-                  className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-[#17211E] hover:text-[#B9974F]"
-                >
-                  Partner With Us
-                  <ArrowUpRight className="w-4 h-4" />
-                </Link>
-              </div>
-            ))}
           </div>
         </div>
       </section>
