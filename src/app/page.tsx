@@ -2,12 +2,12 @@ import Link from "next/link";
 import {
   ArrowRight,
   Building2,
-  Check,
   MapPin,
   Phone,
   ShieldCheck,
 } from "lucide-react";
 import { HeroSection } from "@/components/home/HeroSection";
+import { InvestmentSection } from "@/components/home/InvestmentSection";
 import { LifecycleSection } from "@/components/home/LifecycleSection";
 import { BusinessVerticalsSection } from "@/components/home/BusinessVerticalsSection";
 import { PinnedGallerySection } from "@/components/home/PinnedGallerySection";
@@ -21,55 +21,6 @@ import {
   VIRAJ_PROJECTS_CREDENTIALS,
 } from "@/lib/data";
 
-const INVESTMENT_MODELS = [
-  {
-    code: "A",
-    title: "Project Equity Participation",
-    desc: "Investments in selected ongoing and upcoming developments alongside aligned development teams.",
-  },
-  {
-    code: "B",
-    title: "Bulk Inventory Acquisition",
-    desc: "Negotiated wholesale acquisition of multiple residential or commercial units at attractive entry terms.",
-  },
-  {
-    code: "C",
-    title: "Early-Stage Participation",
-    desc: "Participation at land acquisition, conceptualisation, pre-launch and construction stages, subject to applicable regulations.",
-  },
-  {
-    code: "D",
-    title: "Land Investment",
-    desc: "Strategic land acquisition, contiguous aggregation, land banking, and structured divestment.",
-  },
-  {
-    code: "E",
-    title: "Barter-Based Acquisitions",
-    desc: "Property inventory acquired against agreed construction services, project execution, or building materials.",
-  },
-  {
-    code: "F",
-    title: "Completed Inventory",
-    desc: "Acquisition of ready inventory for strategic resale, institutional rental yield, or long-term holding.",
-  },
-];
-
-const WHY_INVEST_IN_OUR_PROPERTY = [
-  "Verified title diligence and legal transparency across high-conviction Pune, Mumbai & Dubai corridors",
-  "Early-stage and wholesale bulk entry pricing below standard retail market benchmarks",
-  "Execution confidence backed by Viraj Projects' 30+ year civil and infrastructure pedigree",
-  "Diversified asset exposure across residential, Grade-A commercial, industrial, healthcare, and land",
-  "Structured exit flexibility across retail resale, institutional leasing, or project-level monetisation",
-];
-
-const WHY_WE_INVEST = [
-  "Disciplined land economics, feasibility underwriting, and micro-market demand conviction",
-  "Direct developer, landowner, and contractor relationships enabling off-market deal sourcing",
-  "Capital efficiency through barter-linked construction services and bulk inventory aggregation",
-  "End-to-end execution control from land assembly and approvals through delivery",
-  "Aligned balance-sheet participation—investing alongside our co-investors and partners",
-];
-
 export default function HomePage() {
   return (
     <>
@@ -78,99 +29,7 @@ export default function HomePage() {
       <HeroSection />
 
       {/* SECTION 2 — INVESTMENT FIRST: WHY INVEST & STRUCTURED MODELS */}
-      <section
-        id="investment"
-        className="py-16 sm:py-24 lg:py-32 bg-[#26332E] text-[#F5F2EA]"
-      >
-        <div className="max-w-[1440px] mx-auto px-5 sm:px-6 lg:px-12">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end mb-12 lg:mb-16">
-            <div data-anim="from-left" className="lg:col-span-7">
-              <p className="text-xs uppercase tracking-[0.24em] text-[#B9974F] mb-3">
-                Investment First • Capital &amp; Aggregation Strategy
-              </p>
-              <h2 className="font-editorial text-4xl lg:text-5xl text-white leading-[1.1]">
-                Strategic Capital. Attractive Entry. Real Estate Value.
-              </h2>
-            </div>
-            <div data-anim="from-right" className="lg:col-span-5">
-              <p className="text-sm text-[#D8D2C6]/85 leading-relaxed">
-                ANV REEALTY leads with disciplined capital allocation—combining
-                institutional underwriting with direct development and inventory
-                aggregation across six structured participation models.
-              </p>
-            </div>
-          </div>
-
-          {/* Why Invest in Our Property vs Why We Invest */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 mb-12 lg:mb-16">
-            <div
-              data-anim="from-left"
-              className="border border-[#B9974F]/40 bg-[#17211E] p-7 lg:p-9 space-y-5"
-            >
-              <div>
-                <p className="text-[11px] uppercase tracking-[0.2em] text-[#B9974F] mb-2">
-                  For Co-Investors &amp; Property Buyers
-                </p>
-                <h3 className="font-editorial text-2xl sm:text-3xl text-white">
-                  Why Invest in Our Properties
-                </h3>
-              </div>
-              <ul className="space-y-3 text-sm text-[#D8D2C6]/85">
-                {WHY_INVEST_IN_OUR_PROPERTY.map((point) => (
-                  <li key={point} className="flex items-start gap-3">
-                    <Check className="w-4 h-4 text-[#B9974F] shrink-0 mt-1" />
-                    <span className="leading-relaxed">{point}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <div
-              data-anim="from-right"
-              className="border border-[#D8D2C6]/20 bg-[#17211E]/75 p-7 lg:p-9 space-y-5"
-            >
-              <div>
-                <p className="text-[11px] uppercase tracking-[0.2em] text-[#B9974F] mb-2">
-                  Our Capital &amp; Underwriting Thesis
-                </p>
-                <h3 className="font-editorial text-2xl sm:text-3xl text-white">
-                  Why We Invest
-                </h3>
-              </div>
-              <ul className="space-y-3 text-sm text-[#D8D2C6]/85">
-                {WHY_WE_INVEST.map((point) => (
-                  <li key={point} className="flex items-start gap-3">
-                    <Check className="w-4 h-4 text-[#B9974F] shrink-0 mt-1" />
-                    <span className="leading-relaxed">{point}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-
-          <div
-            data-anim="stagger-grid"
-            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
-          >
-            {INVESTMENT_MODELS.map((model) => (
-              <div
-                key={model.code}
-                className="border border-[#D8D2C6]/20 bg-[#17211E]/75 p-7 lg:p-8"
-              >
-                <span className="inline-flex items-center justify-center w-8 h-8 border border-[#B9974F]/60 text-xs font-semibold text-[#B9974F] mb-5">
-                  {model.code}
-                </span>
-                <h3 className="font-editorial text-2xl text-white mb-3">
-                  {model.title}
-                </h3>
-                <p className="text-sm text-[#D8D2C6]/80 leading-relaxed">
-                  {model.desc}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <InvestmentSection />
 
       {/* SECTION 3 — ANV INVESTOR CORRIDOR */}
       <section
