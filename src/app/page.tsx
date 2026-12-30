@@ -1,9 +1,8 @@
-import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowRight,
-  ArrowUpRight,
   Building2,
+  Check,
   MapPin,
   Phone,
   ShieldCheck,
@@ -55,6 +54,22 @@ const INVESTMENT_MODELS = [
   },
 ];
 
+const WHY_INVEST_IN_OUR_PROPERTY = [
+  "Verified title diligence and legal transparency across high-conviction Pune, Mumbai & Dubai corridors",
+  "Early-stage and wholesale bulk entry pricing below standard retail market benchmarks",
+  "Execution confidence backed by Viraj Projects' 30+ year civil and infrastructure pedigree",
+  "Diversified asset exposure across residential, Grade-A commercial, industrial, healthcare, and land",
+  "Structured exit flexibility across retail resale, institutional leasing, or project-level monetisation",
+];
+
+const WHY_WE_INVEST = [
+  "Disciplined land economics, feasibility underwriting, and micro-market demand conviction",
+  "Direct developer, landowner, and contractor relationships enabling off-market deal sourcing",
+  "Capital efficiency through barter-linked construction services and bulk inventory aggregation",
+  "End-to-end execution control from land assembly and approvals through delivery",
+  "Aligned balance-sheet participation—investing alongside our co-investors and partners",
+];
+
 export default function HomePage() {
   return (
     <>
@@ -62,19 +77,16 @@ export default function HomePage() {
       {/* SECTION 1 — HERO */}
       <HeroSection />
 
-      {/* SECTION 2 — CAPABILITIES & BUSINESS VERTICALS */}
-      <BusinessVerticalsSection />
-
-      {/* SECTION 3 — REAL ESTATE LIFECYCLE */}
-      <LifecycleSection />
-
-      {/* SECTION 6 — STRATEGIC INVESTMENTS & ASSET AGGREGATION */}
-      <section className="py-24 lg:py-32 bg-[#26332E] text-[#F5F2EA]">
-        <div className="max-w-[1440px] mx-auto px-6 lg:px-12">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end mb-16">
+      {/* SECTION 2 — INVESTMENT FIRST: WHY INVEST & STRUCTURED MODELS */}
+      <section
+        id="investment"
+        className="py-16 sm:py-24 lg:py-32 bg-[#26332E] text-[#F5F2EA]"
+      >
+        <div className="max-w-[1440px] mx-auto px-5 sm:px-6 lg:px-12">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end mb-12 lg:mb-16">
             <div data-anim="from-left" className="lg:col-span-7">
               <p className="text-xs uppercase tracking-[0.24em] text-[#B9974F] mb-3">
-                Capital &amp; Aggregation Strategy
+                Investment First • Capital &amp; Aggregation Strategy
               </p>
               <h2 className="font-editorial text-4xl lg:text-5xl text-white leading-[1.1]">
                 Strategic Capital. Attractive Entry. Real Estate Value.
@@ -82,10 +94,57 @@ export default function HomePage() {
             </div>
             <div data-anim="from-right" className="lg:col-span-5">
               <p className="text-sm text-[#D8D2C6]/85 leading-relaxed">
-                ANV REEALTY combines direct development capabilities with
-                disciplined investment and inventory aggregation across six
-                structured participation models.
+                ANV REEALTY leads with disciplined capital allocation—combining
+                institutional underwriting with direct development and inventory
+                aggregation across six structured participation models.
               </p>
+            </div>
+          </div>
+
+          {/* Why Invest in Our Property vs Why We Invest */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 mb-12 lg:mb-16">
+            <div
+              data-anim="from-left"
+              className="border border-[#B9974F]/40 bg-[#17211E] p-7 lg:p-9 space-y-5"
+            >
+              <div>
+                <p className="text-[11px] uppercase tracking-[0.2em] text-[#B9974F] mb-2">
+                  For Co-Investors &amp; Property Buyers
+                </p>
+                <h3 className="font-editorial text-2xl sm:text-3xl text-white">
+                  Why Invest in Our Properties
+                </h3>
+              </div>
+              <ul className="space-y-3 text-sm text-[#D8D2C6]/85">
+                {WHY_INVEST_IN_OUR_PROPERTY.map((point) => (
+                  <li key={point} className="flex items-start gap-3">
+                    <Check className="w-4 h-4 text-[#B9974F] shrink-0 mt-1" />
+                    <span className="leading-relaxed">{point}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div
+              data-anim="from-right"
+              className="border border-[#D8D2C6]/20 bg-[#17211E]/75 p-7 lg:p-9 space-y-5"
+            >
+              <div>
+                <p className="text-[11px] uppercase tracking-[0.2em] text-[#B9974F] mb-2">
+                  Our Capital &amp; Underwriting Thesis
+                </p>
+                <h3 className="font-editorial text-2xl sm:text-3xl text-white">
+                  Why We Invest
+                </h3>
+              </div>
+              <ul className="space-y-3 text-sm text-[#D8D2C6]/85">
+                {WHY_WE_INVEST.map((point) => (
+                  <li key={point} className="flex items-start gap-3">
+                    <Check className="w-4 h-4 text-[#B9974F] shrink-0 mt-1" />
+                    <span className="leading-relaxed">{point}</span>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
 
@@ -113,90 +172,12 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* PINNED 3D HORIZONTAL PROJECT GALLERY */}
-      <PinnedGallerySection />
-
-      {/* STRATEGIC ASSOCIATION WITH VIRAJ PROJECTS */}
-      <section className="py-24 lg:py-32 bg-[#F5F2EA]">
-        <div className="max-w-[1440px] mx-auto px-6 lg:px-12">
-          <div className="border border-[#D8D2C6] bg-white p-8 lg:p-14">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
-              <div data-anim="from-left" className="lg:col-span-5 space-y-5">
-                <p className="text-xs uppercase tracking-[0.24em] text-[#B9974F]">
-                  {VIRAJ_PROJECTS_CREDENTIALS.subheading}
-                </p>
-                <h2 className="font-editorial text-4xl lg:text-5xl text-[#17211E] leading-[1.1]">
-                  {VIRAJ_PROJECTS_CREDENTIALS.heading}
-                </h2>
-                <p className="text-sm text-[#77776E] leading-relaxed">
-                  ANV REEALTY benefits from a management-level strategic
-                  association with <strong>Viraj Projects</strong>, bringing
-                  decades of civil contracting and large-scale execution insight
-                  into development underwriting.
-                </p>
-
-                <div className="grid grid-cols-2 gap-4 pt-3">
-                  <div className="border border-[#D8D2C6] p-4 bg-[#F5F2EA]">
-                    <p className="font-editorial text-3xl text-[#17211E] tabular-nums-clean">
-                      {VIRAJ_PROJECTS_CREDENTIALS.established}
-                    </p>
-                    <p className="text-[11px] uppercase tracking-[0.14em] text-[#77776E] mt-1">
-                      Viraj Projects Established
-                    </p>
-                  </div>
-                  <div className="border border-[#D8D2C6] p-4 bg-[#F5F2EA]">
-                    <p className="font-editorial text-3xl text-[#17211E] tabular-nums-clean">
-                      75+
-                    </p>
-                    <p className="text-[11px] uppercase tracking-[0.14em] text-[#77776E] mt-1">
-                      Projects Executed
-                    </p>
-                  </div>
-                </div>
-
-                <p className="text-xs text-[#77776E] leading-relaxed border-l-2 border-[#B9974F] pl-4">
-                  {VIRAJ_PROJECTS_CREDENTIALS.disclaimer}
-                </p>
-              </div>
-
-              <div data-anim="from-right" className="lg:col-span-7">
-                <p className="text-xs uppercase tracking-[0.18em] text-[#77776E] mb-4">
-                  Selected Examples from Viraj Projects&apos; Execution
-                  Portfolio
-                </p>
-                <div
-                  data-anim="stagger-grid"
-                  className="divide-y divide-[#D8D2C6] border-y border-[#D8D2C6]"
-                >
-                  {VIRAJ_PROJECTS_CREDENTIALS.selectedExamples.map((ex) => (
-                    <div
-                      key={ex.name}
-                      className="py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2"
-                    >
-                      <div>
-                        <p className="font-editorial text-xl text-[#17211E]">
-                          {ex.name}
-                        </p>
-                        <p className="text-xs text-[#77776E]">{ex.sector}</p>
-                      </div>
-                      <span className="text-xs uppercase tracking-[0.12em] text-[#17211E] bg-[#F5F2EA] px-3 py-1 border border-[#D8D2C6] self-start sm:self-center">
-                        {ex.location}
-                      </span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* SECTION 11 — ANV INVESTOR CORRIDOR */}
+      {/* SECTION 3 — ANV INVESTOR CORRIDOR */}
       <section
         id="investor-corridor"
-        className="py-24 lg:py-32 bg-[#17211E] text-[#F5F2EA]"
+        className="py-16 sm:py-24 lg:py-32 bg-[#17211E] text-[#F5F2EA]"
       >
-        <div className="max-w-[1440px] mx-auto px-6 lg:px-12">
+        <div className="max-w-[1440px] mx-auto px-5 sm:px-6 lg:px-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start mb-16">
             <div data-anim="from-left" className="lg:col-span-6 space-y-6">
               <p className="text-xs uppercase tracking-[0.24em] text-[#B9974F]">
@@ -286,6 +267,90 @@ export default function HomePage() {
               business-planning segments only. All participation models are
               project-specific, privately structured, and subject to formal due
               diligence, applicable regulatory frameworks, and legal review.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 4 — BUYER & PROPERTY VERTICALS */}
+      <BusinessVerticalsSection />
+
+      {/* SECTION 5 — FEATURED PROPERTIES & PORTFOLIO */}
+      <PinnedGallerySection />
+
+      {/* SECTION 6 — REAL ESTATE LIFECYCLE */}
+      <LifecycleSection />
+
+      {/* STRATEGIC ASSOCIATION WITH VIRAJ PROJECTS */}
+      <section className="py-24 lg:py-32 bg-[#F5F2EA]">
+        <div className="max-w-[1440px] mx-auto px-6 lg:px-12">
+          <div className="border border-[#D8D2C6] bg-white p-8 lg:p-14">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
+              <div data-anim="from-left" className="lg:col-span-5 space-y-5">
+                <p className="text-xs uppercase tracking-[0.24em] text-[#B9974F]">
+                  {VIRAJ_PROJECTS_CREDENTIALS.subheading}
+                </p>
+                <h2 className="font-editorial text-4xl lg:text-5xl text-[#17211E] leading-[1.1]">
+                  {VIRAJ_PROJECTS_CREDENTIALS.heading}
+                </h2>
+                <p className="text-sm text-[#77776E] leading-relaxed">
+                  ANV REEALTY benefits from a management-level strategic
+                  association with <strong>Viraj Projects</strong>, bringing
+                  decades of civil contracting and large-scale execution insight
+                  into development underwriting.
+                </p>
+
+                <div className="grid grid-cols-2 gap-4 pt-3">
+                  <div className="border border-[#D8D2C6] p-4 bg-[#F5F2EA]">
+                    <p className="font-editorial text-3xl text-[#17211E] tabular-nums-clean">
+                      {VIRAJ_PROJECTS_CREDENTIALS.established}
+                    </p>
+                    <p className="text-[11px] uppercase tracking-[0.14em] text-[#77776E] mt-1">
+                      Viraj Projects Established
+                    </p>
+                  </div>
+                  <div className="border border-[#D8D2C6] p-4 bg-[#F5F2EA]">
+                    <p className="font-editorial text-3xl text-[#17211E] tabular-nums-clean">
+                      75+
+                    </p>
+                    <p className="text-[11px] uppercase tracking-[0.14em] text-[#77776E] mt-1">
+                      Projects Executed
+                    </p>
+                  </div>
+                </div>
+
+                <p className="text-xs text-[#77776E] leading-relaxed border-l-2 border-[#B9974F] pl-4">
+                  {VIRAJ_PROJECTS_CREDENTIALS.disclaimer}
+                </p>
+              </div>
+
+              <div data-anim="from-right" className="lg:col-span-7">
+                <p className="text-xs uppercase tracking-[0.18em] text-[#77776E] mb-4">
+                  Selected Examples from Viraj Projects&apos; Execution
+                  Portfolio
+                </p>
+                <div
+                  data-anim="stagger-grid"
+                  className="divide-y divide-[#D8D2C6] border-y border-[#D8D2C6]"
+                >
+                  {VIRAJ_PROJECTS_CREDENTIALS.selectedExamples.map((ex) => (
+                    <div
+                      key={ex.name}
+                      className="py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2"
+                    >
+                      <div>
+                        <p className="font-editorial text-xl text-[#17211E]">
+                          {ex.name}
+                        </p>
+                        <p className="text-xs text-[#77776E]">{ex.sector}</p>
+                      </div>
+                      <span className="text-xs uppercase tracking-[0.12em] text-[#17211E] bg-[#F5F2EA] px-3 py-1 border border-[#D8D2C6] self-start sm:self-center">
+                        {ex.location}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </div>
             </div>
           </div>
         </div>
