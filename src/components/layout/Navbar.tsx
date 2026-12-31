@@ -43,8 +43,8 @@ export function Navbar() {
     <header
       className={`fixed top-0 left-0 right-0 z-50 h-[72px] flex items-center transition-colors duration-300 ${
         isSolid
-          ? "bg-[#17211E]/96 backdrop-blur-md border-b border-[#D8D2C6]/15 shadow-[0_8px_30px_rgba(0,0,0,0.16)]"
-          : "bg-[#17211E]/92 backdrop-blur-md border-b border-[#D8D2C6]/10"
+          ? "bg-[#1E4D42]/96 backdrop-blur-md border-b border-[#D8D2C6]/15 shadow-[0_8px_30px_rgba(0,0,0,0.16)]"
+          : "bg-[#1E4D42]/92 backdrop-blur-md border-b border-[#D8D2C6]/10"
       }`}
     >
       <div className="max-w-[1440px] mx-auto px-5 lg:px-8 xl:px-10 w-full flex items-center justify-between gap-4">
@@ -76,7 +76,7 @@ export function Navbar() {
             <Link
               key={item.label}
               href={item.href}
-              className="text-[11px] uppercase tracking-[0.12em] py-2 whitespace-nowrap shrink-0 text-[#F5F2EA]/90 hover:text-[#B9974F] transition-colors"
+              className="text-[11px] uppercase tracking-[0.12em] py-2 whitespace-nowrap shrink-0 text-[#F8F5EF]/90 hover:text-[#B9974F] transition-colors"
             >
               {item.label}
             </Link>
@@ -87,7 +87,7 @@ export function Navbar() {
         <div className="hidden lg:flex items-center gap-3 shrink-0">
           <Link
             href="/#investor-corridor"
-            className="inline-flex items-center gap-1.5 px-4 py-2.5 bg-[#B29432] text-[#17211E] text-[11px] font-semibold uppercase tracking-[0.1em] whitespace-nowrap hover:bg-[#C6A746] transition-colors"
+            className="inline-flex items-center gap-1.5 px-4 py-2.5 bg-[#B9974F] text-[#1E4D42] text-[11px] font-semibold uppercase tracking-[0.1em] whitespace-nowrap hover:bg-[#A4843F] transition-colors"
           >
             Explore Investment Opportunities
             <ArrowUpRight className="w-3.5 h-3.5 shrink-0" />
@@ -98,7 +98,7 @@ export function Navbar() {
         <button
           type="button"
           onClick={() => setMobileOpen((prev) => !prev)}
-          className="lg:hidden p-2 text-[#F5F2EA] hover:text-[#B9974F] transition-colors"
+          className="lg:hidden p-2 text-[#F8F5EF] hover:text-[#B9974F] transition-colors"
           aria-label={mobileOpen ? "Close menu" : "Open menu"}
         >
           {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -107,7 +107,7 @@ export function Navbar() {
 
       {/* Mobile Drawer */}
       {mobileOpen && (
-        <div className="lg:hidden absolute top-[72px] left-0 right-0 bg-[#17211E] border-t border-[#D8D2C6]/15 max-h-[calc(100dvh-72px)] overflow-y-auto shadow-2xl">
+        <div className="lg:hidden absolute top-[72px] left-0 right-0 bg-[#1E4D42] border-t border-[#D8D2C6]/15 max-h-[calc(100dvh-72px)] overflow-y-auto shadow-2xl">
           <div className="px-6 py-6 flex flex-col gap-1">
             {NAV_LINKS.map((item) => (
               <div
@@ -117,7 +117,7 @@ export function Navbar() {
                 <Link
                   href={item.href}
                   onClick={() => setMobileOpen(false)}
-                  className="block py-2 text-sm uppercase tracking-[0.12em] text-[#F5F2EA] hover:text-[#B9974F]"
+                  className="block py-2 text-sm uppercase tracking-[0.12em] text-[#F8F5EF] hover:text-[#B9974F]"
                 >
                   {item.label}
                 </Link>
@@ -127,7 +127,7 @@ export function Navbar() {
               <Link
                 href="/#investor-corridor"
                 onClick={() => setMobileOpen(false)}
-                className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 bg-[#B9974F] text-[#17211E] text-xs font-semibold uppercase tracking-[0.12em]"
+                className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 bg-[#B9974F] text-[#1E4D42] text-xs font-semibold uppercase tracking-[0.12em]"
               >
                 Explore Investment Opportunities
                 <ArrowUpRight className="w-4 h-4" />

@@ -107,7 +107,7 @@ export function ContactEnquiryForm({
         <div>
           <label
             htmlFor={`contact-name-${mode}`}
-            className="block text-[11px] uppercase tracking-[0.16em] text-[#77776E] mb-2"
+            className="block text-[11px] uppercase tracking-[0.16em] text-[#5C6460] mb-2"
           >
             Name *
           </label>
@@ -118,13 +118,13 @@ export function ContactEnquiryForm({
             value={formData.name}
             onChange={(e) => setFormData({ ...formData, name: e.target.value })}
             placeholder="Full Name"
-            className="w-full bg-white border border-[#D8D2C6] px-4 py-3 text-sm text-[#242824] placeholder:text-[#77776E]/70 focus:outline-none focus:border-[#17211E]"
+            className="w-full bg-white border border-[#D8D2C6] px-4 py-3 text-sm text-[#292D2B] placeholder:text-[#5C6460]/70 focus:outline-none focus:border-[#1E4D42]"
           />
         </div>
         <div>
           <label
             htmlFor={`contact-mobile-${mode}`}
-            className="block text-[11px] uppercase tracking-[0.16em] text-[#77776E] mb-2"
+            className="block text-[11px] uppercase tracking-[0.16em] text-[#5C6460] mb-2"
           >
             Mobile *
           </label>
@@ -137,7 +137,7 @@ export function ContactEnquiryForm({
               setFormData({ ...formData, mobile: e.target.value })
             }
             placeholder="+91 98XXX XXXXX"
-            className="w-full bg-white border border-[#D8D2C6] px-4 py-3 text-sm text-[#242824] placeholder:text-[#77776E]/70 focus:outline-none focus:border-[#17211E]"
+            className="w-full bg-white border border-[#D8D2C6] px-4 py-3 text-sm text-[#292D2B] placeholder:text-[#5C6460]/70 focus:outline-none focus:border-[#1E4D42]"
           />
         </div>
       </div>
@@ -146,7 +146,7 @@ export function ContactEnquiryForm({
         <div>
           <label
             htmlFor={`contact-email-${mode}`}
-            className="block text-[11px] uppercase tracking-[0.16em] text-[#77776E] mb-2"
+            className="block text-[11px] uppercase tracking-[0.16em] text-[#5C6460] mb-2"
           >
             Email *
           </label>
@@ -159,13 +159,13 @@ export function ContactEnquiryForm({
               setFormData({ ...formData, email: e.target.value })
             }
             placeholder="email@domain.com"
-            className="w-full bg-white border border-[#D8D2C6] px-4 py-3 text-sm text-[#242824] placeholder:text-[#77776E]/70 focus:outline-none focus:border-[#17211E]"
+            className="w-full bg-white border border-[#D8D2C6] px-4 py-3 text-sm text-[#292D2B] placeholder:text-[#5C6460]/70 focus:outline-none focus:border-[#1E4D42]"
           />
         </div>
         <div>
           <label
             htmlFor={`contact-type-${mode}`}
-            className="block text-[11px] uppercase tracking-[0.16em] text-[#77776E] mb-2"
+            className="block text-[11px] uppercase tracking-[0.16em] text-[#5C6460] mb-2"
           >
             {mode === "partnership" ? "Partner Category *" : "Enquiry Type *"}
           </label>
@@ -175,7 +175,7 @@ export function ContactEnquiryForm({
             onChange={(e) =>
               setFormData({ ...formData, enquiryType: e.target.value })
             }
-            className="w-full bg-white border border-[#D8D2C6] px-4 py-3 text-sm text-[#242824] focus:outline-none focus:border-[#17211E]"
+            className="w-full bg-white border border-[#D8D2C6] px-4 py-3 text-sm text-[#292D2B] focus:outline-none focus:border-[#1E4D42]"
           >
             {ENQUIRY_TYPES.map((type) => (
               <option key={type} value={type}>
@@ -191,7 +191,7 @@ export function ContactEnquiryForm({
           <div>
             <label
               htmlFor="partner-org"
-              className="block text-[11px] uppercase tracking-[0.16em] text-[#77776E] mb-2"
+              className="block text-[11px] uppercase tracking-[0.16em] text-[#5C6460] mb-2"
             >
               Organization / Society Name
             </label>
@@ -203,13 +203,13 @@ export function ContactEnquiryForm({
                 setFormData({ ...formData, organization: e.target.value })
               }
               placeholder="Company or Housing Society"
-              className="w-full bg-white border border-[#D8D2C6] px-4 py-3 text-sm text-[#242824] focus:outline-none focus:border-[#17211E]"
+              className="w-full bg-white border border-[#D8D2C6] px-4 py-3 text-sm text-[#292D2B] focus:outline-none focus:border-[#1E4D42]"
             />
           </div>
           <div>
             <label
               htmlFor="partner-loc"
-              className="block text-[11px] uppercase tracking-[0.16em] text-[#77776E] mb-2"
+              className="block text-[11px] uppercase tracking-[0.16em] text-[#5C6460] mb-2"
             >
               Asset / Site Location
             </label>
@@ -221,7 +221,7 @@ export function ContactEnquiryForm({
                 setFormData({ ...formData, location: e.target.value })
               }
               placeholder="Pune / Micro-market"
-              className="w-full bg-white border border-[#D8D2C6] px-4 py-3 text-sm text-[#242824] focus:outline-none focus:border-[#17211E]"
+              className="w-full bg-white border border-[#D8D2C6] px-4 py-3 text-sm text-[#292D2B] focus:outline-none focus:border-[#1E4D42]"
             />
           </div>
         </div>
@@ -230,7 +230,7 @@ export function ContactEnquiryForm({
       <div>
         <label
           htmlFor={`contact-msg-${mode}`}
-          className="block text-[11px] uppercase tracking-[0.16em] text-[#77776E] mb-2"
+          className="block text-[11px] uppercase tracking-[0.16em] text-[#5C6460] mb-2"
         >
           Message *
         </label>
@@ -243,7 +243,7 @@ export function ContactEnquiryForm({
             setFormData({ ...formData, message: e.target.value })
           }
           placeholder="Tell us about your requirement, land parcel, project, or partnership interest..."
-          className="w-full bg-white border border-[#D8D2C6] px-4 py-3 text-sm text-[#242824] placeholder:text-[#77776E]/70 focus:outline-none focus:border-[#17211E]"
+          className="w-full bg-white border border-[#D8D2C6] px-4 py-3 text-sm text-[#292D2B] placeholder:text-[#5C6460]/70 focus:outline-none focus:border-[#1E4D42]"
         />
       </div>
 
@@ -255,7 +255,7 @@ export function ContactEnquiryForm({
       )}
 
       {status === "success" && (
-        <div className="flex items-start gap-2.5 p-4 border border-[#B9974F] bg-[#F5F2EA] text-[#17211E] text-xs">
+        <div className="flex items-start gap-2.5 p-4 border border-[#B9974F] bg-[#F8F5EF] text-[#1E4D42] text-xs">
           <CheckCircle2 className="w-4 h-4 text-[#B9974F] shrink-0 mt-0.5" />
           <span>{feedback}</span>
         </div>
@@ -264,7 +264,7 @@ export function ContactEnquiryForm({
       <button
         type="submit"
         disabled={status === "submitting"}
-        className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 bg-[#17211E] text-[#F5F2EA] text-xs font-semibold uppercase tracking-[0.14em] hover:bg-[#26332E] disabled:opacity-60 transition-colors"
+        className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 bg-[#1E4D42] text-[#F8F5EF] text-xs font-semibold uppercase tracking-[0.14em] hover:bg-[#163B32] disabled:opacity-60 transition-colors"
       >
         {status === "submitting" && (
           <Loader2 className="w-4 h-4 animate-spin" />

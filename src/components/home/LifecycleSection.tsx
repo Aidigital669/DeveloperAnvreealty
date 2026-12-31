@@ -8,27 +8,27 @@ import { RevealLines, RevealFade } from "@/components/ui/RevealText";
 const STAGE_IMAGES = [
   {
     src: "/images/project-plotting.jpg",
-    caption1: "STAGE 01 • ACQUIRE",
+    caption1: "STAGE 01 â€¢ ACQUIRE",
     caption2: "Land Sourcing & Diligence",
   },
   {
     src: "/images/investor-corridor.jpg",
-    caption1: "STAGE 02 • INVEST",
+    caption1: "STAGE 02 â€¢ INVEST",
     caption2: "Structured Capital Deployment",
   },
   {
     src: "/images/hero-architecture.jpg",
-    caption1: "STAGE 03 • DEVELOP",
+    caption1: "STAGE 03 â€¢ DEVELOP",
     caption2: "Engineering & Construction",
   },
   {
     src: "/images/project-commercial.jpg",
-    caption1: "STAGE 04 • AGGREGATE",
+    caption1: "STAGE 04 â€¢ AGGREGATE",
     caption2: "Bulk & Barter Inventory",
   },
   {
     src: "/images/about-architecture.jpg",
-    caption1: "STAGE 05 • MONETISE",
+    caption1: "STAGE 05 â€¢ MONETISE",
     caption2: "Value Realisation & Exit",
   },
 ];
@@ -99,7 +99,7 @@ export function LifecycleSection() {
   return (
     <section
       id="process"
-      className="bg-[#17211E] text-[#F5F2EA] border-t border-[#F2EEE8]/10"
+      className="bg-[#1E4D42] text-[#F8F5EF] border-t border-[#F2EEE8]/10"
     >
       {/* Intro Row */}
       <div className="max-w-[1440px] mx-auto px-5 sm:px-6 lg:px-12 pt-16 pb-6 lg:pt-28 lg:pb-10 flex flex-col lg:flex-row lg:items-end justify-between gap-6 lg:gap-8">
@@ -111,7 +111,7 @@ export function LifecycleSection() {
             lines={[
               "Value Creation Across",
               <>
-                <span className="text-[#F5F2EA]/55">the </span>
+                <span className="text-[#F8F5EF]/55">the </span>
                 <span className="text-[#B9974F]">Real Estate Lifecycle.</span>
               </>,
             ]}
@@ -120,7 +120,7 @@ export function LifecycleSection() {
         </div>
         <RevealFade delay={0.1}>
           <p className="text-sm text-[#D8D2C6]/75 max-w-sm leading-relaxed">
-            ACQUIRE → INVEST → DEVELOP → AGGREGATE → MONETISE. Every stage is
+            ACQUIRE â†’ INVEST â†’ DEVELOP â†’ AGGREGATE â†’ MONETISE. Every stage is
             governed under one integrated enterprise.
           </p>
         </RevealFade>
@@ -139,7 +139,7 @@ export function LifecycleSection() {
               className="min-h-0 py-8 lg:min-h-[82vh] lg:py-12 flex flex-col justify-center max-w-full lg:max-w-md border-b border-[#D8D2C6]/10 last:border-b-0 lg:border-b-0"
             >
               <div className="flex items-center gap-3 mb-5">
-                <span className="bg-[#B9974F] text-[#17211E] text-xs font-semibold px-2 py-1 rounded-[3px] tabular-nums-clean">
+                <span className="bg-[#B9974F] text-[#1E4D42] text-xs font-semibold px-2 py-1 rounded-[3px] tabular-nums-clean">
                   {item.code}
                 </span>
                 <span className="text-xs uppercase tracking-[0.24em] text-[#D8D2C6]/70">

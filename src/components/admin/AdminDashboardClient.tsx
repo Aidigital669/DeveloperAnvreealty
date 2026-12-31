@@ -140,8 +140,8 @@ export function AdminDashboardClient({
 
   if (!user) {
     return (
-      <div className="min-h-screen bg-[#17211E] text-[#F5F2EA] flex items-center justify-center p-6">
-        <div className="w-full max-w-md border border-[#D8D2C6]/20 bg-[#26332E]/50 p-8 lg:p-10">
+      <div className="min-h-screen bg-[#1E4D42] text-[#F8F5EF] flex items-center justify-center p-6">
+        <div className="w-full max-w-md border border-[#D8D2C6]/20 bg-[#163B32]/50 p-8 lg:p-10">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-9 h-9 border border-[#B9974F] flex items-center justify-center">
               <Lock className="w-4 h-4 text-[#B9974F]" />
@@ -155,7 +155,7 @@ export function AdminDashboardClient({
           </div>
 
           {!databaseConfigured && (
-            <div className="mb-6 p-4 border border-[#B9974F]/45 bg-[#17211E] text-xs text-[#D8D2C6]/85 leading-relaxed">
+            <div className="mb-6 p-4 border border-[#B9974F]/45 bg-[#1E4D42] text-xs text-[#D8D2C6]/85 leading-relaxed">
               <strong>PostgreSQL Not Yet Configured:</strong> Set{" "}
               <code className="text-[#B9974F]">DATABASE_URL</code> and{" "}
               <code className="text-[#B9974F]">JWT_SECRET</code> in{" "}
@@ -177,7 +177,7 @@ export function AdminDashboardClient({
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="admin@anvreealty.com"
-                className="w-full bg-[#17211E] border border-[#D8D2C6]/25 px-4 py-3 text-sm text-white focus:outline-none focus:border-[#B9974F]"
+                className="w-full bg-[#1E4D42] border border-[#D8D2C6]/25 px-4 py-3 text-sm text-white focus:outline-none focus:border-[#B9974F]"
               />
             </div>
             <div>
@@ -189,8 +189,8 @@ export function AdminDashboardClient({
                 required
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
-                placeholder="••••••••"
-                className="w-full bg-[#17211E] border border-[#D8D2C6]/25 px-4 py-3 text-sm text-white focus:outline-none focus:border-[#B9974F]"
+                placeholder="â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢"
+                className="w-full bg-[#1E4D42] border border-[#D8D2C6]/25 px-4 py-3 text-sm text-white focus:outline-none focus:border-[#B9974F]"
               />
             </div>
             {authError && (
@@ -201,7 +201,7 @@ export function AdminDashboardClient({
             <button
               type="submit"
               disabled={authLoading}
-              className="w-full py-3.5 bg-[#B9974F] text-[#17211E] text-xs font-semibold uppercase tracking-[0.14em] hover:bg-[#cbb06e] flex items-center justify-center gap-2"
+              className="w-full py-3.5 bg-[#B9974F] text-[#1E4D42] text-xs font-semibold uppercase tracking-[0.14em] hover:bg-[#A4843F] flex items-center justify-center gap-2"
             >
               {authLoading && <Loader2 className="w-4 h-4 animate-spin" />}
               Sign In to Admin Console
@@ -235,14 +235,14 @@ export function AdminDashboardClient({
   ];
 
   return (
-    <div className="min-h-screen bg-[#F5F2EA] flex flex-col lg:flex-row">
+    <div className="min-h-screen bg-[#F8F5EF] flex flex-col lg:flex-row">
       {/* Sidebar */}
-      <aside className="w-full lg:w-72 bg-[#17211E] text-[#F5F2EA] p-6 flex flex-col justify-between shrink-0">
+      <aside className="w-full lg:w-72 bg-[#1E4D42] text-[#F8F5EF] p-6 flex flex-col justify-between shrink-0">
         <div>
           <div className="pb-6 border-b border-[#D8D2C6]/15 mb-6">
             <p className="font-editorial text-2xl text-white">ANV REEALTY</p>
             <p className="text-[10px] uppercase tracking-[0.2em] text-[#B9974F] mt-1">
-              {user.role} • {user.email}
+              {user.role} â€¢ {user.email}
             </p>
           </div>
           <nav className="space-y-1">
@@ -253,8 +253,8 @@ export function AdminDashboardClient({
                 onClick={() => setActiveTab(item.id)}
                 className={`w-full flex items-center gap-3 px-4 py-2.5 text-xs uppercase tracking-[0.12em] transition-colors ${
                   activeTab === item.id
-                    ? "bg-[#B9974F] text-[#17211E] font-semibold"
-                    : "text-[#D8D2C6]/80 hover:bg-[#26332E]"
+                    ? "bg-[#B9974F] text-[#1E4D42] font-semibold"
+                    : "text-[#D8D2C6]/80 hover:bg-[#163B32]"
                 }`}
               >
                 {item.icon}
@@ -269,12 +269,12 @@ export function AdminDashboardClient({
             href="/"
             className="block px-4 py-2 text-xs text-[#D8D2C6]/80 hover:text-white"
           >
-            ← View Live Website
+            â† View Live Website
           </Link>
           <button
             type="button"
             onClick={handleLogout}
-            className="w-full flex items-center gap-2 px-4 py-2 text-xs uppercase tracking-[0.12em] text-red-300 hover:bg-[#26332E]"
+            className="w-full flex items-center gap-2 px-4 py-2 text-xs uppercase tracking-[0.12em] text-red-300 hover:bg-[#163B32]"
           >
             <LogOut className="w-4 h-4" />
             Sign Out
@@ -285,7 +285,7 @@ export function AdminDashboardClient({
       {/* Main Content */}
       <main className="flex-1 p-6 lg:p-10 overflow-x-auto">
         {loadingData && (
-          <div className="flex items-center gap-2 text-xs text-[#77776E] mb-4">
+          <div className="flex items-center gap-2 text-xs text-[#5C6460] mb-4">
             <Loader2 className="w-4 h-4 animate-spin" />
             Loading records...
           </div>
@@ -293,7 +293,7 @@ export function AdminDashboardClient({
 
         {activeTab === "dashboard" && (
           <div className="space-y-8">
-            <h1 className="font-editorial text-4xl text-[#17211E]">
+            <h1 className="font-editorial text-4xl text-[#1E4D42]">
               Executive Overview
             </h1>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
@@ -307,10 +307,10 @@ export function AdminDashboardClient({
                   key={stat.label}
                   className="border border-[#D8D2C6] bg-white p-6"
                 >
-                  <p className="text-xs uppercase tracking-[0.14em] text-[#77776E]">
+                  <p className="text-xs uppercase tracking-[0.14em] text-[#5C6460]">
                     {stat.label}
                   </p>
-                  <p className="font-editorial text-4xl text-[#17211E] mt-2 tabular-nums-clean">
+                  <p className="font-editorial text-4xl text-[#1E4D42] mt-2 tabular-nums-clean">
                     {stat.value}
                   </p>
                 </div>
@@ -322,13 +322,13 @@ export function AdminDashboardClient({
         {activeTab === "projects" && (
           <div className="space-y-6">
             <div className="flex items-center justify-between">
-              <h1 className="font-editorial text-4xl text-[#17211E]">
+              <h1 className="font-editorial text-4xl text-[#1E4D42]">
                 Projects &amp; Categories ({categories.length} categories)
               </h1>
             </div>
             <div className="border border-[#D8D2C6] bg-white overflow-x-auto">
               <table className="w-full text-left text-xs">
-                <thead className="bg-[#17211E] text-[#F5F2EA] uppercase tracking-[0.12em]">
+                <thead className="bg-[#1E4D42] text-[#F8F5EF] uppercase tracking-[0.12em]">
                   <tr>
                     <th className="p-4">Name</th>
                     <th className="p-4">Location</th>
@@ -341,10 +341,10 @@ export function AdminDashboardClient({
                 <tbody className="divide-y divide-[#D8D2C6]">
                   {projects.map((p) => (
                     <tr key={p.id}>
-                      <td className="p-4 font-semibold text-[#17211E]">
+                      <td className="p-4 font-semibold text-[#1E4D42]">
                         {p.name}
                       </td>
-                      <td className="p-4 text-[#77776E]">{p.location}</td>
+                      <td className="p-4 text-[#5C6460]">{p.location}</td>
                       <td className="p-4">{p.category?.name}</td>
                       <td className="p-4">{p.scale}</td>
                       <td className="p-4">{p.statusLabel}</td>
@@ -354,8 +354,8 @@ export function AdminDashboardClient({
                           onClick={() => toggleProjectPublish(p.id, p.isPublished)}
                           className={`px-3 py-1 text-[11px] uppercase tracking-[0.12em] ${
                             p.isPublished
-                              ? "bg-[#17211E] text-[#F5F2EA]"
-                              : "border border-[#D8D2C6] text-[#77776E]"
+                              ? "bg-[#1E4D42] text-[#F8F5EF]"
+                              : "border border-[#D8D2C6] text-[#5C6460]"
                           }`}
                         >
                           {p.isPublished ? "Published" : "Draft"}
@@ -374,18 +374,18 @@ export function AdminDashboardClient({
           activeTab === "partnership") && (
           <div className="space-y-6">
             <div className="flex flex-wrap items-center justify-between gap-4">
-              <h1 className="font-editorial text-4xl text-[#17211E] capitalize">
+              <h1 className="font-editorial text-4xl text-[#1E4D42] capitalize">
                 {activeTab} Enquiries
               </h1>
               <a
                 href={`/api/admin/enquiries?type=${activeTab}&format=csv`}
-                className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#17211E] text-[#F5F2EA] text-xs uppercase tracking-[0.14em]"
+                className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#1E4D42] text-[#F8F5EF] text-xs uppercase tracking-[0.14em]"
               >
                 <Download className="w-4 h-4" />
                 Export CSV
               </a>
             </div>
-            <div className="border border-[#D8D2C6] bg-white p-6 text-sm text-[#77776E]">
+            <div className="border border-[#D8D2C6] bg-white p-6 text-sm text-[#5C6460]">
               {activeTab === "investor" && (
                 <p>Total Investor Corridor records: {investorEnquiries.length}</p>
               )}
@@ -401,14 +401,14 @@ export function AdminDashboardClient({
 
         {activeTab === "verticals" && (
           <div className="space-y-4">
-            <h1 className="font-editorial text-4xl text-[#17211E]">
+            <h1 className="font-editorial text-4xl text-[#1E4D42]">
               Business Verticals ({verticals.length})
             </h1>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {verticals.map((v) => (
                 <div key={v.id} className="border border-[#D8D2C6] bg-white p-5">
-                  <p className="font-editorial text-xl text-[#17211E]">{v.title}</p>
-                  <p className="text-xs text-[#77776E] mt-1">{v.subtitle}</p>
+                  <p className="font-editorial text-xl text-[#1E4D42]">{v.title}</p>
+                  <p className="text-xs text-[#5C6460] mt-1">{v.subtitle}</p>
                 </div>
               ))}
             </div>
@@ -417,14 +417,14 @@ export function AdminDashboardClient({
 
         {activeTab === "insights" && (
           <div className="space-y-4">
-            <h1 className="font-editorial text-4xl text-[#17211E]">
+            <h1 className="font-editorial text-4xl text-[#1E4D42]">
               Insights &amp; Articles ({insights.length})
             </h1>
             <div className="space-y-3">
               {insights.map((a) => (
                 <div key={a.id} className="border border-[#D8D2C6] bg-white p-5">
-                  <p className="font-editorial text-xl text-[#17211E]">{a.title}</p>
-                  <p className="text-xs text-[#77776E] mt-1">{a.category}</p>
+                  <p className="font-editorial text-xl text-[#1E4D42]">{a.title}</p>
+                  <p className="text-xs text-[#5C6460] mt-1">{a.category}</p>
                 </div>
               ))}
             </div>
@@ -433,10 +433,10 @@ export function AdminDashboardClient({
 
         {activeTab === "media" && (
           <div className="space-y-4">
-            <h1 className="font-editorial text-4xl text-[#17211E]">
+            <h1 className="font-editorial text-4xl text-[#1E4D42]">
               Media Management ({media.length})
             </h1>
-            <p className="text-sm text-[#77776E]">
+            <p className="text-sm text-[#5C6460]">
               Manage architectural photographs, GLB models, and compressed video
               assets registered in PostgreSQL.
             </p>
@@ -445,10 +445,10 @@ export function AdminDashboardClient({
 
         {activeTab === "seo" && (
           <div className="space-y-4">
-            <h1 className="font-editorial text-4xl text-[#17211E]">
+            <h1 className="font-editorial text-4xl text-[#1E4D42]">
               SEO Management ({seoSettings.length})
             </h1>
-            <p className="text-sm text-[#77776E]">
+            <p className="text-sm text-[#5C6460]">
               Configure per-route meta titles, descriptions, canonical URLs, and
               Open Graph assets.
             </p>

@@ -21,19 +21,19 @@ export default function HomePage() {
   return (
     <>
       <GlobalScrollChoreography />
-      {/* SECTION 1 — HERO */}
+      {/* SECTION 1 â€” HERO */}
       <HeroSection />
 
-      {/* SECTION 2 — CAPABILITIES & BUSINESS VERTICALS */}
+      {/* SECTION 2 â€” CAPABILITIES & BUSINESS VERTICALS */}
       <BusinessVerticalsSection />
 
       {/* PINNED 3D HORIZONTAL PROJECT GALLERY */}
       <PinnedGallerySection />
 
-      {/* SECTION 11 — ANV INVESTOR CORRIDOR */}
+      {/* SECTION 11 â€” ANV INVESTOR CORRIDOR */}
       <section
         id="investor-corridor"
-        className="py-16 sm:py-24 lg:py-32 bg-[#17211E] text-[#F5F2EA]"
+        className="py-16 sm:py-24 lg:py-32 bg-[#1E4D42] text-[#F8F5EF]"
       >
         <div className="max-w-[1440px] mx-auto px-5 sm:px-6 lg:px-12 space-y-14 lg:space-y-16">
           {/* 1. Header: ANV Investor Corridor */}
@@ -77,7 +77,7 @@ export default function HomePage() {
               {INVESTOR_CORRIDOR_JOURNEY.map((j) => (
                 <div
                   key={j.step}
-                  className="border border-[#D8D2C6]/15 bg-[#26332E]/40 p-5"
+                  className="border border-[#D8D2C6]/15 bg-[#163B32]/40 p-5"
                 >
                   <span className="text-xs font-semibold text-[#B9974F] tabular-nums-clean">
                     {j.step}
@@ -97,7 +97,7 @@ export default function HomePage() {
           <div className="max-w-4xl mx-auto">
             <div
               data-anim="from-up"
-              className="border border-[#D8D2C6]/20 bg-[#26332E]/50 p-6 sm:p-8 lg:p-10"
+              className="border border-[#D8D2C6]/20 bg-[#163B32]/50 p-6 sm:p-8 lg:p-10"
             >
               <div className="flex items-center justify-between gap-4 border-b border-[#D8D2C6]/15 pb-5 mb-6">
                 <div>
@@ -113,7 +113,7 @@ export default function HomePage() {
               <InvestorEnquiryForm dark />
             </div>
 
-            <div className="mt-8 p-5 border border-[#D8D2C6]/15 bg-[#17211E] text-xs text-[#D8D2C6]/70 leading-relaxed">
+            <div className="mt-8 p-5 border border-[#D8D2C6]/15 bg-[#1E4D42] text-xs text-[#D8D2C6]/70 leading-relaxed">
               <strong>Regulatory &amp; Investment Disclaimer:</strong> Nothing on
               this website constitutes an offer to the public, solicitation of
               deposits, or a guarantee of returns, fixed yields, or assured
@@ -129,27 +129,27 @@ export default function HomePage() {
       {/* FULL-WIDTH PARALLAX PHOTO BAND */}
       <ParallaxBandSection />
 
-      {/* SECTION 14 — CONTACT */}
-      <section id="contact" className="py-24 lg:py-32 bg-[#F5F2EA]">
+      {/* SECTION 14 â€” CONTACT */}
+      <section id="contact" className="py-24 lg:py-32 bg-[#F8F5EF]">
         <div className="max-w-[1440px] mx-auto px-6 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12">
           <div data-anim="from-left" className="lg:col-span-5 space-y-8">
             <div>
               <p className="text-xs uppercase tracking-[0.24em] text-[#B9974F] mb-3">
                 Connect With Us
               </p>
-              <h2 className="font-editorial text-4xl lg:text-5xl text-[#17211E] leading-[1.1]">
+              <h2 className="font-editorial text-4xl lg:text-5xl text-[#1E4D42] leading-[1.1]">
                 Corporate Office &amp; Enquiries
               </h2>
             </div>
 
-            <div className="space-y-5 text-sm text-[#242824] border-t border-[#D8D2C6] pt-6">
+            <div className="space-y-5 text-sm text-[#292D2B] border-t border-[#D8D2C6] pt-6">
               <div className="flex items-start gap-3.5">
                 <Building2 className="w-5 h-5 text-[#B9974F] shrink-0 mt-0.5" />
                 <div>
-                  <p className="font-semibold text-[#17211E]">
+                  <p className="font-semibold text-[#1E4D42]">
                     {COMPANY_INFO.name}
                   </p>
-                  <p className="text-[#77776E] mt-1 leading-relaxed">
+                  <p className="text-[#5C6460] mt-1 leading-relaxed">
                     {COMPANY_INFO.address.line1}
                     <br />
                     {COMPANY_INFO.address.line2}
@@ -178,7 +178,7 @@ export default function HomePage() {
             <div className="flex flex-wrap gap-3">
               <a
                 href={COMPANY_INFO.phoneHref}
-                className="px-6 py-3 bg-[#17211E] text-[#F5F2EA] text-xs uppercase tracking-[0.14em] hover:bg-[#26332E]"
+                className="px-6 py-3 bg-[#1E4D42] text-[#F8F5EF] text-xs uppercase tracking-[0.14em] hover:bg-[#163B32]"
               >
                 Call Corporate Desk
               </a>
@@ -186,7 +186,7 @@ export default function HomePage() {
                 href={COMPANY_INFO.whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-6 py-3 border border-[#17211E] text-[#17211E] text-xs uppercase tracking-[0.14em] hover:bg-[#17211E] hover:text-[#F5F2EA] transition-colors"
+                className="px-6 py-3 border border-[#1E4D42] text-[#1E4D42] text-xs uppercase tracking-[0.14em] hover:bg-[#1E4D42] hover:text-[#F8F5EF] transition-colors"
               >
                 WhatsApp Connect
               </a>
@@ -195,7 +195,7 @@ export default function HomePage() {
             {/* Embedded Pune Office Map */}
             <div className="border border-[#D8D2C6] bg-white h-56 overflow-hidden">
               <iframe
-                title="ANV REEALTY Office Location — Sadhu Vaswani Chowk, Pune"
+                title="ANV REEALTY Office Location â€” Sadhu Vaswani Chowk, Pune"
                 src="https://www.google.com/maps?q=Bramha+Boulevard+Towers+Sadhu+Vaswani+Chowk+Pune&output=embed"
                 className="w-full h-full border-0 grayscale contrast-95"
                 loading="lazy"
@@ -208,10 +208,10 @@ export default function HomePage() {
             data-anim="from-right"
             className="lg:col-span-7 border border-[#D8D2C6] bg-white p-8 lg:p-12"
           >
-            <h3 className="font-editorial text-3xl text-[#17211E] mb-2">
+            <h3 className="font-editorial text-3xl text-[#1E4D42] mb-2">
               Direct Enquiry
             </h3>
-            <p className="text-sm text-[#77776E] mb-8">
+            <p className="text-sm text-[#5C6460] mb-8">
               Share your mandate or enquiry and our leadership team will respond
               promptly.
             </p>

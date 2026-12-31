@@ -18,7 +18,7 @@ export function PageHero({
   primaryCta,
 }: PageHeroProps) {
   return (
-    <section className="relative bg-[#17211E] text-[#F5F2EA] pt-36 pb-20 lg:pt-44 lg:pb-28 overflow-hidden">
+    <section className="relative bg-[#1E4D42] text-[#F8F5EF] pt-36 pb-20 lg:pt-44 lg:pb-28 overflow-hidden">
       <div className="absolute inset-0 opacity-25">
         <Image
           src={imageUrl}
@@ -28,7 +28,7 @@ export function PageHero({
           sizes="100vw"
           className="object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-[#17211E]/85 via-[#17211E]/75 to-[#17211E]" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#1E4D42]/85 via-[#1E4D42]/75 to-[#1E4D42]" />
       </div>
 
       <div className="relative z-10 max-w-[1440px] mx-auto px-6 lg:px-12">
@@ -45,7 +45,7 @@ export function PageHero({
           <div className="mt-9">
             <Link
               href={primaryCta.href}
-              className="inline-flex items-center gap-2.5 px-6 py-3.5 bg-[#B9974F] text-[#17211E] text-xs font-semibold uppercase tracking-[0.14em] hover:bg-[#cbb06e] transition-colors"
+              className="inline-flex items-center gap-2.5 px-6 py-3.5 bg-[#B9974F] text-[#1E4D42] text-xs font-semibold uppercase tracking-[0.14em] hover:bg-[#A4843F] transition-colors"
             >
               {primaryCta.label}
               <ArrowRight className="w-4 h-4" />

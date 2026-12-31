@@ -1,15 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --anv-dark: #17211e;
-  --anv-dark-secondary: #26332e;
-  --anv-ivory: #f5f2ea;
+  --anv-dark: #1E4D42;
+  --anv-dark-secondary: #163B32;
+  --anv-ivory: #F8F5EF;
   --anv-stone: #d8d2c6;
-  --anv-gold: #b29432;
-  --anv-text: #242824;
-  --anv-text-muted: #77776e;
+  --anv-gold: #B9974F;
+  --anv-text: #292D2B;
+  --anv-text-muted: #5C6460;
   --anv-white: #ffffff;
-  --sand: #ede3d8;
+  --sand: #EDE7DA;
   --ink: #2a211b;
   --grey: #8e8277;
   --u: min(calc(100vw / 1440), calc(100vh / 900));
@@ -158,7 +158,7 @@ body {
 
 ::selection {
   background-color: #b9974f;
-  color: #17211e;
+  color: #1E4D42;
 }
 
 .font-editorial {

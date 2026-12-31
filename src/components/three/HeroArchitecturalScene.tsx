@@ -32,7 +32,7 @@ function ArchitecturalMassing({ scrollProgress }: { scrollProgress: number }) {
       <mesh position={[0.75, 0.05, -0.2]} castShadow receiveShadow>
         <boxGeometry args={[1.25, 2.4, 1.15]} />
         <meshStandardMaterial
-          color="#26332E"
+          color="#163B32"
           roughness={0.22}
           metalness={0.65}
         />
@@ -93,7 +93,7 @@ export function HeroArchitecturalScene() {
           gl.setClearColor(0x000000, 0);
         }}
       >
-        <ambientLight intensity={0.65} color="#f5f2ea" />
+        <ambientLight intensity={0.65} color="#F8F5EF" />
         <directionalLight
           position={[6, 8, 5]}
           intensity={1.65}

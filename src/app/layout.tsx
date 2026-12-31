@@ -79,7 +79,7 @@ export default function RootLayout({
       lang="en"
       className={`${cormorant.variable} ${manrope.variable} h-full`}
     >
-      <body className="min-h-full flex flex-col bg-[#F5F2EA] text-[#242824]">
+      <body className="min-h-full flex flex-col bg-[#F8F5EF] text-[#292D2B]">
         <SmoothScrollProvider>
           <Navbar />
           <main className="flex-1 w-full overflow-x-clip">{children}</main>

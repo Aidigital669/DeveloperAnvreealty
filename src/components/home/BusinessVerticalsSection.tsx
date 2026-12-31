@@ -115,7 +115,7 @@ export function BusinessVerticalsSection() {
   return (
     <section
       id="capabilities"
-      className="relative py-16 sm:py-24 lg:py-32 bg-[#F5F2EA] overflow-x-clip"
+      className="relative py-16 sm:py-24 lg:py-32 bg-[#F8F5EF] overflow-x-clip"
     >
       {showThree && <VerticalsThreeBackdrop />}
 
@@ -125,11 +125,11 @@ export function BusinessVerticalsSection() {
           <div className="max-w-2xl space-y-4">
             <RevealLines
               lines={["Business Verticals"]}
-              className="font-editorial text-4xl lg:text-5xl text-[#17211E] leading-[1.08]"
+              className="font-editorial text-4xl lg:text-5xl text-[#1E4D42] leading-[1.08]"
             />
-            <p className="text-sm sm:text-base text-[#242824]/85 leading-relaxed max-w-xl">
+            <p className="text-sm sm:text-base text-[#292D2B]/85 leading-relaxed max-w-xl">
               ANV REEALTY participates across the complete real estate
-              lifecycle—from land acquisition and strategic investment to
+              lifecycleâ€”from land acquisition and strategic investment to
               development, construction governance, inventory aggregation, and
               asset monetisation across our core business verticals.
             </p>
@@ -170,7 +170,7 @@ export function BusinessVerticalsSection() {
                     <div className="flex items-baseline gap-5">
                       <span
                         className={`text-xs font-semibold tracking-[0.2em] tabular-nums-clean transition-colors ${
-                          isActive ? "text-[#B9974F]" : "text-[#77776E]"
+                          isActive ? "text-[#B9974F]" : "text-[#5C6460]"
                         }`}
                       >
                         {String(idx + 1).padStart(2, "0")}
@@ -178,8 +178,8 @@ export function BusinessVerticalsSection() {
                       <h3
                         className={`font-editorial text-2xl sm:text-3xl transition-all duration-300 ${
                           isActive
-                            ? "text-[#17211E] translate-x-2"
-                            : "text-[#242824]/70 group-hover:text-[#17211E]"
+                            ? "text-[#1E4D42] translate-x-2"
+                            : "text-[#292D2B]/70 group-hover:text-[#1E4D42]"
                         }`}
                       >
                         {vertical.title}
@@ -191,7 +191,7 @@ export function BusinessVerticalsSection() {
                       className={`p-2 transition-all duration-300 ${
                         isActive
                           ? "text-[#B9974F] translate-x-0 opacity-100"
-                          : "text-[#77776E] opacity-40 group-hover:opacity-85"
+                          : "text-[#5C6460] opacity-40 group-hover:opacity-85"
                       }`}
                     >
                       <ArrowRight className="w-4 h-4" />
@@ -212,13 +212,13 @@ export function BusinessVerticalsSection() {
                           <p className="text-[11px] uppercase tracking-[0.18em] text-[#B9974F]">
                             {vertical.subtitle}
                           </p>
-                          <p className="text-sm text-[#77776E] leading-relaxed">
+                          <p className="text-sm text-[#5C6460] leading-relaxed">
                             {vertical.description}
                           </p>
                           <Link
                             href="#contact"
                             onClick={(e) => e.stopPropagation()}
-                            className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#17211E] hover:text-[#B9974F] pt-1 transition-colors"
+                            className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#1E4D42] hover:text-[#B9974F] pt-1 transition-colors"
                           >
                             <span>Enquire Now</span>
                             <ArrowRight className="w-3.5 h-3.5" />
@@ -234,7 +234,7 @@ export function BusinessVerticalsSection() {
 
           {/* Right: Sticky Blurred Photo Frame with Centered Overlaid Inner Details */}
           <div className="lg:col-span-6">
-            <div className="lg:sticky lg:top-24 relative min-h-[460px] sm:min-h-[520px] lg:min-h-[560px] w-full overflow-hidden bg-[#17211E] border border-[#D8D2C6] shadow-[0_30px_70px_-20px_rgba(23,33,30,0.28)] flex items-center justify-center">
+            <div className="lg:sticky lg:top-24 relative min-h-[460px] sm:min-h-[520px] lg:min-h-[560px] w-full overflow-hidden bg-[#1E4D42] border border-[#D8D2C6] shadow-[0_30px_70px_-20px_rgba(23,33,30,0.28)] flex items-center justify-center">
               <AnimatePresence mode="wait">
                 <motion.div
                   key={active.slug}
@@ -251,8 +251,8 @@ export function BusinessVerticalsSection() {
                     sizes="(max-width: 1024px) 100vw, 50vw"
                     className="object-cover blur-[5px] scale-105"
                   />
-                  <div className="absolute inset-0 bg-[#17211E]/65" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#17211E] via-[#17211E]/75 to-[#17211E]/45" />
+                  <div className="absolute inset-0 bg-[#1E4D42]/65" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#1E4D42] via-[#1E4D42]/75 to-[#1E4D42]/45" />
                 </motion.div>
               </AnimatePresence>
 
@@ -288,7 +288,7 @@ export function BusinessVerticalsSection() {
                       </div>
 
                       <div className="grid grid-cols-2 gap-2.5 w-full max-w-lg mx-auto">
-                        <div className="border border-[#D8D2C6]/25 bg-[#17211E]/70 py-2 px-3 text-center">
+                        <div className="border border-[#D8D2C6]/25 bg-[#1E4D42]/70 py-2 px-3 text-center">
                           <p className="font-editorial text-xl sm:text-2xl text-white tabular-nums-clean leading-none">
                             {VIRAJ_PROJECTS_CREDENTIALS.established}
                           </p>
@@ -296,7 +296,7 @@ export function BusinessVerticalsSection() {
                             Viraj Projects Est.
                           </p>
                         </div>
-                        <div className="border border-[#D8D2C6]/25 bg-[#17211E]/70 py-2 px-3 text-center">
+                        <div className="border border-[#D8D2C6]/25 bg-[#1E4D42]/70 py-2 px-3 text-center">
                           <p className="font-editorial text-xl sm:text-2xl text-white tabular-nums-clean leading-none">
                             75+
                           </p>
@@ -346,7 +346,7 @@ export function BusinessVerticalsSection() {
                         {active.details.map((detail) => (
                           <li
                             key={detail}
-                            className="flex items-start gap-2.5 text-xs sm:text-sm text-[#F5F2EA]/95"
+                            className="flex items-start gap-2.5 text-xs sm:text-sm text-[#F8F5EF]/95"
                           >
                             <Check className="w-4 h-4 text-[#B9974F] shrink-0 mt-0.5" />
                             <span className="leading-snug">{detail}</span>
@@ -359,7 +359,7 @@ export function BusinessVerticalsSection() {
                   <div className="pt-2">
                     <Link
                       href="#contact"
-                      className="inline-flex items-center gap-2 px-6 py-3.5 bg-[#B9974F] text-[#17211E] text-xs font-semibold uppercase tracking-[0.14em] hover:bg-[#cbb06e] transition-colors"
+                      className="inline-flex items-center gap-2 px-6 py-3.5 bg-[#B9974F] text-[#1E4D42] text-xs font-semibold uppercase tracking-[0.14em] hover:bg-[#A4843F] transition-colors"
                     >
                       Enquire About This Vertical
                       <ArrowRight className="w-4 h-4" />

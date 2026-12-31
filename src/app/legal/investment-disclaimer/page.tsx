@@ -8,12 +8,12 @@ export const metadata: Metadata = {
 
 export default function InvestmentDisclaimerPage() {
   return (
-    <section className="pt-36 pb-24 bg-[#F5F2EA]">
-      <div className="max-w-3xl mx-auto px-6 space-y-6 text-sm text-[#242824] leading-relaxed">
+    <section className="pt-36 pb-24 bg-[#F8F5EF]">
+      <div className="max-w-3xl mx-auto px-6 space-y-6 text-sm text-[#292D2B] leading-relaxed">
         <p className="text-xs uppercase tracking-[0.2em] text-[#B9974F]">
           Regulatory Notice
         </p>
-        <h1 className="font-editorial text-4xl sm:text-5xl text-[#17211E]">
+        <h1 className="font-editorial text-4xl sm:text-5xl text-[#1E4D42]">
           Investment Disclaimer
         </h1>
         <p>

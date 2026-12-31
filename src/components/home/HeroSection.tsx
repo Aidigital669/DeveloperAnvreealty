@@ -63,8 +63,8 @@ function drawWalkingPerson(
   ctx.stroke();
 
   ctx.translate(0, -bob);
-  ctx.strokeStyle = "#17211E";
-  ctx.fillStyle = "#17211E";
+  ctx.strokeStyle = "#1E4D42";
+  ctx.fillStyle = "#1E4D42";
   ctx.lineCap = "round";
   ctx.lineJoin = "round";
 
@@ -118,7 +118,7 @@ function drawWalkingPerson(
   }
 
   // Head
-  ctx.fillStyle = "#17211E";
+  ctx.fillStyle = "#1E4D42";
   ctx.beginPath();
   ctx.arc(0.5, -49, 5, 0, Math.PI * 2);
   ctx.fill();
@@ -505,8 +505,8 @@ export function HeroSection() {
         if (ctx) {
           const cw = cv.width;
           const ch = cv.height;
-          // Fill base with warm #EDE3D8 paper so leftward pan reveals clean paper on right
-          ctx.fillStyle = "#EDE3D8";
+          // Fill base with warm #EDE7DA paper so leftward pan reveals clean paper on right
+          ctx.fillStyle = "#EDE7DA";
           ctx.fillRect(0, 0, cw, ch);
 
           if (pShow <= 0.34) {
@@ -577,7 +577,7 @@ export function HeroSection() {
     <section
       id="hero"
       ref={heroRef}
-      className="relative h-[330vh] bg-[#EDE3D8] text-[#2A211B]"
+      className="relative h-[330vh] bg-[#EDE7DA] text-[#2A211B]"
     >
       <div className="sticky top-0 h-[100dvh] overflow-hidden">
         {/* Media layer */}
@@ -587,7 +587,7 @@ export function HeroSection() {
             id="heroPlate"
             ref={plateRef}
             src={STAGE_URLS[0]}
-            alt="ANV REEALTY — Commercial Land & Road Development"
+            alt="ANV REEALTY â€” Commercial Land & Road Development"
             className="w-full h-full object-cover object-[74%_50%] md:object-[72%_50%]"
           />
           <canvas
@@ -603,7 +603,7 @@ export function HeroSection() {
           className="hidden md:block absolute inset-0 pointer-events-none"
           style={{
             background:
-              "linear-gradient(90deg, rgba(237,227,216,0.92) 0%, rgba(237,227,216,0.78) 32%, rgba(237,227,216,0) 54%)",
+              "linear-gradient(90deg, rgba(237,231,218,0.92) 0%, rgba(237,231,218,0.78) 32%, rgba(237,231,218,0) 54%)",
           }}
         />
 
@@ -612,7 +612,7 @@ export function HeroSection() {
           className="md:hidden absolute inset-x-0 bottom-0 h-[62%] pointer-events-none"
           style={{
             background:
-              "linear-gradient(0deg, rgba(237,227,216,0.95) 0%, rgba(237,227,216,0.9) 48%, rgba(237,227,216,0) 100%)",
+              "linear-gradient(0deg, rgba(237,231,218,0.95) 0%, rgba(237,231,218,0.9) 48%, rgba(237,231,218,0) 100%)",
           }}
         />
 
@@ -628,15 +628,15 @@ export function HeroSection() {
           ref={copyARef}
           className="absolute left-[5vw] right-[5vw] bottom-[6vh] sm:left-[6vw] sm:right-[6vw] sm:bottom-[9vh] md:right-auto md:bottom-auto md:left-[calc(100*var(--u))] md:top-[calc(310*var(--u))] md:w-[calc(580*var(--u))] z-20 pointer-events-none"
         >
-          <p className="hero-fadeup text-[15px] sm:text-[16px] md:text-[max(16px,calc(18*var(--u)))] leading-[1.5] font-medium text-[#17211E] border-l-2 border-[#B9974F] pl-3.5 py-1 bg-[#EDE3D8]/70 backdrop-blur-[2px] max-w-full sm:max-w-[80vw] md:max-w-[calc(420*var(--u))] mb-4 sm:mb-5 md:mb-[calc(42*var(--u))]">
+          <p className="hero-fadeup text-[15px] sm:text-[16px] md:text-[max(16px,calc(18*var(--u)))] leading-[1.5] font-medium text-[#1E4D42] border-l-2 border-[#B9974F] pl-3.5 py-1 bg-[#EDE7DA]/70 backdrop-blur-[2px] max-w-full sm:max-w-[80vw] md:max-w-[calc(420*var(--u))] mb-4 sm:mb-5 md:mb-[calc(42*var(--u))]">
             An integrated real estate development and investment enterprise.
           </p>
           <h1 className="font-editorial font-normal text-[clamp(30px,8.5vw,42px)] md:text-[max(36px,calc(68*var(--u)))] leading-[1.06] tracking-[-0.02em]">
             <span className="hero-line block text-[#8B7F74] font-normal">
               {splitChars("Creating Assets.")}
             </span>
-            <span className="hero-line block text-[#17211E] font-medium">
-              {splitChars("Unlocking Value —")}
+            <span className="hero-line block text-[#1E4D42] font-medium">
+              {splitChars("Unlocking Value â€”")}
             </span>
           </h1>
         </div>
@@ -648,13 +648,13 @@ export function HeroSection() {
         >
           <p className="hero-fadeup text-[13px] sm:text-[14px] md:text-[max(13px,calc(14.5*var(--u)))] leading-[1.6] text-[#2A211B]/85 max-w-full sm:max-w-[80vw] md:max-w-[calc(360*var(--u))] md:ml-auto mb-4 sm:mb-5 md:mb-[calc(42*var(--u))]">
             Developers | Investors | Asset Aggregators | Strategic Real Estate
-            Partners — Pune, Maharashtra, India.
+            Partners â€” Pune, Maharashtra, India.
           </p>
           <h1 className="font-editorial font-normal text-[clamp(30px,8.5vw,42px)] md:text-[max(36px,calc(68*var(--u)))] leading-[1.06] tracking-[-0.02em]">
             <span className="hero-line block text-[#8B7F74] font-normal">
-              {splitChars("— Building Wealth")}
+              {splitChars("â€” Building Wealth")}
             </span>
-            <span className="hero-line block text-[#17211E] font-medium">
+            <span className="hero-line block text-[#1E4D42] font-medium">
               {splitChars("Together.")}
             </span>
           </h1>
@@ -662,7 +662,7 @@ export function HeroSection() {
           <div className="hero-fadeup mt-5 sm:mt-7 md:mt-[calc(34*var(--u))] flex flex-wrap items-center md:justify-end gap-3 sm:gap-4 md:gap-[calc(22*var(--u))] text-[13px] md:text-[calc(13.5*var(--u))]">
             <Link
               href="#capabilities"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 md:px-[calc(24*var(--u))] md:py-[calc(13*var(--u))] rounded-full bg-[#17211E] text-[#EDE3D8] font-medium hover:bg-[#26332E] transition-colors"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 md:px-[calc(24*var(--u))] md:py-[calc(13*var(--u))] rounded-full bg-[#1E4D42] text-[#EDE7DA] font-medium hover:bg-[#163B32] transition-colors"
             >
               Explore Our Capabilities
               <ArrowRight className="w-4 h-4" />

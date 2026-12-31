@@ -47,7 +47,7 @@ export function ParallaxBandSection() {
 
   return (
     <>
-      <div className="h-[calc(14*var(--u))] bg-[#EDE3D8]" />
+      <div className="h-[calc(14*var(--u))] bg-[#EDE7DA]" />
       <section
         id="band"
         ref={bandRef}
@@ -75,7 +75,7 @@ export function ParallaxBandSection() {
         {/* Warm Sand Wash Overlay */}
         <div
           ref={washRef}
-          className="absolute inset-0 bg-[#EDE3D8] pointer-events-none opacity-55"
+          className="absolute inset-0 bg-[#EDE7DA] pointer-events-none opacity-55"
         />
 
         {/* Mobile stacked layout + Desktop positioned layout */}
@@ -94,7 +94,7 @@ export function ParallaxBandSection() {
             className="md:absolute md:right-[calc(100*var(--u))] md:bottom-[calc(86*var(--u))] md:text-right md:z-10 text-[#F2EEE8]"
           >
             <b className="block font-medium text-[22px] sm:text-[26px] md:text-[calc(40*var(--u))] leading-none tabular-nums-clean">
-              Pune • Maharashtra
+              Pune â€¢ Maharashtra
             </b>
             <span className="block mt-2 text-[10.5px] uppercase tracking-[0.26em] opacity-75">
               Integrated Development &amp; Investment

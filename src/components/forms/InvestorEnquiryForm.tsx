@@ -13,10 +13,10 @@ const INVESTOR_CATEGORIES = [
 ];
 
 const INDICATIVE_RANGES = [
-  "Indicative Segment: ₹25 Lakhs – ₹50 Lakhs",
-  "Indicative Segment: ₹50 Lakhs – ₹1 Crore",
-  "Indicative Segment: ₹1 Crore – ₹5 Crore",
-  "Indicative Segment: ₹5 Crore+",
+  "Indicative Segment: â‚¹25 Lakhs â€“ â‚¹50 Lakhs",
+  "Indicative Segment: â‚¹50 Lakhs â€“ â‚¹1 Crore",
+  "Indicative Segment: â‚¹1 Crore â€“ â‚¹5 Crore",
+  "Indicative Segment: â‚¹5 Crore+",
   "To Be Discussed Upon Mandate",
 ];
 
@@ -32,9 +32,9 @@ const INVESTMENT_CATEGORIES = [
 ];
 
 const HORIZONS = [
-  "12 – 24 Months",
-  "24 – 36 Months",
-  "3 – 5 Years",
+  "12 â€“ 24 Months",
+  "24 â€“ 36 Months",
+  "3 â€“ 5 Years",
   "5+ Years (Long-Term Asset Holding)",
 ];
 
@@ -106,12 +106,12 @@ export function InvestorEnquiryForm({ dark = true }: { dark?: boolean }) {
   }
 
   const inputClass = dark
-    ? "w-full bg-[#17211E] border border-[#D8D2C6]/25 px-4 py-3 text-sm text-[#F5F2EA] placeholder:text-[#D8D2C6]/45 focus:outline-none focus:border-[#B9974F] transition-colors"
-    : "w-full bg-white border border-[#D8D2C6] px-4 py-3 text-sm text-[#242824] placeholder:text-[#77776E] focus:outline-none focus:border-[#17211E] transition-colors";
+    ? "w-full bg-[#1E4D42] border border-[#D8D2C6]/25 px-4 py-3 text-sm text-[#F8F5EF] placeholder:text-[#D8D2C6]/45 focus:outline-none focus:border-[#B9974F] transition-colors"
+    : "w-full bg-white border border-[#D8D2C6] px-4 py-3 text-sm text-[#292D2B] placeholder:text-[#5C6460] focus:outline-none focus:border-[#1E4D42] transition-colors";
 
   const labelClass = dark
     ? "block text-[11px] uppercase tracking-[0.16em] text-[#D8D2C6]/80 mb-2"
-    : "block text-[11px] uppercase tracking-[0.16em] text-[#77776E] mb-2";
+    : "block text-[11px] uppercase tracking-[0.16em] text-[#5C6460] mb-2";
 
   return (
     <form onSubmit={handleSubmit} className="space-y-5">
@@ -276,7 +276,7 @@ export function InvestorEnquiryForm({ dark = true }: { dark?: boolean }) {
         />
         <span
           className={`text-xs leading-relaxed ${
-            dark ? "text-[#D8D2C6]/75" : "text-[#77776E]"
+            dark ? "text-[#D8D2C6]/75" : "text-[#5C6460]"
           }`}
         >
           I understand that ANV Investor Corridor is an informational mandate
@@ -295,7 +295,7 @@ export function InvestorEnquiryForm({ dark = true }: { dark?: boolean }) {
       )}
 
       {status === "success" && (
-        <div className="flex items-start gap-2.5 p-4 border border-[#B9974F]/50 bg-[#26332E] text-[#F5F2EA] text-xs leading-relaxed">
+        <div className="flex items-start gap-2.5 p-4 border border-[#B9974F]/50 bg-[#163B32] text-[#F8F5EF] text-xs leading-relaxed">
           <CheckCircle2 className="w-4 h-4 text-[#B9974F] shrink-0 mt-0.5" />
           <span>{feedback}</span>
         </div>
@@ -305,7 +305,7 @@ export function InvestorEnquiryForm({ dark = true }: { dark?: boolean }) {
         <button
           type="submit"
           disabled={status === "submitting"}
-          className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 bg-[#B9974F] text-[#17211E] text-xs font-semibold uppercase tracking-[0.14em] hover:bg-[#cbb06e] disabled:opacity-60 transition-colors"
+          className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 bg-[#B9974F] text-[#1E4D42] text-xs font-semibold uppercase tracking-[0.14em] hover:bg-[#A4843F] disabled:opacity-60 transition-colors"
         >
           {status === "submitting" && (
             <Loader2 className="w-4 h-4 animate-spin" />
@@ -314,7 +314,7 @@ export function InvestorEnquiryForm({ dark = true }: { dark?: boolean }) {
         </button>
         <span
           className={`inline-flex items-center gap-1.5 text-[11px] ${
-            dark ? "text-[#D8D2C6]/65" : "text-[#77776E]"
+            dark ? "text-[#D8D2C6]/65" : "text-[#5C6460]"
           }`}
         >
           <ShieldCheck className="w-3.5 h-3.5 text-[#B9974F]" />

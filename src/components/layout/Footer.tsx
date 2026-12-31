@@ -5,7 +5,7 @@ import { ArrowUpRight, Phone, MapPin, Globe } from "lucide-react";
 
 export function Footer() {
   return (
-    <footer className="bg-[#17211E] text-[#F5F2EA] border-t border-[#D8D2C6]/15">
+    <footer className="bg-[#1E4D42] text-[#F8F5EF] border-t border-[#D8D2C6]/15">
       <div className="max-w-[1440px] mx-auto px-6 lg:px-12 pt-16 pb-24 lg:pt-20 lg:pb-24">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-14 border-b border-[#D8D2C6]/15">
           {/* Brand Column */}
@@ -19,7 +19,7 @@ export function Footer() {
                 className="h-12 w-auto object-contain"
               />
             </Link>
-            <p className="text-xs uppercase tracking-[0.2em] text-[#B29432]">
+            <p className="text-xs uppercase tracking-[0.2em] text-[#B9974F]">
               Pune, Maharashtra, India
             </p>
             <p className="text-sm text-[#D8D2C6]/85 leading-relaxed max-w-sm">
@@ -27,7 +27,7 @@ export function Footer() {
               development, strategic investments, asset aggregation, and
               long-term partnerships.
             </p>
-            <p className="font-editorial italic text-lg text-[#B29432]">
+            <p className="font-editorial italic text-lg text-[#B9974F]">
               {COMPANY_INFO.tagline}
             </p>
           </div>
@@ -155,7 +155,7 @@ export function Footer() {
             <div className="pt-2 flex flex-wrap gap-3">
               <Link
                 href="/#contact"
-                className="inline-flex items-center gap-1.5 px-4 py-2 border border-[#B9974F]/60 text-xs uppercase tracking-[0.12em] text-[#B9974F] hover:bg-[#B9974F] hover:text-[#17211E] transition-colors"
+                className="inline-flex items-center gap-1.5 px-4 py-2 border border-[#B9974F]/60 text-xs uppercase tracking-[0.12em] text-[#B9974F] hover:bg-[#B9974F] hover:text-[#1E4D42] transition-colors"
               >
                 Schedule a Meeting
                 <ArrowUpRight className="w-3.5 h-3.5" />
@@ -164,7 +164,7 @@ export function Footer() {
                 href={COMPANY_INFO.whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 px-4 py-2 border border-[#D8D2C6]/25 text-xs uppercase tracking-[0.12em] text-[#F5F2EA] hover:border-[#B9974F] transition-colors"
+                className="inline-flex items-center gap-1.5 px-4 py-2 border border-[#D8D2C6]/25 text-xs uppercase tracking-[0.12em] text-[#F8F5EF] hover:border-[#B9974F] transition-colors"
               >
                 WhatsApp
               </a>
@@ -175,7 +175,7 @@ export function Footer() {
         {/* Bottom Legal Bar */}
         <div className="pt-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4 text-xs text-[#D8D2C6]/65">
           <p>
-            © {new Date().getFullYear()} {COMPANY_INFO.name}. All rights reserved.{" "}
+            Â© {new Date().getFullYear()} {COMPANY_INFO.name}. All rights reserved.{" "}
             <span className="hidden sm:inline">
               | {COMPANY_INFO.descriptor}
             </span>
@@ -183,19 +183,19 @@ export function Footer() {
           <div className="flex flex-wrap items-center gap-6">
             <Link
               href="/legal/privacy-policy"
-              className="hover:text-[#F5F2EA] transition-colors"
+              className="hover:text-[#F8F5EF] transition-colors"
             >
               Privacy Policy
             </Link>
             <Link
               href="/legal/terms"
-              className="hover:text-[#F5F2EA] transition-colors"
+              className="hover:text-[#F8F5EF] transition-colors"
             >
               Terms &amp; Conditions
             </Link>
             <Link
               href="/legal/investment-disclaimer"
-              className="hover:text-[#F5F2EA] transition-colors"
+              className="hover:text-[#F8F5EF] transition-colors"
             >
               Investment Disclaimer
             </Link>
