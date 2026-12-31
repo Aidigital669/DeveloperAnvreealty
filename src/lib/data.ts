@@ -158,20 +158,6 @@ export const BUSINESS_VERTICALS: BusinessVerticalItem[] = [
     href: "/land-plotting",
   },
   {
-    slug: "barter-based-inventory-acquisition",
-    title: "Barter-Based Inventory Acquisition",
-    subtitle: "Execution & Material-Linked Inventory",
-    description:
-      "Acquiring completed or under-construction property inventory against agreed construction execution, contracting, or material supply.",
-    details: [
-      "Property inventory acquired against agreed construction contracting",
-      "Execution-linked and building-material supply barter arrangements",
-      "Capital-efficient consolidation for strategic resale or leasing",
-    ],
-    imageUrl: "/images/about-architecture.jpg",
-    href: "/business/asset-aggregation",
-  },
-  {
     slug: "redevelopment-projects",
     title: "Redevelopment Projects",
     subtitle: "Urban Renewal & Society Partnerships",
