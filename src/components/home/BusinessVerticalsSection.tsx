@@ -127,7 +127,7 @@ export function BusinessVerticalsSection() {
               lines={[
                 "Beyond Conventional",
                 <span key="l2" className="text-[#77776E]">
-                  Real Estate Development
+                  Business Verticals
                 </span>,
               ]}
               className="font-editorial text-4xl lg:text-5xl text-[#17211E] leading-[1.08]"
