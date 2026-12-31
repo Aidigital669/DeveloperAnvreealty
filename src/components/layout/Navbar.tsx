@@ -4,35 +4,20 @@ import { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { ChevronDown, Menu, X, ArrowUpRight } from "lucide-react";
-
-const BUSINESS_DROPDOWN = [
-  { label: "Our Business Overview", href: "/business" },
-  { label: "Real Estate Development", href: "/business/development" },
-  { label: "Strategic Investments", href: "/business/investments" },
-  { label: "Asset Aggregation", href: "/business/asset-aggregation" },
-  { label: "Industrial & Logistics", href: "/industrial-logistics" },
-  { label: "Healthcare Real Estate", href: "/healthcare-real-estate" },
-  { label: "Redevelopment", href: "/redevelopment" },
-  { label: "Land & Plotting", href: "/land-plotting" },
-];
+import { Menu, X, ArrowUpRight } from "lucide-react";
 
 const NAV_LINKS = [
   { label: "Home", href: "/" },
-  { label: "About", href: "/about" },
-  { label: "Our Business", href: "/business", hasDropdown: true },
-  { label: "Projects", href: "/projects" },
-  { label: "Investor Corridor", href: "/investor-corridor" },
-  { label: "Partnerships", href: "/partnerships" },
-  { label: "Insights", href: "/insights" },
-  { label: "Contact", href: "/contact" },
+  { label: "Business Verticals", href: "/#capabilities" },
+  { label: "Projects", href: "/#gallery" },
+  { label: "Investor Corridor", href: "/#investor-corridor" },
+  { label: "Contact", href: "/#contact" },
 ];
 
 export function Navbar() {
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [businessOpen, setBusinessOpen] = useState(false);
 
   const isHome = pathname === "/";
   const isAdmin = pathname.startsWith("/admin");
@@ -48,7 +33,6 @@ export function Navbar() {
 
   useEffect(() => {
     setMobileOpen(false);
-    setBusinessOpen(false);
   }, [pathname]);
 
   if (isAdmin) return null;
@@ -83,82 +67,27 @@ export function Navbar() {
           </span>
         </Link>
 
-        {/* Desktop Navigation */}
+        {/* Desktop Single-Page Navigation */}
         <nav
-          className="hidden lg:flex items-center gap-3 xl:gap-5 2xl:gap-6"
+          className="hidden lg:flex items-center gap-5 xl:gap-7"
           aria-label="Primary Navigation"
         >
-          {NAV_LINKS.map((item) => {
-            const active =
-              item.href === "/"
-                ? pathname === "/"
-                : pathname.startsWith(item.href);
-
-            if (item.hasDropdown) {
-              return (
-                <div
-                  key={item.label}
-                  className="relative shrink-0"
-                  onMouseEnter={() => setBusinessOpen(true)}
-                  onMouseLeave={() => setBusinessOpen(false)}
-                >
-                  <button
-                    type="button"
-                    onClick={() => setBusinessOpen((prev) => !prev)}
-                    className={`flex items-center gap-1 text-[10.5px] xl:text-[11px] uppercase tracking-[0.1em] xl:tracking-[0.12em] py-2 whitespace-nowrap transition-colors ${
-                      active
-                        ? "text-[#B9974F]"
-                        : "text-[#F5F2EA]/90 hover:text-[#B9974F]"
-                    }`}
-                  >
-                    {item.label}
-                    <ChevronDown className="w-3.5 h-3.5 shrink-0" />
-                  </button>
-
-                  {businessOpen && (
-                    <div className="absolute left-0 top-full pt-2 w-72">
-                      <div className="bg-[#17211E] border border-[#D8D2C6]/20 shadow-2xl py-2">
-                        {BUSINESS_DROPDOWN.map((sub) => (
-                          <Link
-                            key={sub.href}
-                            href={sub.href}
-                            className={`block px-5 py-2.5 text-xs tracking-[0.06em] transition-colors ${
-                              pathname === sub.href
-                                ? "text-[#B9974F] bg-[#26332E]/60"
-                                : "text-[#F5F2EA]/85 hover:text-[#B9974F] hover:bg-[#26332E]/40"
-                            }`}
-                          >
-                            {sub.label}
-                          </Link>
-                        ))}
-                      </div>
-                    </div>
-                  )}
-                </div>
-              );
-            }
-
-            return (
-              <Link
-                key={item.label}
-                href={item.href}
-                className={`text-[10.5px] xl:text-[11px] uppercase tracking-[0.1em] xl:tracking-[0.12em] py-2 whitespace-nowrap shrink-0 transition-colors ${
-                  active
-                    ? "text-[#B9974F]"
-                    : "text-[#F5F2EA]/90 hover:text-[#B9974F]"
-                }`}
-              >
-                {item.label}
-              </Link>
-            );
-          })}
+          {NAV_LINKS.map((item) => (
+            <Link
+              key={item.label}
+              href={item.href}
+              className="text-[11px] uppercase tracking-[0.12em] py-2 whitespace-nowrap shrink-0 text-[#F5F2EA]/90 hover:text-[#B9974F] transition-colors"
+            >
+              {item.label}
+            </Link>
+          ))}
         </nav>
 
         {/* Primary Header CTA */}
         <div className="hidden lg:flex items-center gap-3 shrink-0">
           <Link
-            href="/investor-corridor#enquire"
-            className="inline-flex items-center gap-1.5 px-3.5 xl:px-4 py-2 xl:py-2.5 bg-[#B29432] text-[#17211E] text-[10.5px] xl:text-[11px] font-semibold uppercase tracking-[0.08em] xl:tracking-[0.1em] whitespace-nowrap hover:bg-[#C6A746] transition-colors"
+            href="/#investor-corridor"
+            className="inline-flex items-center gap-1.5 px-4 py-2.5 bg-[#B29432] text-[#17211E] text-[11px] font-semibold uppercase tracking-[0.1em] whitespace-nowrap hover:bg-[#C6A746] transition-colors"
           >
             Explore Investment Opportunities
             <ArrowUpRight className="w-3.5 h-3.5 shrink-0" />
@@ -181,48 +110,23 @@ export function Navbar() {
         <div className="lg:hidden absolute top-[72px] left-0 right-0 bg-[#17211E] border-t border-[#D8D2C6]/15 max-h-[calc(100dvh-72px)] overflow-y-auto shadow-2xl">
           <div className="px-6 py-6 flex flex-col gap-1">
             {NAV_LINKS.map((item) => (
-              <div key={item.label} className="border-b border-[#D8D2C6]/10 py-2">
-                {item.hasDropdown ? (
-                  <div>
-                    <button
-                      type="button"
-                      onClick={() => setBusinessOpen((prev) => !prev)}
-                      className="w-full flex items-center justify-between py-2 text-sm uppercase tracking-[0.12em] text-[#F5F2EA]"
-                    >
-                      <span>{item.label}</span>
-                      <ChevronDown
-                        className={`w-4 h-4 transition-transform ${
-                          businessOpen ? "rotate-180" : ""
-                        }`}
-                      />
-                    </button>
-                    {businessOpen && (
-                      <div className="pl-4 pb-2 flex flex-col gap-1.5">
-                        {BUSINESS_DROPDOWN.map((sub) => (
-                          <Link
-                            key={sub.href}
-                            href={sub.href}
-                            className="py-1.5 text-xs text-[#D8D2C6]/85 hover:text-[#B9974F]"
-                          >
-                            {sub.label}
-                          </Link>
-                        ))}
-                      </div>
-                    )}
-                  </div>
-                ) : (
-                  <Link
-                    href={item.href}
-                    className="block py-2 text-sm uppercase tracking-[0.12em] text-[#F5F2EA] hover:text-[#B9974F]"
-                  >
-                    {item.label}
-                  </Link>
-                )}
+              <div
+                key={item.label}
+                className="border-b border-[#D8D2C6]/10 py-2"
+              >
+                <Link
+                  href={item.href}
+                  onClick={() => setMobileOpen(false)}
+                  className="block py-2 text-sm uppercase tracking-[0.12em] text-[#F5F2EA] hover:text-[#B9974F]"
+                >
+                  {item.label}
+                </Link>
               </div>
             ))}
             <div className="pt-5">
               <Link
-                href="/investor-corridor#enquire"
+                href="/#investor-corridor"
+                onClick={() => setMobileOpen(false)}
                 className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 bg-[#B9974F] text-[#17211E] text-xs font-semibold uppercase tracking-[0.12em]"
               >
                 Explore Investment Opportunities

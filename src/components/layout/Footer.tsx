@@ -39,37 +39,37 @@ export function Footer() {
             </h3>
             <ul className="space-y-2.5 text-sm text-[#D8D2C6]/80">
               <li>
-                <Link href="/business/development" className="hover:text-white transition-colors">
+                <Link href="/#capabilities" className="hover:text-white transition-colors">
                   Real Estate Development
                 </Link>
               </li>
               <li>
-                <Link href="/business/investments" className="hover:text-white transition-colors">
+                <Link href="/#capabilities" className="hover:text-white transition-colors">
                   Strategic Equity Investments
                 </Link>
               </li>
               <li>
-                <Link href="/business/asset-aggregation" className="hover:text-white transition-colors">
-                  Bulk &amp; Barter Asset Aggregation
+                <Link href="/#capabilities" className="hover:text-white transition-colors">
+                  Bulk Asset Aggregation
                 </Link>
               </li>
               <li>
-                <Link href="/industrial-logistics" className="hover:text-white transition-colors">
+                <Link href="/#capabilities" className="hover:text-white transition-colors">
                   Industrial &amp; Logistics Parks
                 </Link>
               </li>
               <li>
-                <Link href="/healthcare-real-estate" className="hover:text-white transition-colors">
+                <Link href="/#capabilities" className="hover:text-white transition-colors">
                   Healthcare Real Estate
                 </Link>
               </li>
               <li>
-                <Link href="/redevelopment" className="hover:text-white transition-colors">
+                <Link href="/#capabilities" className="hover:text-white transition-colors">
                   Urban Redevelopment
                 </Link>
               </li>
               <li>
-                <Link href="/land-plotting" className="hover:text-white transition-colors">
+                <Link href="/#capabilities" className="hover:text-white transition-colors">
                   Land &amp; Plotting Initiatives
                 </Link>
               </li>
@@ -79,32 +79,32 @@ export function Footer() {
           {/* Corporate & Investor Corridor */}
           <div className="lg:col-span-2 space-y-4">
             <h3 className="text-xs uppercase tracking-[0.18em] text-[#B9974F]">
-              Enterprise
+              Navigation
             </h3>
             <ul className="space-y-2.5 text-sm text-[#D8D2C6]/80">
               <li>
-                <Link href="/about" className="hover:text-white transition-colors">
-                  About ANV REEALTY
+                <Link href="/" className="hover:text-white transition-colors">
+                  Home
                 </Link>
               </li>
               <li>
-                <Link href="/projects" className="hover:text-white transition-colors">
+                <Link href="/#capabilities" className="hover:text-white transition-colors">
+                  Business Verticals
+                </Link>
+              </li>
+              <li>
+                <Link href="/#gallery" className="hover:text-white transition-colors">
                   Project Portfolio
                 </Link>
               </li>
               <li>
-                <Link href="/investor-corridor" className="hover:text-white transition-colors">
+                <Link href="/#investor-corridor" className="hover:text-white transition-colors">
                   ANV Investor Corridor
                 </Link>
               </li>
               <li>
-                <Link href="/partnerships" className="hover:text-white transition-colors">
-                  Strategic Partnerships
-                </Link>
-              </li>
-              <li>
-                <Link href="/insights" className="hover:text-white transition-colors">
-                  Insights &amp; Perspectives
+                <Link href="/#contact" className="hover:text-white transition-colors">
+                  Contact Us
                 </Link>
               </li>
               <li>
@@ -154,7 +154,7 @@ export function Footer() {
             </div>
             <div className="pt-2 flex flex-wrap gap-3">
               <Link
-                href="/contact"
+                href="/#contact"
                 className="inline-flex items-center gap-1.5 px-4 py-2 border border-[#B9974F]/60 text-xs uppercase tracking-[0.12em] text-[#B9974F] hover:bg-[#B9974F] hover:text-[#17211E] transition-colors"
               >
                 Schedule a Meeting

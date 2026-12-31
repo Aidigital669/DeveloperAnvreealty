@@ -1,8 +1,5 @@
-import Image from "next/image";
 import Link from "next/link";
 import {
-  ArrowRight,
-  ArrowUpRight,
   Building2,
   MapPin,
   Phone,
@@ -64,22 +61,13 @@ export default function HomePage() {
 
           {/* 2. Participation Process: How ANV Investor Corridor Works */}
           <div>
-            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 lg:mb-10">
-              <div>
-                <p className="text-xs uppercase tracking-[0.22em] text-[#B9974F] mb-2">
-                  Participation Process
-                </p>
-                <h3 className="font-editorial text-3xl text-white">
-                  How ANV Investor Corridor Works
-                </h3>
-              </div>
-              <Link
-                href="/investor-corridor"
-                className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.16em] text-[#B9974F] hover:text-white"
-              >
-                Full Investor Corridor Desk
-                <ArrowRight className="w-4 h-4" />
-              </Link>
+            <div className="mb-8 lg:mb-10">
+              <p className="text-xs uppercase tracking-[0.22em] text-[#B9974F] mb-2">
+                Participation Process
+              </p>
+              <h3 className="font-editorial text-3xl text-white">
+                How ANV Investor Corridor Works
+              </h3>
             </div>
 
             <div

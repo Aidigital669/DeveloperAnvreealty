@@ -216,10 +216,10 @@ export function PinnedGallerySection() {
                   {project.summary}
                 </p>
                 <Link
-                  href="/projects"
+                  href="/#contact"
                   className="inline-flex items-center gap-1.5 mt-3.5 md:mt-7 text-[11px] uppercase tracking-[0.24em] md:tracking-[0.26em] text-[#F2EEE8] border-b border-[#F2EEE8]/40 pb-1 hover:border-[#B9974F] hover:text-[#B9974F] transition-colors"
                 >
-                  View Portfolio
+                  Enquire About Project
                   <ArrowUpRight className="w-3.5 h-3.5" />
                 </Link>
               </div>
