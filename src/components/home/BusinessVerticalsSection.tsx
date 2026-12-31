@@ -5,7 +5,7 @@ import dynamic from "next/dynamic";
 import Image from "next/image";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
-import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowRight, Check } from "lucide-react";
 import { BUSINESS_VERTICALS } from "@/lib/data";
 import { RevealLines } from "@/components/ui/RevealText";
 
@@ -183,17 +183,16 @@ export function BusinessVerticalsSection() {
                       </h3>
                     </div>
 
-                    <Link
-                      href={vertical.href}
-                      aria-label={`Explore ${vertical.title}`}
+                    <span
+                      aria-hidden="true"
                       className={`p-2 transition-all duration-300 ${
                         isActive
                           ? "text-[#B9974F] translate-x-0 opacity-100"
-                          : "text-[#77776E] opacity-50 group-hover:opacity-100"
+                          : "text-[#77776E] opacity-40 group-hover:opacity-85"
                       }`}
                     >
-                      <ArrowUpRight className="w-5 h-5" />
-                    </Link>
+                      <ArrowRight className="w-4 h-4" />
+                    </span>
                   </div>
 
                   {/* Smooth Accordion Detail on Active Row */}
@@ -206,20 +205,13 @@ export function BusinessVerticalsSection() {
                         transition={{ duration: 0.32, ease: [0.2, 0.8, 0.2, 1] }}
                         className="overflow-hidden"
                       >
-                        <div className="pl-10 pt-3 pr-6 space-y-3">
+                        <div className="pl-10 pt-3 pr-6 space-y-2">
                           <p className="text-[11px] uppercase tracking-[0.18em] text-[#B9974F]">
                             {vertical.subtitle}
                           </p>
                           <p className="text-sm text-[#77776E] leading-relaxed">
                             {vertical.description}
                           </p>
-                          <Link
-                            href={vertical.href}
-                            className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#17211E] hover:text-[#B9974F] pt-1"
-                          >
-                            <span>Explore Capability</span>
-                            <ArrowRight className="w-3.5 h-3.5" />
-                          </Link>
                         </div>
                       </motion.div>
                     )}
@@ -229,14 +221,14 @@ export function BusinessVerticalsSection() {
             })}
           </div>
 
-          {/* Right: Sticky Editorial Architectural Visual Frame */}
+          {/* Right: Sticky Blurred Photo Frame with Overlaid Inner Details */}
           <div className="lg:col-span-6">
-            <div className="lg:sticky lg:top-28 relative h-[320px] sm:h-[440px] lg:h-[600px] w-full overflow-hidden bg-[#17211E] border border-[#D8D2C6] shadow-[0_30px_70px_-20px_rgba(23,33,30,0.28)]">
+            <div className="lg:sticky lg:top-28 relative min-h-[440px] sm:min-h-[500px] lg:h-[620px] w-full overflow-hidden bg-[#17211E] border border-[#D8D2C6] shadow-[0_30px_70px_-20px_rgba(23,33,30,0.28)] flex flex-col justify-between">
               <AnimatePresence mode="wait">
                 <motion.div
                   key={active.slug}
-                  initial={{ opacity: 0, scale: 1.06 }}
-                  animate={{ opacity: 1, scale: 1 }}
+                  initial={{ opacity: 0, scale: 1.08 }}
+                  animate={{ opacity: 1, scale: 1.04 }}
                   exit={{ opacity: 0 }}
                   transition={{ duration: 0.5, ease: [0.2, 0.8, 0.2, 1] }}
                   className="absolute inset-0"
@@ -246,31 +238,63 @@ export function BusinessVerticalsSection() {
                     alt={active.title}
                     fill
                     sizes="(max-width: 1024px) 100vw, 50vw"
-                    className="object-cover"
+                    className="object-cover blur-[5px] scale-105"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#17211E]/90 via-[#17211E]/25 to-transparent" />
+                  <div className="absolute inset-0 bg-[#17211E]/65" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#17211E] via-[#17211E]/75 to-[#17211E]/45" />
                 </motion.div>
               </AnimatePresence>
 
-              {/* Bottom Editorial Caption Plate */}
-              <div className="absolute inset-x-0 bottom-0 p-7 sm:p-9 z-10 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-                <div>
-                  <p className="text-[11px] uppercase tracking-[0.22em] text-[#B9974F] mb-2">
-                    {String(activeIdx + 1).padStart(2, "0")} /{" "}
-                    {BUSINESS_VERTICALS.length} • {active.subtitle}
-                  </p>
-                  <h4 className="font-editorial text-3xl sm:text-4xl text-white leading-tight">
-                    {active.title}
-                  </h4>
-                </div>
-                <Link
-                  href={active.href}
-                  className="inline-flex items-center gap-2 px-5 py-3 bg-[#B9974F] text-[#17211E] text-xs font-semibold uppercase tracking-[0.14em] hover:bg-[#cbb06e] transition-colors shrink-0 self-start sm:self-end"
-                >
-                  View Vertical
-                  <ArrowUpRight className="w-4 h-4" />
-                </Link>
+              {/* Top Eyebrow */}
+              <div className="relative z-10 p-6 sm:p-9 pb-0 flex items-center justify-between gap-4">
+                <p className="text-[11px] uppercase tracking-[0.22em] text-[#B9974F]">
+                  {String(activeIdx + 1).padStart(2, "0")} /{" "}
+                  {BUSINESS_VERTICALS.length} • {active.subtitle}
+                </p>
               </div>
+
+              {/* Overlaid Inner Page Details */}
+              <AnimatePresence mode="wait">
+                <motion.div
+                  key={active.slug}
+                  initial={{ opacity: 0, y: 10 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: -6 }}
+                  transition={{ duration: 0.3, ease: [0.2, 0.8, 0.2, 1] }}
+                  className="relative z-10 p-6 sm:p-9 space-y-5 mt-auto"
+                >
+                  <div className="space-y-2">
+                    <h4 className="font-editorial text-3xl sm:text-4xl text-white leading-tight">
+                      {active.title}
+                    </h4>
+                    <p className="text-sm text-[#D8D2C6]/85 leading-relaxed max-w-lg">
+                      {active.description}
+                    </p>
+                  </div>
+
+                  <ul className="space-y-2.5 border-t border-[#D8D2C6]/20 pt-4">
+                    {active.details.map((detail) => (
+                      <li
+                        key={detail}
+                        className="flex items-start gap-2.5 text-xs sm:text-sm text-[#F5F2EA]/95"
+                      >
+                        <Check className="w-4 h-4 text-[#B9974F] shrink-0 mt-0.5" />
+                        <span className="leading-snug">{detail}</span>
+                      </li>
+                    ))}
+                  </ul>
+
+                  <div className="pt-2">
+                    <Link
+                      href="#contact"
+                      className="inline-flex items-center gap-2 px-5 py-3 bg-[#B9974F] text-[#17211E] text-xs font-semibold uppercase tracking-[0.14em] hover:bg-[#cbb06e] transition-colors"
+                    >
+                      Enquire About This Vertical
+                      <ArrowRight className="w-4 h-4" />
+                    </Link>
+                  </div>
+                </motion.div>
+              </AnimatePresence>
             </div>
           </div>
         </div>

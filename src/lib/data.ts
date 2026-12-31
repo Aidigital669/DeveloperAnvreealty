@@ -23,6 +23,7 @@ export interface BusinessVerticalItem {
   title: string;
   subtitle: string;
   description: string;
+  details: string[];
   imageUrl: string;
   href: string;
 }
@@ -103,6 +104,13 @@ export const BUSINESS_VERTICALS: BusinessVerticalItem[] = [
     subtitle: "Residential, Mixed-Use & Commercial",
     description:
       "End-to-end conceptualisation, design coordination, approvals, and execution of urban residential and commercial developments.",
+    details: [
+      "Residential Apartments & Premium Urban Housing",
+      "Commercial Office & Retail Mixed-Use Developments",
+      "Joint Development Agreements (JDA) with Landowners",
+      "Construction & Project Management Oversight",
+      "Quality Assurance, Billing Control & Schedule Governance",
+    ],
     imageUrl: "/images/project-residential.jpg",
     href: "/business/development",
   },
@@ -112,6 +120,12 @@ export const BUSINESS_VERTICALS: BusinessVerticalItem[] = [
     subtitle: "Project-Level Capital Participation",
     description:
       "Selective equity participation in ongoing and upcoming developments at attractive entry valuations across Pune's key corridors.",
+    details: [
+      "Project Equity Participation in vetted residential & commercial builds",
+      "Early-Stage Participation across land, pre-launch & construction",
+      "Structured land banking, industrial parks & healthcare assets",
+      "Privately structured and subject to formal regulatory & legal review",
+    ],
     imageUrl: "/images/investor-corridor.jpg",
     href: "/business/investments",
   },
@@ -121,6 +135,11 @@ export const BUSINESS_VERTICALS: BusinessVerticalItem[] = [
     subtitle: "Wholesale Asset Aggregation",
     description:
       "Negotiated acquisition of multiple residential or commercial units from developers to unlock wholesale pricing advantages.",
+    details: [
+      "Negotiated wholesale acquisition of multiple residential or commercial units",
+      "Velocity capital partnerships with developers at attractive entry terms",
+      "Ready-inventory strategy for resale, corporate leasing, or rental yield",
+    ],
     imageUrl: "/images/project-commercial.jpg",
     href: "/business/asset-aggregation",
   },
@@ -130,6 +149,11 @@ export const BUSINESS_VERTICALS: BusinessVerticalItem[] = [
     subtitle: "Land Banking & Contiguous Assembly",
     description:
       "Strategic sourcing, title diligence, aggregation, and land banking for residential, plotted, and industrial developments.",
+    details: [
+      "Contiguous land sourcing and comprehensive title verification",
+      "Demarcated plotting with internal roads and basic utilities",
+      "Long-term land banking across Mulshi & Saswad growth corridors",
+    ],
     imageUrl: "/images/project-plotting.jpg",
     href: "/land-plotting",
   },
@@ -139,6 +163,11 @@ export const BUSINESS_VERTICALS: BusinessVerticalItem[] = [
     subtitle: "Execution & Material-Linked Inventory",
     description:
       "Acquiring completed or under-construction property inventory against agreed construction execution, contracting, or material supply.",
+    details: [
+      "Property inventory acquired against agreed construction contracting",
+      "Execution-linked and building-material supply barter arrangements",
+      "Capital-efficient consolidation for strategic resale or leasing",
+    ],
     imageUrl: "/images/about-architecture.jpg",
     href: "/business/asset-aggregation",
   },
@@ -148,6 +177,12 @@ export const BUSINESS_VERTICALS: BusinessVerticalItem[] = [
     subtitle: "Urban Renewal & Society Partnerships",
     description:
       "Partnering with housing societies and urban landowners to transform ageing structures into modern, compliant developments.",
+    details: [
+      "Comprehensive legal, title, and DCR / FSI / TDR feasibility study",
+      "Transparent member entitlement and corpus structuring",
+      "RERA-compliant documentation and milestone reporting",
+      "Upcoming 60,000 sq. ft. Codename D mandate in Aundh, Pune",
+    ],
     imageUrl: "/images/hero-architecture.jpg",
     href: "/redevelopment",
   },
@@ -157,6 +192,11 @@ export const BUSINESS_VERTICALS: BusinessVerticalItem[] = [
     subtitle: "Infra-Ready Land Parcels",
     description:
       "Curating demarcated, infrastructure-backed plotted developments across scenic and high-growth corridors such as Mulshi and Saswad.",
+    details: [
+      "Mulshi & Saswad plotting initiatives with clear title diligence",
+      "Demarcated land parcels with internal roads and utilities",
+      "Project-specific structuring for long-term land banking & exit",
+    ],
     imageUrl: "/images/project-plotting.jpg",
     href: "/land-plotting",
   },
@@ -166,6 +206,11 @@ export const BUSINESS_VERTICALS: BusinessVerticalItem[] = [
     subtitle: "Warehousing & Built-to-Suit Parks",
     description:
       "Developing industrial parks, warehousing hubs, factory buildings, and built-to-suit facilities in manufacturing belts like Talegaon.",
+    details: [
+      "Industrial Parks, Grade-A Warehousing & Logistics Hubs",
+      "Factory Buildings & Built-to-Suit Facilities for 3PL & manufacturing",
+      "Featured 40-Acre Industrial & Logistics Park mandate in Talegaon, Pune",
+    ],
     imageUrl: "/images/project-industrial.jpg",
     href: "/industrial-logistics",
   },
@@ -175,6 +220,11 @@ export const BUSINESS_VERTICALS: BusinessVerticalItem[] = [
     subtitle: "Clinical Infrastructure Development",
     description:
       "Developing and structuring multispeciality hospital buildings, medical centres, and diagnostic facilities for qualified healthcare operators.",
+    details: [
+      "Multispeciality Hospital Buildings, Medical Centres & Diagnostics",
+      "Compliant floor plates, high-capacity MEP & medical gas zoning",
+      "Real estate structuring only — clinical operations run by operators",
+    ],
     imageUrl: "/images/project-healthcare.jpg",
     href: "/healthcare-real-estate",
   },
@@ -184,6 +234,11 @@ export const BUSINESS_VERTICALS: BusinessVerticalItem[] = [
     subtitle: "Execution Discipline & Cost Control",
     description:
       "Contracting, engineering oversight, quality assurance, and schedule governance across complex residential and institutional builds.",
+    details: [
+      "Civil, structural, MEP & finishing execution discipline",
+      "Cost engineering, billing control & schedule governance",
+      "Underwriting backed by Viraj Projects' 30+ year execution pedigree",
+    ],
     imageUrl: "/images/project-commercial.jpg",
     href: "/business/development",
   },
