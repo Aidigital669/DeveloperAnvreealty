@@ -62,7 +62,7 @@ export function Navbar() {
             priority
             className="h-8 sm:h-9 xl:h-10 w-auto object-contain"
           />
-          <span className="text-[7px] sm:text-[8px] uppercase tracking-[0.12em] text-[#1E4D42]/85 leading-none mt-1 whitespace-nowrap">
+          <span className="text-[7px] sm:text-[8px] font-medium uppercase tracking-[0.12em] text-black leading-none mt-1 whitespace-nowrap">
             INTEGRATED REAL ESTATE DEVELOPMENT, INVESTMENT
           </span>
         </Link>
