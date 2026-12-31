@@ -245,14 +245,6 @@ export function BusinessVerticalsSection() {
                 </motion.div>
               </AnimatePresence>
 
-              {/* Top Eyebrow */}
-              <div className="relative z-10 p-6 sm:p-9 pb-0 flex items-center justify-between gap-4">
-                <p className="text-[11px] uppercase tracking-[0.22em] text-[#B9974F]">
-                  {String(activeIdx + 1).padStart(2, "0")} /{" "}
-                  {BUSINESS_VERTICALS.length} • {active.subtitle}
-                </p>
-              </div>
-
               {/* Overlaid Inner Page Details */}
               <AnimatePresence mode="wait">
                 <motion.div
