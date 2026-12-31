@@ -131,7 +131,7 @@ export function BusinessVerticalsSection() {
               ANV REEALTY participates across the complete real estate
               lifecycle—from land acquisition and strategic investment to
               development, construction governance, inventory aggregation, and
-              asset monetisation across our core business verticals.
+              Construction Material.
             </p>
           </div>
         </div>
