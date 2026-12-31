@@ -36,8 +36,8 @@
   --color-anv-gold: var(--anv-gold);
   --color-anv-text: var(--anv-text);
   --color-anv-muted: var(--anv-text-muted);
-  --font-serif: var(--font-cormorant), Georgia, serif;
-  --font-sans: var(--font-manrope), system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-display), Georgia, serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
 }
 
 html {
@@ -52,7 +52,7 @@ html {
 body {
   background-color: var(--anv-ivory);
   color: var(--anv-text);
-  font-family: var(--font-manrope), system-ui, -apple-system, sans-serif;
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
   max-width: 100%;
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
@@ -162,7 +162,7 @@ body {
 }
 
 .font-editorial {
-  font-family: var(--font-cormorant), Georgia, serif;
+  font-family: var(--font-display), Georgia, serif;
 }
 
 .tabular-nums-clean {
