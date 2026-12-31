@@ -98,6 +98,15 @@ export const LIFECYCLE_STAGES = [
 
 export const BUSINESS_VERTICALS: BusinessVerticalItem[] = [
   {
+    slug: "real-estate-development",
+    title: "Real Estate Development",
+    subtitle: "Residential, Mixed-Use & Commercial",
+    description:
+      "End-to-end conceptualisation, design coordination, approvals, and execution of urban residential and commercial developments.",
+    imageUrl: "/images/project-residential.jpg",
+    href: "/business/development",
+  },
+  {
     slug: "strategic-equity-investments",
     title: "Strategic Equity Investments",
     subtitle: "Project-Level Capital Participation",
@@ -116,24 +125,6 @@ export const BUSINESS_VERTICALS: BusinessVerticalItem[] = [
     href: "/business/asset-aggregation",
   },
   {
-    slug: "barter-based-inventory-acquisition",
-    title: "Barter-Based Inventory Acquisition",
-    subtitle: "Execution & Material-Linked Inventory",
-    description:
-      "Acquiring completed or under-construction property inventory against agreed construction execution, contracting, or material supply.",
-    imageUrl: "/images/about-architecture.jpg",
-    href: "/business/asset-aggregation",
-  },
-  {
-    slug: "real-estate-development",
-    title: "Real Estate Development",
-    subtitle: "Residential, Mixed-Use & Commercial",
-    description:
-      "End-to-end conceptualisation, design coordination, approvals, and execution of urban residential and commercial developments.",
-    imageUrl: "/images/project-residential.jpg",
-    href: "/business/development",
-  },
-  {
     slug: "land-acquisition-aggregation",
     title: "Land Acquisition & Aggregation",
     subtitle: "Land Banking & Contiguous Assembly",
@@ -141,6 +132,15 @@ export const BUSINESS_VERTICALS: BusinessVerticalItem[] = [
       "Strategic sourcing, title diligence, aggregation, and land banking for residential, plotted, and industrial developments.",
     imageUrl: "/images/project-plotting.jpg",
     href: "/land-plotting",
+  },
+  {
+    slug: "barter-based-inventory-acquisition",
+    title: "Barter-Based Inventory Acquisition",
+    subtitle: "Execution & Material-Linked Inventory",
+    description:
+      "Acquiring completed or under-construction property inventory against agreed construction execution, contracting, or material supply.",
+    imageUrl: "/images/about-architecture.jpg",
+    href: "/business/asset-aggregation",
   },
   {
     slug: "redevelopment-projects",
