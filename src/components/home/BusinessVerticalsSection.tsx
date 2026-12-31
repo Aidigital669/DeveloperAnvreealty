@@ -234,7 +234,7 @@ export function BusinessVerticalsSection() {
 
           {/* Right: Sticky Blurred Photo Frame with Centered Overlaid Inner Details */}
           <div className="lg:col-span-6">
-            <div className="lg:sticky lg:top-28 relative min-h-[460px] sm:min-h-[520px] lg:min-h-[580px] w-full overflow-hidden bg-[#17211E] border border-[#D8D2C6] shadow-[0_30px_70px_-20px_rgba(23,33,30,0.28)] flex items-center justify-center">
+            <div className="lg:sticky lg:top-24 relative min-h-[460px] sm:min-h-[520px] lg:min-h-[560px] w-full overflow-hidden bg-[#17211E] border border-[#D8D2C6] shadow-[0_30px_70px_-20px_rgba(23,33,30,0.28)] flex items-center justify-center">
               <AnimatePresence mode="wait">
                 <motion.div
                   key={active.slug}
@@ -264,18 +264,22 @@ export function BusinessVerticalsSection() {
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -6 }}
                   transition={{ duration: 0.3, ease: [0.2, 0.8, 0.2, 1] }}
-                  className="relative z-10 w-full p-8 sm:p-12 lg:p-14 flex flex-col items-center text-center space-y-6"
+                  className={`relative z-10 w-full flex flex-col items-center text-center ${
+                    active.slug === "construction-project-management"
+                      ? "p-6 sm:p-8 lg:p-9 space-y-3.5"
+                      : "p-8 sm:p-12 lg:p-14 space-y-6"
+                  }`}
                 >
                   {active.slug === "construction-project-management" ? (
                     <>
-                      <div className="space-y-2 max-w-lg mx-auto">
-                        <p className="text-[11px] uppercase tracking-[0.2em] text-[#B9974F]">
+                      <div className="space-y-1.5 max-w-lg mx-auto">
+                        <p className="text-[10.5px] uppercase tracking-[0.2em] text-[#B9974F]">
                           {VIRAJ_PROJECTS_CREDENTIALS.subheading}
                         </p>
-                        <h4 className="font-editorial text-2xl sm:text-3xl text-white leading-tight">
+                        <h4 className="font-editorial text-2xl sm:text-[28px] text-white leading-tight">
                           {VIRAJ_PROJECTS_CREDENTIALS.heading}
                         </h4>
-                        <p className="text-xs sm:text-sm text-[#D8D2C6]/85 leading-relaxed">
+                        <p className="text-xs text-[#D8D2C6]/85 leading-relaxed">
                           Management-level strategic association with{" "}
                           <strong className="text-white">Viraj Projects</strong>,
                           bringing civil contracting and large-scale execution
@@ -283,47 +287,47 @@ export function BusinessVerticalsSection() {
                         </p>
                       </div>
 
-                      <div className="grid grid-cols-2 gap-3 w-full max-w-md mx-auto">
-                        <div className="border border-[#D8D2C6]/25 bg-[#17211E]/70 p-3 text-center">
-                          <p className="font-editorial text-2xl text-white tabular-nums-clean">
+                      <div className="grid grid-cols-2 gap-2.5 w-full max-w-lg mx-auto">
+                        <div className="border border-[#D8D2C6]/25 bg-[#17211E]/70 py-2 px-3 text-center">
+                          <p className="font-editorial text-xl sm:text-2xl text-white tabular-nums-clean leading-none">
                             {VIRAJ_PROJECTS_CREDENTIALS.established}
                           </p>
-                          <p className="text-[10px] uppercase tracking-[0.14em] text-[#D8D2C6]/75 mt-0.5">
+                          <p className="text-[9.5px] uppercase tracking-[0.14em] text-[#D8D2C6]/75 mt-1">
                             Viraj Projects Est.
                           </p>
                         </div>
-                        <div className="border border-[#D8D2C6]/25 bg-[#17211E]/70 p-3 text-center">
-                          <p className="font-editorial text-2xl text-white tabular-nums-clean">
+                        <div className="border border-[#D8D2C6]/25 bg-[#17211E]/70 py-2 px-3 text-center">
+                          <p className="font-editorial text-xl sm:text-2xl text-white tabular-nums-clean leading-none">
                             75+
                           </p>
-                          <p className="text-[10px] uppercase tracking-[0.14em] text-[#D8D2C6]/75 mt-0.5">
+                          <p className="text-[9.5px] uppercase tracking-[0.14em] text-[#D8D2C6]/75 mt-1">
                             Projects Executed
                           </p>
                         </div>
                       </div>
 
-                      <div className="w-full max-w-md mx-auto divide-y divide-[#D8D2C6]/15 border-y border-[#D8D2C6]/15 text-left">
+                      <div className="w-full max-w-lg mx-auto divide-y divide-[#D8D2C6]/15 border-y border-[#D8D2C6]/15 text-left">
                         {VIRAJ_PROJECTS_CREDENTIALS.selectedExamples.map((ex) => (
                           <div
                             key={ex.name}
-                            className="py-2 flex items-center justify-between gap-3"
+                            className="py-1.5 flex items-center justify-between gap-3"
                           >
                             <div className="min-w-0">
-                              <p className="font-editorial text-base text-white truncate">
+                              <p className="font-editorial text-sm sm:text-[15px] text-white leading-snug">
                                 {ex.name}
                               </p>
-                              <p className="text-[11px] text-[#D8D2C6]/70 truncate">
+                              <p className="text-[10.5px] text-[#D8D2C6]/70">
                                 {ex.sector}
                               </p>
                             </div>
-                            <span className="text-[10px] uppercase tracking-[0.1em] text-[#B9974F] border border-[#B9974F]/40 px-2 py-0.5 shrink-0">
+                            <span className="text-[9.5px] uppercase tracking-[0.1em] text-[#B9974F] border border-[#B9974F]/40 px-2 py-0.5 shrink-0">
                               {ex.location}
                             </span>
                           </div>
                         ))}
                       </div>
 
-                      <p className="text-[10.5px] text-[#D8D2C6]/70 leading-relaxed max-w-md mx-auto border-l-2 border-[#B9974F] pl-3 text-left">
+                      <p className="text-[10px] text-[#D8D2C6]/70 leading-relaxed max-w-lg mx-auto border-l-2 border-[#B9974F] pl-3 text-left">
                         {VIRAJ_PROJECTS_CREDENTIALS.disclaimer}
                       </p>
                     </>
