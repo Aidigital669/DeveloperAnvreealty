@@ -38,26 +38,25 @@ export default function HomePage() {
       >
         <div className="max-w-[1440px] mx-auto px-5 sm:px-6 lg:px-12 space-y-14 lg:space-y-16">
           {/* 1. Header: ANV Investor Corridor */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end border-b border-[#D8D2C6]/15 pb-10">
-            <div data-anim="from-left" className="lg:col-span-7 space-y-4">
-              <p className="text-xs uppercase tracking-[0.24em] text-[#B9974F]">
-                ANV Investor Corridor
-              </p>
-              <h2 className="font-editorial text-4xl sm:text-5xl lg:text-6xl text-white leading-[1.06]">
-                Invest Together.
-                <br />
-                Develop Together.
-                <br />
-                <span className="italic text-[#B9974F]">Grow Together.</span>
-              </h2>
-            </div>
-            <div data-anim="from-right" className="lg:col-span-5">
-              <p className="text-sm sm:text-base text-[#D8D2C6]/85 leading-relaxed">
-                ANV Investor Corridor connects investors with selected real
-                estate development and investment opportunities through
-                project-specific participation models alongside ANV REEALTY.
-              </p>
-            </div>
+          <div
+            data-anim="from-left"
+            className="max-w-3xl space-y-5 border-b border-[#D8D2C6]/15 pb-10"
+          >
+            <p className="text-xs uppercase tracking-[0.24em] text-[#B9974F]">
+              ANV Investor Corridor
+            </p>
+            <h2 className="font-editorial text-4xl sm:text-5xl lg:text-6xl text-white leading-[1.06]">
+              Invest Together.
+              <br />
+              Develop Together.
+              <br />
+              <span className="italic text-[#B9974F]">Grow Together.</span>
+            </h2>
+            <p className="text-sm sm:text-base text-[#D8D2C6]/85 leading-relaxed max-w-xl">
+              ANV Investor Corridor connects investors with selected real estate
+              development and investment opportunities through project-specific
+              participation models alongside ANV REEALTY.
+            </p>
           </div>
 
           {/* 2. Participation Process: How ANV Investor Corridor Works */}
