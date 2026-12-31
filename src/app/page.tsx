@@ -36,11 +36,12 @@ export default function HomePage() {
       {/* SECTION 11 — ANV INVESTOR CORRIDOR */}
       <section
         id="investor-corridor"
-        className="py-24 lg:py-32 bg-[#17211E] text-[#F5F2EA]"
+        className="py-16 sm:py-24 lg:py-32 bg-[#17211E] text-[#F5F2EA]"
       >
-        <div className="max-w-[1440px] mx-auto px-6 lg:px-12">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start mb-16">
-            <div data-anim="from-left" className="lg:col-span-6 space-y-6">
+        <div className="max-w-[1440px] mx-auto px-5 sm:px-6 lg:px-12 space-y-14 lg:space-y-16">
+          {/* 1. Header: ANV Investor Corridor */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end border-b border-[#D8D2C6]/15 pb-10">
+            <div data-anim="from-left" className="lg:col-span-7 space-y-4">
               <p className="text-xs uppercase tracking-[0.24em] text-[#B9974F]">
                 ANV Investor Corridor
               </p>
@@ -51,36 +52,19 @@ export default function HomePage() {
                 <br />
                 <span className="italic text-[#B9974F]">Grow Together.</span>
               </h2>
-              <p className="text-base text-[#D8D2C6]/85 leading-relaxed max-w-xl">
+            </div>
+            <div data-anim="from-right" className="lg:col-span-5">
+              <p className="text-sm sm:text-base text-[#D8D2C6]/85 leading-relaxed">
                 ANV Investor Corridor connects investors with selected real
                 estate development and investment opportunities through
                 project-specific participation models alongside ANV REEALTY.
               </p>
             </div>
-
-            {/* Investor Enquiry Form Card */}
-            <div
-              data-anim="from-right"
-              className="lg:col-span-6 border border-[#D8D2C6]/20 bg-[#26332E]/50 p-7 lg:p-10"
-            >
-              <div className="flex items-center justify-between gap-4 border-b border-[#D8D2C6]/15 pb-5 mb-6">
-                <div>
-                  <h3 className="font-editorial text-2xl lg:text-3xl text-white">
-                    Explore Investment Opportunities
-                  </h3>
-                  <p className="text-xs text-[#D8D2C6]/75 mt-1">
-                    Submit your profile for project-specific mandate briefings.
-                  </p>
-                </div>
-                <ShieldCheck className="w-6 h-6 text-[#B9974F] shrink-0" />
-              </div>
-              <InvestorEnquiryForm dark />
-            </div>
           </div>
 
-          {/* How It Works 7-Step Journey */}
-          <div className="border-t border-[#D8D2C6]/15 pt-14">
-            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+          {/* 2. Participation Process: How ANV Investor Corridor Works */}
+          <div>
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 lg:mb-10">
               <div>
                 <p className="text-xs uppercase tracking-[0.22em] text-[#B9974F] mb-2">
                   Participation Process
@@ -119,8 +103,29 @@ export default function HomePage() {
                 </div>
               ))}
             </div>
+          </div>
 
-            <div className="mt-10 p-5 border border-[#D8D2C6]/15 bg-[#17211E] text-xs text-[#D8D2C6]/70 leading-relaxed">
+          {/* 3. Explore Investment Opportunities Form Card */}
+          <div className="max-w-4xl mx-auto">
+            <div
+              data-anim="from-up"
+              className="border border-[#D8D2C6]/20 bg-[#26332E]/50 p-6 sm:p-8 lg:p-10"
+            >
+              <div className="flex items-center justify-between gap-4 border-b border-[#D8D2C6]/15 pb-5 mb-6">
+                <div>
+                  <h3 className="font-editorial text-2xl lg:text-3xl text-white">
+                    Explore Investment Opportunities
+                  </h3>
+                  <p className="text-xs text-[#D8D2C6]/75 mt-1">
+                    Submit your profile for project-specific mandate briefings.
+                  </p>
+                </div>
+                <ShieldCheck className="w-6 h-6 text-[#B9974F] shrink-0" />
+              </div>
+              <InvestorEnquiryForm dark />
+            </div>
+
+            <div className="mt-8 p-5 border border-[#D8D2C6]/15 bg-[#17211E] text-xs text-[#D8D2C6]/70 leading-relaxed">
               <strong>Regulatory &amp; Investment Disclaimer:</strong> Nothing on
               this website constitutes an offer to the public, solicitation of
               deposits, or a guarantee of returns, fixed yields, or assured
