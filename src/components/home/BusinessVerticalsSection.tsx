@@ -6,7 +6,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowRight, Check } from "lucide-react";
-import { BUSINESS_VERTICALS } from "@/lib/data";
+import {
+  BUSINESS_VERTICALS,
+  VIRAJ_PROJECTS_CREDENTIALS,
+} from "@/lib/data";
 import { RevealLines } from "@/components/ui/RevealText";
 
 // Lightweight lazy-loaded Three.js ambient architectural wireframe accent
@@ -263,26 +266,91 @@ export function BusinessVerticalsSection() {
                   transition={{ duration: 0.3, ease: [0.2, 0.8, 0.2, 1] }}
                   className="relative z-10 w-full p-8 sm:p-12 lg:p-14 flex flex-col items-center text-center space-y-6"
                 >
-                  <div className="space-y-3 max-w-lg mx-auto">
-                    <h4 className="font-editorial text-3xl sm:text-4xl text-white leading-tight">
-                      {active.title}
-                    </h4>
-                    <p className="text-sm text-[#D8D2C6]/85 leading-relaxed">
-                      {active.description}
-                    </p>
-                  </div>
+                  {active.slug === "construction-project-management" ? (
+                    <>
+                      <div className="space-y-2 max-w-lg mx-auto">
+                        <p className="text-[11px] uppercase tracking-[0.2em] text-[#B9974F]">
+                          {VIRAJ_PROJECTS_CREDENTIALS.subheading}
+                        </p>
+                        <h4 className="font-editorial text-2xl sm:text-3xl text-white leading-tight">
+                          {VIRAJ_PROJECTS_CREDENTIALS.heading}
+                        </h4>
+                        <p className="text-xs sm:text-sm text-[#D8D2C6]/85 leading-relaxed">
+                          Management-level strategic association with{" "}
+                          <strong className="text-white">Viraj Projects</strong>,
+                          bringing civil contracting and large-scale execution
+                          insight into development underwriting.
+                        </p>
+                      </div>
 
-                  <ul className="space-y-2.5 border-t border-[#D8D2C6]/20 pt-5 w-full max-w-md mx-auto text-left">
-                    {active.details.map((detail) => (
-                      <li
-                        key={detail}
-                        className="flex items-start gap-2.5 text-xs sm:text-sm text-[#F5F2EA]/95"
-                      >
-                        <Check className="w-4 h-4 text-[#B9974F] shrink-0 mt-0.5" />
-                        <span className="leading-snug">{detail}</span>
-                      </li>
-                    ))}
-                  </ul>
+                      <div className="grid grid-cols-2 gap-3 w-full max-w-md mx-auto">
+                        <div className="border border-[#D8D2C6]/25 bg-[#17211E]/70 p-3 text-center">
+                          <p className="font-editorial text-2xl text-white tabular-nums-clean">
+                            {VIRAJ_PROJECTS_CREDENTIALS.established}
+                          </p>
+                          <p className="text-[10px] uppercase tracking-[0.14em] text-[#D8D2C6]/75 mt-0.5">
+                            Viraj Projects Est.
+                          </p>
+                        </div>
+                        <div className="border border-[#D8D2C6]/25 bg-[#17211E]/70 p-3 text-center">
+                          <p className="font-editorial text-2xl text-white tabular-nums-clean">
+                            75+
+                          </p>
+                          <p className="text-[10px] uppercase tracking-[0.14em] text-[#D8D2C6]/75 mt-0.5">
+                            Projects Executed
+                          </p>
+                        </div>
+                      </div>
+
+                      <div className="w-full max-w-md mx-auto divide-y divide-[#D8D2C6]/15 border-y border-[#D8D2C6]/15 text-left">
+                        {VIRAJ_PROJECTS_CREDENTIALS.selectedExamples.map((ex) => (
+                          <div
+                            key={ex.name}
+                            className="py-2 flex items-center justify-between gap-3"
+                          >
+                            <div className="min-w-0">
+                              <p className="font-editorial text-base text-white truncate">
+                                {ex.name}
+                              </p>
+                              <p className="text-[11px] text-[#D8D2C6]/70 truncate">
+                                {ex.sector}
+                              </p>
+                            </div>
+                            <span className="text-[10px] uppercase tracking-[0.1em] text-[#B9974F] border border-[#B9974F]/40 px-2 py-0.5 shrink-0">
+                              {ex.location}
+                            </span>
+                          </div>
+                        ))}
+                      </div>
+
+                      <p className="text-[10.5px] text-[#D8D2C6]/70 leading-relaxed max-w-md mx-auto border-l-2 border-[#B9974F] pl-3 text-left">
+                        {VIRAJ_PROJECTS_CREDENTIALS.disclaimer}
+                      </p>
+                    </>
+                  ) : (
+                    <>
+                      <div className="space-y-3 max-w-lg mx-auto">
+                        <h4 className="font-editorial text-3xl sm:text-4xl text-white leading-tight">
+                          {active.title}
+                        </h4>
+                        <p className="text-sm text-[#D8D2C6]/85 leading-relaxed">
+                          {active.description}
+                        </p>
+                      </div>
+
+                      <ul className="space-y-2.5 border-t border-[#D8D2C6]/20 pt-5 w-full max-w-md mx-auto text-left">
+                        {active.details.map((detail) => (
+                          <li
+                            key={detail}
+                            className="flex items-start gap-2.5 text-xs sm:text-sm text-[#F5F2EA]/95"
+                          >
+                            <Check className="w-4 h-4 text-[#B9974F] shrink-0 mt-0.5" />
+                            <span className="leading-snug">{detail}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </>
+                  )}
 
                   <div className="pt-2">
                     <Link
