@@ -43,8 +43,8 @@ export function Navbar() {
     <header
       className={`fixed top-0 left-0 right-0 z-50 h-[72px] flex items-center transition-colors duration-300 ${
         isSolid
-          ? "bg-[#1E4D42]/96 backdrop-blur-md border-b border-[#D8D2C6]/15 shadow-[0_8px_30px_rgba(0,0,0,0.16)]"
-          : "bg-[#1E4D42]/92 backdrop-blur-md border-b border-[#D8D2C6]/10"
+          ? "bg-[#EFE8DC]/96 backdrop-blur-md border-b border-[#1E4D42]/15 shadow-[0_8px_30px_rgba(30,77,66,0.12)]"
+          : "bg-[#EFE8DC]/92 backdrop-blur-md border-b border-[#1E4D42]/10"
       }`}
     >
       <div className="max-w-[1440px] mx-auto px-5 lg:px-8 xl:px-10 w-full flex items-center justify-between gap-4">
@@ -62,7 +62,7 @@ export function Navbar() {
             priority
             className="h-8 sm:h-9 xl:h-10 w-auto object-contain"
           />
-          <span className="text-[7px] sm:text-[8px] uppercase tracking-[0.12em] text-[#D8D2C6]/85 leading-none mt-1 whitespace-nowrap">
+          <span className="text-[7px] sm:text-[8px] uppercase tracking-[0.12em] text-[#1E4D42]/85 leading-none mt-1 whitespace-nowrap">
             INTEGRATED REAL ESTATE DEVELOPMENT, INVESTMENT
           </span>
         </Link>
@@ -76,7 +76,7 @@ export function Navbar() {
             <Link
               key={item.label}
               href={item.href}
-              className="text-[11px] uppercase tracking-[0.12em] py-2 whitespace-nowrap shrink-0 text-[#F8F5EF]/90 hover:text-[#B9974F] transition-colors"
+              className="text-[11px] font-medium uppercase tracking-[0.12em] py-2 whitespace-nowrap shrink-0 text-[#1E4D42] hover:text-[#B9974F] transition-colors"
             >
               {item.label}
             </Link>
@@ -98,7 +98,7 @@ export function Navbar() {
         <button
           type="button"
           onClick={() => setMobileOpen((prev) => !prev)}
-          className="lg:hidden p-2 text-[#F8F5EF] hover:text-[#B9974F] transition-colors"
+          className="lg:hidden p-2 text-[#1E4D42] hover:text-[#B9974F] transition-colors"
           aria-label={mobileOpen ? "Close menu" : "Open menu"}
         >
           {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -107,17 +107,17 @@ export function Navbar() {
 
       {/* Mobile Drawer */}
       {mobileOpen && (
-        <div className="lg:hidden absolute top-[72px] left-0 right-0 bg-[#1E4D42] border-t border-[#D8D2C6]/15 max-h-[calc(100dvh-72px)] overflow-y-auto shadow-2xl">
+        <div className="lg:hidden absolute top-[72px] left-0 right-0 bg-[#EFE8DC] border-t border-[#1E4D42]/15 max-h-[calc(100dvh-72px)] overflow-y-auto shadow-2xl">
           <div className="px-6 py-6 flex flex-col gap-1">
             {NAV_LINKS.map((item) => (
               <div
                 key={item.label}
-                className="border-b border-[#D8D2C6]/10 py-2"
+                className="border-b border-[#1E4D42]/10 py-2"
               >
                 <Link
                   href={item.href}
                   onClick={() => setMobileOpen(false)}
-                  className="block py-2 text-sm uppercase tracking-[0.12em] text-[#F8F5EF] hover:text-[#B9974F]"
+                  className="block py-2 text-sm font-medium uppercase tracking-[0.12em] text-[#1E4D42] hover:text-[#B9974F]"
                 >
                   {item.label}
                 </Link>
