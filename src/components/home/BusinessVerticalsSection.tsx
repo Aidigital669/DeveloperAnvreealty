@@ -223,7 +223,7 @@ export function BusinessVerticalsSection() {
 
           {/* Right: Sticky Blurred Photo Frame with Overlaid Inner Details */}
           <div className="lg:col-span-6">
-            <div className="lg:sticky lg:top-28 relative min-h-[440px] sm:min-h-[500px] lg:h-[620px] w-full overflow-hidden bg-[#17211E] border border-[#D8D2C6] shadow-[0_30px_70px_-20px_rgba(23,33,30,0.28)] flex flex-col justify-between">
+            <div className="lg:sticky lg:top-28 relative w-full overflow-hidden bg-[#17211E] border border-[#D8D2C6] shadow-[0_30px_70px_-20px_rgba(23,33,30,0.28)]">
               <AnimatePresence mode="wait">
                 <motion.div
                   key={active.slug}
@@ -253,7 +253,7 @@ export function BusinessVerticalsSection() {
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -6 }}
                   transition={{ duration: 0.3, ease: [0.2, 0.8, 0.2, 1] }}
-                  className="relative z-10 p-6 sm:p-9 space-y-5 mt-auto"
+                  className="relative z-10 p-7 sm:p-10 space-y-5"
                 >
                   <div className="space-y-2">
                     <h4 className="font-editorial text-3xl sm:text-4xl text-white leading-tight">
