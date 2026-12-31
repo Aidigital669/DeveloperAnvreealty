@@ -639,7 +639,8 @@ export function HeroSection() {
           className="absolute left-[5vw] right-[5vw] bottom-[6vh] sm:left-[6vw] sm:right-[6vw] sm:bottom-[9vh] md:left-auto md:bottom-auto md:right-[calc(90*var(--u))] md:top-[calc(310*var(--u))] md:w-[calc(600*var(--u))] md:text-right z-20 pointer-events-none [&.on]:pointer-events-auto"
         >
           <p className="hero-fadeup text-[15px] sm:text-[16px] md:text-[max(15px,calc(17*var(--u)))] leading-[1.6] text-[#2A211B]/85 max-w-full sm:max-w-[80vw] md:max-w-[calc(400*var(--u))] md:ml-auto mb-4 sm:mb-5 md:mb-[calc(42*var(--u))]">
-            An integrated real estate development and investment enterprise.
+            To be an integrated real estate development and investment enterprise
+            building wealth together.
           </p>
           <h1 className="font-editorial font-normal text-[clamp(30px,8.5vw,42px)] md:text-[max(36px,calc(68*var(--u)))] leading-[1.06] tracking-[-0.02em]">
             <span className="hero-line block text-[#8B7F74] font-normal">
