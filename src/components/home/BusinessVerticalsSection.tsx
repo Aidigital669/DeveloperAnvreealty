@@ -120,16 +120,8 @@ export function BusinessVerticalsSection() {
         {/* Header Row */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 lg:mb-14 border-b border-[#D8D2C6] pb-8">
           <div className="max-w-2xl space-y-4">
-            <p className="text-xs uppercase tracking-[0.24em] text-[#B9974F]">
-              Institutional Perspective • Core Mandates
-            </p>
             <RevealLines
-              lines={[
-                "Beyond Conventional",
-                <span key="l2" className="text-[#77776E]">
-                  Business Verticals
-                </span>,
-              ]}
+              lines={["Business Verticals"]}
               className="font-editorial text-4xl lg:text-5xl text-[#17211E] leading-[1.08]"
             />
             <p className="text-sm sm:text-base text-[#242824]/85 leading-relaxed max-w-xl">
