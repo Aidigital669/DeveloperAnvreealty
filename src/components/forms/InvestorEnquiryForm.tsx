@@ -13,10 +13,10 @@ const INVESTOR_CATEGORIES = [
 ];
 
 const INDICATIVE_RANGES = [
-  "Indicative Segment: â‚¹25 Lakhs â€“ â‚¹50 Lakhs",
-  "Indicative Segment: â‚¹50 Lakhs â€“ â‚¹1 Crore",
-  "Indicative Segment: â‚¹1 Crore â€“ â‚¹5 Crore",
-  "Indicative Segment: â‚¹5 Crore+",
+  "Indicative Segment: ₹25 Lakhs – ₹50 Lakhs",
+  "Indicative Segment: ₹50 Lakhs – ₹1 Crore",
+  "Indicative Segment: ₹1 Crore – ₹5 Crore",
+  "Indicative Segment: ₹5 Crore+",
   "To Be Discussed Upon Mandate",
 ];
 
@@ -32,9 +32,9 @@ const INVESTMENT_CATEGORIES = [
 ];
 
 const HORIZONS = [
-  "12 â€“ 24 Months",
-  "24 â€“ 36 Months",
-  "3 â€“ 5 Years",
+  "12 – 24 Months",
+  "24 – 36 Months",
+  "3 – 5 Years",
   "5+ Years (Long-Term Asset Holding)",
 ];
 

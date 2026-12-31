@@ -8,27 +8,27 @@ import { RevealLines, RevealFade } from "@/components/ui/RevealText";
 const STAGE_IMAGES = [
   {
     src: "/images/project-plotting.jpg",
-    caption1: "STAGE 01 â€¢ ACQUIRE",
+    caption1: "STAGE 01 • ACQUIRE",
     caption2: "Land Sourcing & Diligence",
   },
   {
     src: "/images/investor-corridor.jpg",
-    caption1: "STAGE 02 â€¢ INVEST",
+    caption1: "STAGE 02 • INVEST",
     caption2: "Structured Capital Deployment",
   },
   {
     src: "/images/hero-architecture.jpg",
-    caption1: "STAGE 03 â€¢ DEVELOP",
+    caption1: "STAGE 03 • DEVELOP",
     caption2: "Engineering & Construction",
   },
   {
     src: "/images/project-commercial.jpg",
-    caption1: "STAGE 04 â€¢ AGGREGATE",
+    caption1: "STAGE 04 • AGGREGATE",
     caption2: "Bulk & Barter Inventory",
   },
   {
     src: "/images/about-architecture.jpg",
-    caption1: "STAGE 05 â€¢ MONETISE",
+    caption1: "STAGE 05 • MONETISE",
     caption2: "Value Realisation & Exit",
   },
 ];
@@ -120,7 +120,7 @@ export function LifecycleSection() {
         </div>
         <RevealFade delay={0.1}>
           <p className="text-sm text-[#D8D2C6]/75 max-w-sm leading-relaxed">
-            ACQUIRE â†’ INVEST â†’ DEVELOP â†’ AGGREGATE â†’ MONETISE. Every stage is
+            ACQUIRE → INVEST → DEVELOP → AGGREGATE → MONETISE. Every stage is
             governed under one integrated enterprise.
           </p>
         </RevealFade>

@@ -189,7 +189,7 @@ export function AdminDashboardClient({
                 required
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
-                placeholder="â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢"
+                placeholder="••••••••"
                 className="w-full bg-[#1E4D42] border border-[#D8D2C6]/25 px-4 py-3 text-sm text-white focus:outline-none focus:border-[#B9974F]"
               />
             </div>
@@ -242,7 +242,7 @@ export function AdminDashboardClient({
           <div className="pb-6 border-b border-[#D8D2C6]/15 mb-6">
             <p className="font-editorial text-2xl text-white">ANV REEALTY</p>
             <p className="text-[10px] uppercase tracking-[0.2em] text-[#B9974F] mt-1">
-              {user.role} â€¢ {user.email}
+              {user.role} • {user.email}
             </p>
           </div>
           <nav className="space-y-1">

@@ -21,16 +21,16 @@ export default function HomePage() {
   return (
     <>
       <GlobalScrollChoreography />
-      {/* SECTION 1 â€” HERO */}
+      {/* SECTION 1 — HERO */}
       <HeroSection />
 
-      {/* SECTION 2 â€” CAPABILITIES & BUSINESS VERTICALS */}
+      {/* SECTION 2 — CAPABILITIES & BUSINESS VERTICALS */}
       <BusinessVerticalsSection />
 
       {/* PINNED 3D HORIZONTAL PROJECT GALLERY */}
       <PinnedGallerySection />
 
-      {/* SECTION 11 â€” ANV INVESTOR CORRIDOR */}
+      {/* SECTION 11 — ANV INVESTOR CORRIDOR */}
       <section
         id="investor-corridor"
         className="py-16 sm:py-24 lg:py-32 bg-[#1E4D42] text-[#F8F5EF]"
@@ -129,7 +129,7 @@ export default function HomePage() {
       {/* FULL-WIDTH PARALLAX PHOTO BAND */}
       <ParallaxBandSection />
 
-      {/* SECTION 14 â€” CONTACT */}
+      {/* SECTION 14 — CONTACT */}
       <section id="contact" className="py-24 lg:py-32 bg-[#F8F5EF]">
         <div className="max-w-[1440px] mx-auto px-6 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12">
           <div data-anim="from-left" className="lg:col-span-5 space-y-8">
@@ -195,7 +195,7 @@ export default function HomePage() {
             {/* Embedded Pune Office Map */}
             <div className="border border-[#D8D2C6] bg-white h-56 overflow-hidden">
               <iframe
-                title="ANV REEALTY Office Location â€” Sadhu Vaswani Chowk, Pune"
+                title="ANV REEALTY Office Location — Sadhu Vaswani Chowk, Pune"
                 src="https://www.google.com/maps?q=Bramha+Boulevard+Towers+Sadhu+Vaswani+Chowk+Pune&output=embed"
                 className="w-full h-full border-0 grayscale contrast-95"
                 loading="lazy"

@@ -170,7 +170,7 @@ export function PortfolioShowcase({
               <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[#D8D2C6] pb-5">
                 <div>
                   <p className="text-[11px] uppercase tracking-[0.2em] text-[#B9974F]">
-                    {selectedProject.category} â€¢ {selectedProject.location}
+                    {selectedProject.category} ⬢ {selectedProject.location}
                   </p>
                   <h3 className="font-editorial text-3xl sm:text-4xl text-[#1E4D42] mt-1">
                     {selectedProject.name}

@@ -94,7 +94,7 @@ export function ParallaxBandSection() {
             className="md:absolute md:right-[calc(100*var(--u))] md:bottom-[calc(86*var(--u))] md:text-right md:z-10 text-[#F2EEE8]"
           >
             <b className="block font-medium text-[22px] sm:text-[26px] md:text-[calc(40*var(--u))] leading-none tabular-nums-clean">
-              Pune â€¢ Maharashtra
+              Pune ⬢ Maharashtra
             </b>
             <span className="block mt-2 text-[10.5px] uppercase tracking-[0.26em] opacity-75">
               Integrated Development &amp; Investment

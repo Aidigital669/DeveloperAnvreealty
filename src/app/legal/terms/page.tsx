@@ -25,9 +25,9 @@ export default function TermsPage() {
           1. Project Information &amp; Verification
         </h2>
         <p>
-          Project scales, configurations, and statusesâ€”especially mandates
+          Project scales, configurations, and statuses—especially mandates
           marked as &ldquo;To be confirmed&rdquo; or &ldquo;Subject to
-          confirmation&rdquo;â€”are subject to statutory approvals, formal
+          confirmation&rdquo;—are subject to statutory approvals, formal
           documentation, and direct verification with ANV REEALTY.
         </p>
         <h2 className="font-editorial text-2xl text-[#1E4D42] pt-4">

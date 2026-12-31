@@ -175,7 +175,7 @@ export function Footer() {
         {/* Bottom Legal Bar */}
         <div className="pt-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4 text-xs text-[#D8D2C6]/65">
           <p>
-            Â© {new Date().getFullYear()} {COMPANY_INFO.name}. All rights reserved.{" "}
+            © {new Date().getFullYear()} {COMPANY_INFO.name}. All rights reserved.{" "}
             <span className="hidden sm:inline">
               | {COMPANY_INFO.descriptor}
             </span>
