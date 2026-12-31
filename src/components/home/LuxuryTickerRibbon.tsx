@@ -15,7 +15,7 @@ export function LuxuryTickerRibbon() {
   if (pathname.startsWith("/admin")) return null;
 
   return (
-    <div className="fixed bottom-0 left-0 right-0 z-40 w-full overflow-hidden bg-[#163B32] border-t border-[#B9974F]/30 py-2.5 select-none group">
+    <div className="fixed bottom-0 left-0 right-0 z-40 w-full overflow-hidden bg-black border-t border-zinc-800 py-2.5 select-none group">
       <div className="flex w-max animate-[marquee_36s_linear_infinite] group-hover:[animation-play-state:paused]">
         {[0, 1].map((dup) => (
           <div key={dup} className="flex items-center shrink-0">
