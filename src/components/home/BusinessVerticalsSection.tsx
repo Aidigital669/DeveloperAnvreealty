@@ -9,6 +9,7 @@ import { ArrowRight, Check } from "lucide-react";
 import {
   BUSINESS_VERTICALS,
   VIRAJ_PROJECTS_CREDENTIALS,
+  type BusinessVerticalItem,
 } from "@/lib/data";
 import { RevealLines } from "@/components/ui/RevealText";
 
@@ -208,7 +209,7 @@ export function BusinessVerticalsSection() {
                         transition={{ duration: 0.32, ease: [0.2, 0.8, 0.2, 1] }}
                         className="overflow-hidden"
                       >
-                        <div className="pl-10 pt-3 pr-6 space-y-2.5">
+                        <div className="pl-0 sm:pl-10 pt-3 pr-0 sm:pr-6 space-y-2.5">
                           <p className="text-[11px] uppercase tracking-[0.18em] text-[#B9974F]">
                             {vertical.subtitle}
                           </p>
@@ -223,6 +224,14 @@ export function BusinessVerticalsSection() {
                             <span>Enquire Now</span>
                             <ArrowRight className="w-3.5 h-3.5" />
                           </Link>
+
+                          {/* Mobile downward detail card */}
+                          <div
+                            className="lg:hidden pt-3"
+                            onClick={(e) => e.stopPropagation()}
+                          >
+                            <VerticalDetailsCard vertical={vertical} mobile />
+                          </div>
                         </div>
                       </motion.div>
                     )}
@@ -232,145 +241,167 @@ export function BusinessVerticalsSection() {
             })}
           </div>
 
-          {/* Right: Sticky Blurred Photo Frame with Centered Overlaid Inner Details */}
-          <div className="lg:col-span-6">
-            <div className="lg:sticky lg:top-24 relative min-h-[460px] sm:min-h-[520px] lg:min-h-[560px] w-full overflow-hidden bg-[#1E4D42] border border-[#D8D2C6] shadow-[0_30px_70px_-20px_rgba(23,33,30,0.28)] flex items-center justify-center">
-              <AnimatePresence mode="wait">
-                <motion.div
-                  key={active.slug}
-                  initial={{ opacity: 0, scale: 1.08 }}
-                  animate={{ opacity: 1, scale: 1.04 }}
-                  exit={{ opacity: 0 }}
-                  transition={{ duration: 0.5, ease: [0.2, 0.8, 0.2, 1] }}
-                  className="absolute inset-0"
-                >
-                  <Image
-                    src={active.imageUrl}
-                    alt={active.title}
-                    fill
-                    sizes="(max-width: 1024px) 100vw, 50vw"
-                    className="object-cover blur-[5px] scale-105"
-                  />
-                  <div className="absolute inset-0 bg-[#1E4D42]/65" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#1E4D42] via-[#1E4D42]/75 to-[#1E4D42]/45" />
-                </motion.div>
-              </AnimatePresence>
-
-              {/* Overlaid Inner Page Details */}
-              <AnimatePresence mode="wait">
-                <motion.div
-                  key={active.slug}
-                  initial={{ opacity: 0, y: 10 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0, y: -6 }}
-                  transition={{ duration: 0.3, ease: [0.2, 0.8, 0.2, 1] }}
-                  className={`relative z-10 w-full flex flex-col items-center text-center ${
-                    active.slug === "construction-project-management"
-                      ? "p-6 sm:p-8 lg:p-9 space-y-3.5"
-                      : "p-8 sm:p-12 lg:p-14 space-y-6"
-                  }`}
-                >
-                  {active.slug === "construction-project-management" ? (
-                    <>
-                      <div className="space-y-1.5 max-w-lg mx-auto">
-                        <p className="text-[10.5px] uppercase tracking-[0.2em] text-[#B9974F]">
-                          {VIRAJ_PROJECTS_CREDENTIALS.subheading}
-                        </p>
-                        <h4 className="font-editorial text-2xl sm:text-[28px] text-white leading-tight">
-                          {VIRAJ_PROJECTS_CREDENTIALS.heading}
-                        </h4>
-                        <p className="text-xs text-[#D8D2C6]/85 leading-relaxed">
-                          Management-level strategic association with{" "}
-                          <strong className="text-white">Viraj Projects</strong>,
-                          bringing civil contracting and large-scale execution
-                          insight into development underwriting.
-                        </p>
-                      </div>
-
-                      <div className="grid grid-cols-2 gap-2.5 w-full max-w-lg mx-auto">
-                        <div className="border border-[#D8D2C6]/25 bg-[#1E4D42]/70 py-2 px-3 text-center">
-                          <p className="font-editorial text-xl sm:text-2xl text-white tabular-nums-clean leading-none">
-                            {VIRAJ_PROJECTS_CREDENTIALS.established}
-                          </p>
-                          <p className="text-[9.5px] uppercase tracking-[0.14em] text-[#D8D2C6]/75 mt-1">
-                            Viraj Projects Est.
-                          </p>
-                        </div>
-                        <div className="border border-[#D8D2C6]/25 bg-[#1E4D42]/70 py-2 px-3 text-center">
-                          <p className="font-editorial text-xl sm:text-2xl text-white tabular-nums-clean leading-none">
-                            75+
-                          </p>
-                          <p className="text-[9.5px] uppercase tracking-[0.14em] text-[#D8D2C6]/75 mt-1">
-                            Projects Executed
-                          </p>
-                        </div>
-                      </div>
-
-                      <div className="w-full max-w-lg mx-auto divide-y divide-[#D8D2C6]/15 border-y border-[#D8D2C6]/15 text-left">
-                        {VIRAJ_PROJECTS_CREDENTIALS.selectedExamples.map((ex) => (
-                          <div
-                            key={ex.name}
-                            className="py-1.5 flex items-center justify-between gap-3"
-                          >
-                            <div className="min-w-0">
-                              <p className="font-editorial text-sm sm:text-[15px] text-white leading-snug">
-                                {ex.name}
-                              </p>
-                              <p className="text-[10.5px] text-[#D8D2C6]/70">
-                                {ex.sector}
-                              </p>
-                            </div>
-                            <span className="text-[9.5px] uppercase tracking-[0.1em] text-[#B9974F] border border-[#B9974F]/40 px-2 py-0.5 shrink-0">
-                              {ex.location}
-                            </span>
-                          </div>
-                        ))}
-                      </div>
-
-                      <p className="text-[10px] text-[#D8D2C6]/70 leading-relaxed max-w-lg mx-auto border-l-2 border-[#B9974F] pl-3 text-left">
-                        {VIRAJ_PROJECTS_CREDENTIALS.disclaimer}
-                      </p>
-                    </>
-                  ) : (
-                    <>
-                      <div className="space-y-3 max-w-lg mx-auto">
-                        <h4 className="font-editorial text-3xl sm:text-4xl text-white leading-tight">
-                          {active.title}
-                        </h4>
-                        <p className="text-sm text-[#D8D2C6]/85 leading-relaxed">
-                          {active.description}
-                        </p>
-                      </div>
-
-                      <ul className="space-y-2.5 border-t border-[#D8D2C6]/20 pt-5 w-full max-w-md mx-auto text-left">
-                        {active.details.map((detail) => (
-                          <li
-                            key={detail}
-                            className="flex items-start gap-2.5 text-xs sm:text-sm text-[#F8F5EF]/95"
-                          >
-                            <Check className="w-4 h-4 text-[#B9974F] shrink-0 mt-0.5" />
-                            <span className="leading-snug">{detail}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    </>
-                  )}
-
-                  <div className="pt-2">
-                    <Link
-                      href="#contact"
-                      className="inline-flex items-center gap-2 px-6 py-3.5 bg-[#B9974F] text-[#1E4D42] text-xs font-semibold uppercase tracking-[0.14em] hover:bg-[#A4843F] transition-colors"
-                    >
-                      Enquire About This Vertical
-                      <ArrowRight className="w-4 h-4" />
-                    </Link>
-                  </div>
-                </motion.div>
-              </AnimatePresence>
+          {/* Right (Desktop): Sticky Blurred Photo Frame with Centered Overlaid Inner Details */}
+          <div className="hidden lg:block lg:col-span-6">
+            <div className="lg:sticky lg:top-24">
+              <VerticalDetailsCard vertical={active} />
             </div>
           </div>
         </div>
       </div>
     </section>
+  );
+}
+
+function VerticalDetailsCard({
+  vertical,
+  mobile = false,
+}: {
+  vertical: BusinessVerticalItem;
+  mobile?: boolean;
+}) {
+  const isViraj = vertical.slug === "construction-project-management";
+
+  return (
+    <div
+      className={`relative w-full overflow-hidden bg-[#1E4D42] border border-[#D8D2C6] shadow-[0_30px_70px_-20px_rgba(23,33,30,0.28)] flex items-center justify-center ${
+        mobile ? "min-h-[340px]" : "min-h-[560px]"
+      }`}
+    >
+      <AnimatePresence mode="wait">
+        <motion.div
+          key={vertical.slug}
+          initial={{ opacity: 0, scale: 1.08 }}
+          animate={{ opacity: 1, scale: 1.04 }}
+          exit={{ opacity: 0 }}
+          transition={{ duration: 0.5, ease: [0.2, 0.8, 0.2, 1] }}
+          className="absolute inset-0"
+        >
+          <Image
+            src={vertical.imageUrl}
+            alt={vertical.title}
+            fill
+            sizes="(max-width: 1024px) 100vw, 50vw"
+            className="object-cover blur-[5px] scale-105"
+          />
+          <div className="absolute inset-0 bg-[#1E4D42]/65" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#1E4D42] via-[#1E4D42]/75 to-[#1E4D42]/45" />
+        </motion.div>
+      </AnimatePresence>
+
+      {/* Overlaid Inner Page Details */}
+      <AnimatePresence mode="wait">
+        <motion.div
+          key={vertical.slug}
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={{ opacity: 0, y: -6 }}
+          transition={{ duration: 0.3, ease: [0.2, 0.8, 0.2, 1] }}
+          className={`relative z-10 w-full flex flex-col items-center text-center ${
+            isViraj
+              ? "p-6 sm:p-8 lg:p-9 space-y-3.5"
+              : mobile
+              ? "p-6 sm:p-8 space-y-5"
+              : "p-8 sm:p-12 lg:p-14 space-y-6"
+          }`}
+        >
+          {isViraj ? (
+            <>
+              <div className="space-y-1.5 max-w-lg mx-auto">
+                <p className="text-[10.5px] uppercase tracking-[0.2em] text-[#B9974F]">
+                  {VIRAJ_PROJECTS_CREDENTIALS.subheading}
+                </p>
+                <h4 className="font-editorial text-2xl sm:text-[28px] text-white leading-tight">
+                  {VIRAJ_PROJECTS_CREDENTIALS.heading}
+                </h4>
+                <p className="text-xs text-[#D8D2C6]/85 leading-relaxed">
+                  Management-level strategic association with{" "}
+                  <strong className="text-white">Viraj Projects</strong>,
+                  bringing civil contracting and large-scale execution insight
+                  into development underwriting.
+                </p>
+              </div>
+
+              <div className="grid grid-cols-2 gap-2.5 w-full max-w-lg mx-auto">
+                <div className="border border-[#D8D2C6]/25 bg-[#1E4D42]/70 py-2 px-3 text-center">
+                  <p className="font-editorial text-xl sm:text-2xl text-white tabular-nums-clean leading-none">
+                    {VIRAJ_PROJECTS_CREDENTIALS.established}
+                  </p>
+                  <p className="text-[9.5px] uppercase tracking-[0.14em] text-[#D8D2C6]/75 mt-1">
+                    Viraj Projects Est.
+                  </p>
+                </div>
+                <div className="border border-[#D8D2C6]/25 bg-[#1E4D42]/70 py-2 px-3 text-center">
+                  <p className="font-editorial text-xl sm:text-2xl text-white tabular-nums-clean leading-none">
+                    75+
+                  </p>
+                  <p className="text-[9.5px] uppercase tracking-[0.14em] text-[#D8D2C6]/75 mt-1">
+                    Projects Executed
+                  </p>
+                </div>
+              </div>
+
+              <div className="w-full max-w-lg mx-auto divide-y divide-[#D8D2C6]/15 border-y border-[#D8D2C6]/15 text-left">
+                {VIRAJ_PROJECTS_CREDENTIALS.selectedExamples.map((ex) => (
+                  <div
+                    key={ex.name}
+                    className="py-1.5 flex items-center justify-between gap-3"
+                  >
+                    <div className="min-w-0">
+                      <p className="font-editorial text-sm sm:text-[15px] text-white leading-snug">
+                        {ex.name}
+                      </p>
+                      <p className="text-[10.5px] text-[#D8D2C6]/70">
+                        {ex.sector}
+                      </p>
+                    </div>
+                    <span className="text-[9.5px] uppercase tracking-[0.1em] text-[#B9974F] border border-[#B9974F]/40 px-2 py-0.5 shrink-0">
+                      {ex.location}
+                    </span>
+                  </div>
+                ))}
+              </div>
+
+              <p className="text-[10px] text-[#D8D2C6]/70 leading-relaxed max-w-lg mx-auto border-l-2 border-[#B9974F] pl-3 text-left">
+                {VIRAJ_PROJECTS_CREDENTIALS.disclaimer}
+              </p>
+            </>
+          ) : (
+            <>
+              <div className="space-y-3 max-w-lg mx-auto">
+                <h4 className="font-editorial text-2xl sm:text-3xl lg:text-4xl text-white leading-tight">
+                  {vertical.title}
+                </h4>
+                <p className="text-xs sm:text-sm text-[#D8D2C6]/85 leading-relaxed">
+                  {vertical.description}
+                </p>
+              </div>
+
+              <ul className="space-y-2.5 border-t border-[#D8D2C6]/20 pt-5 w-full max-w-md mx-auto text-left">
+                {vertical.details.map((detail) => (
+                  <li
+                    key={detail}
+                    className="flex items-start gap-2.5 text-xs sm:text-sm text-[#F8F5EF]/95"
+                  >
+                    <Check className="w-4 h-4 text-[#B9974F] shrink-0 mt-0.5" />
+                    <span className="leading-snug">{detail}</span>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
+
+          <div className="pt-2">
+            <Link
+              href="#contact"
+              className="inline-flex items-center gap-2 px-6 py-3.5 bg-[#B9974F] text-[#1E4D42] text-xs font-semibold uppercase tracking-[0.14em] hover:bg-[#A4843F] transition-colors"
+            >
+              Enquire About This Vertical
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
+        </motion.div>
+      </AnimatePresence>
+    </div>
   );
 }
