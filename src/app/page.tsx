@@ -18,7 +18,6 @@ import { ContactEnquiryForm } from "@/components/forms/ContactEnquiryForm";
 import {
   COMPANY_INFO,
   INVESTOR_CORRIDOR_JOURNEY,
-  VIRAJ_PROJECTS_CREDENTIALS,
 } from "@/lib/data";
 
 export default function HomePage() {
@@ -33,81 +32,6 @@ export default function HomePage() {
 
       {/* PINNED 3D HORIZONTAL PROJECT GALLERY */}
       <PinnedGallerySection />
-
-      {/* STRATEGIC ASSOCIATION WITH VIRAJ PROJECTS */}
-      <section className="py-24 lg:py-32 bg-[#F5F2EA]">
-        <div className="max-w-[1440px] mx-auto px-6 lg:px-12">
-          <div className="border border-[#D8D2C6] bg-white p-8 lg:p-14">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
-              <div data-anim="from-left" className="lg:col-span-5 space-y-5">
-                <p className="text-xs uppercase tracking-[0.24em] text-[#B9974F]">
-                  {VIRAJ_PROJECTS_CREDENTIALS.subheading}
-                </p>
-                <h2 className="font-editorial text-4xl lg:text-5xl text-[#17211E] leading-[1.1]">
-                  {VIRAJ_PROJECTS_CREDENTIALS.heading}
-                </h2>
-                <p className="text-sm text-[#77776E] leading-relaxed">
-                  ANV REEALTY benefits from a management-level strategic
-                  association with <strong>Viraj Projects</strong>, bringing
-                  decades of civil contracting and large-scale execution insight
-                  into development underwriting.
-                </p>
-
-                <div className="grid grid-cols-2 gap-4 pt-3">
-                  <div className="border border-[#D8D2C6] p-4 bg-[#F5F2EA]">
-                    <p className="font-editorial text-3xl text-[#17211E] tabular-nums-clean">
-                      {VIRAJ_PROJECTS_CREDENTIALS.established}
-                    </p>
-                    <p className="text-[11px] uppercase tracking-[0.14em] text-[#77776E] mt-1">
-                      Viraj Projects Established
-                    </p>
-                  </div>
-                  <div className="border border-[#D8D2C6] p-4 bg-[#F5F2EA]">
-                    <p className="font-editorial text-3xl text-[#17211E] tabular-nums-clean">
-                      75+
-                    </p>
-                    <p className="text-[11px] uppercase tracking-[0.14em] text-[#77776E] mt-1">
-                      Projects Executed
-                    </p>
-                  </div>
-                </div>
-
-                <p className="text-xs text-[#77776E] leading-relaxed border-l-2 border-[#B9974F] pl-4">
-                  {VIRAJ_PROJECTS_CREDENTIALS.disclaimer}
-                </p>
-              </div>
-
-              <div data-anim="from-right" className="lg:col-span-7">
-                <p className="text-xs uppercase tracking-[0.18em] text-[#77776E] mb-4">
-                  Selected Examples from Viraj Projects&apos; Execution
-                  Portfolio
-                </p>
-                <div
-                  data-anim="stagger-grid"
-                  className="divide-y divide-[#D8D2C6] border-y border-[#D8D2C6]"
-                >
-                  {VIRAJ_PROJECTS_CREDENTIALS.selectedExamples.map((ex) => (
-                    <div
-                      key={ex.name}
-                      className="py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2"
-                    >
-                      <div>
-                        <p className="font-editorial text-xl text-[#17211E]">
-                          {ex.name}
-                        </p>
-                        <p className="text-xs text-[#77776E]">{ex.sector}</p>
-                      </div>
-                      <span className="text-xs uppercase tracking-[0.12em] text-[#17211E] bg-[#F5F2EA] px-3 py-1 border border-[#D8D2C6] self-start sm:self-center">
-                        {ex.location}
-                      </span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
 
       {/* SECTION 11 — ANV INVESTOR CORRIDOR */}
       <section
