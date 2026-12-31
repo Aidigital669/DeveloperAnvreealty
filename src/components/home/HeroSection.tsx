@@ -636,11 +636,19 @@ export function HeroSection() {
         {/* Copy B (shown on right as the developed commercial tower glides left) */}
         <div
           ref={copyBRef}
-          className="absolute left-[5vw] right-[5vw] bottom-[6vh] sm:left-[6vw] sm:right-[6vw] sm:bottom-[9vh] md:left-auto md:bottom-auto md:right-[calc(90*var(--u))] md:top-[calc(330*var(--u))] md:w-[calc(560*var(--u))] md:text-right z-20 pointer-events-none [&.on]:pointer-events-auto"
+          className="absolute left-[5vw] right-[5vw] bottom-[6vh] sm:left-[6vw] sm:right-[6vw] sm:bottom-[9vh] md:left-auto md:bottom-auto md:right-[calc(90*var(--u))] md:top-[calc(310*var(--u))] md:w-[calc(600*var(--u))] md:text-right z-20 pointer-events-none [&.on]:pointer-events-auto"
         >
-          <p className="hero-fadeup font-editorial text-[clamp(24px,5.5vw,36px)] md:text-[max(26px,calc(38*var(--u)))] leading-[1.22] font-medium text-[#1E4D42] max-w-full sm:max-w-[80vw] md:max-w-[calc(520*var(--u))] md:ml-auto">
+          <p className="hero-fadeup text-[15px] sm:text-[16px] md:text-[max(15px,calc(17*var(--u)))] leading-[1.6] text-[#2A211B]/85 max-w-full sm:max-w-[80vw] md:max-w-[calc(400*var(--u))] md:ml-auto mb-4 sm:mb-5 md:mb-[calc(42*var(--u))]">
             An integrated real estate development and investment enterprise.
           </p>
+          <h1 className="font-editorial font-normal text-[clamp(30px,8.5vw,42px)] md:text-[max(36px,calc(68*var(--u)))] leading-[1.06] tracking-[-0.02em]">
+            <span className="hero-line block text-[#8B7F74] font-normal">
+              {splitChars("— Building Wealth")}
+            </span>
+            <span className="hero-line block text-[#1E4D42] font-medium">
+              {splitChars("Together.")}
+            </span>
+          </h1>
 
           <div className="hero-fadeup mt-5 sm:mt-7 md:mt-[calc(34*var(--u))] flex flex-wrap items-center md:justify-end gap-3 sm:gap-4 md:gap-[calc(22*var(--u))] text-[13px] md:text-[calc(13.5*var(--u))]">
             <Link
