@@ -221,9 +221,9 @@ export function BusinessVerticalsSection() {
             })}
           </div>
 
-          {/* Right: Sticky Blurred Photo Frame with Overlaid Inner Details */}
+          {/* Right: Sticky Blurred Photo Frame with Centered Overlaid Inner Details */}
           <div className="lg:col-span-6">
-            <div className="lg:sticky lg:top-28 relative w-full overflow-hidden bg-[#17211E] border border-[#D8D2C6] shadow-[0_30px_70px_-20px_rgba(23,33,30,0.28)]">
+            <div className="lg:sticky lg:top-28 relative min-h-[460px] sm:min-h-[520px] lg:min-h-[580px] w-full overflow-hidden bg-[#17211E] border border-[#D8D2C6] shadow-[0_30px_70px_-20px_rgba(23,33,30,0.28)] flex items-center justify-center">
               <AnimatePresence mode="wait">
                 <motion.div
                   key={active.slug}
@@ -253,18 +253,18 @@ export function BusinessVerticalsSection() {
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -6 }}
                   transition={{ duration: 0.3, ease: [0.2, 0.8, 0.2, 1] }}
-                  className="relative z-10 p-7 sm:p-10 space-y-5"
+                  className="relative z-10 w-full p-8 sm:p-12 lg:p-14 flex flex-col items-center text-center space-y-6"
                 >
-                  <div className="space-y-2">
+                  <div className="space-y-3 max-w-lg mx-auto">
                     <h4 className="font-editorial text-3xl sm:text-4xl text-white leading-tight">
                       {active.title}
                     </h4>
-                    <p className="text-sm text-[#D8D2C6]/85 leading-relaxed max-w-lg">
+                    <p className="text-sm text-[#D8D2C6]/85 leading-relaxed">
                       {active.description}
                     </p>
                   </div>
 
-                  <ul className="space-y-2.5 border-t border-[#D8D2C6]/20 pt-4">
+                  <ul className="space-y-2.5 border-t border-[#D8D2C6]/20 pt-5 w-full max-w-md mx-auto text-left">
                     {active.details.map((detail) => (
                       <li
                         key={detail}
@@ -279,7 +279,7 @@ export function BusinessVerticalsSection() {
                   <div className="pt-2">
                     <Link
                       href="#contact"
-                      className="inline-flex items-center gap-2 px-5 py-3 bg-[#B9974F] text-[#17211E] text-xs font-semibold uppercase tracking-[0.14em] hover:bg-[#cbb06e] transition-colors"
+                      className="inline-flex items-center gap-2 px-6 py-3.5 bg-[#B9974F] text-[#17211E] text-xs font-semibold uppercase tracking-[0.14em] hover:bg-[#cbb06e] transition-colors"
                     >
                       Enquire About This Vertical
                       <ArrowRight className="w-4 h-4" />
