@@ -8,6 +8,7 @@ import {
 import { HeroSection } from "@/components/home/HeroSection";
 import { BusinessVerticalsSection } from "@/components/home/BusinessVerticalsSection";
 import { PinnedGallerySection } from "@/components/home/PinnedGallerySection";
+import { InvestmentFaqSection } from "@/components/home/InvestmentFaqSection";
 import { ParallaxBandSection } from "@/components/home/ParallaxBandSection";
 import { GlobalScrollChoreography } from "@/components/animations/GlobalScrollChoreography";
 import { InvestorEnquiryForm } from "@/components/forms/InvestorEnquiryForm";
@@ -125,6 +126,9 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* INVESTMENT FAQ */}
+      <InvestmentFaqSection />
 
       {/* FULL-WIDTH PARALLAX PHOTO BAND */}
       <ParallaxBandSection />
