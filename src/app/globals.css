@@ -43,10 +43,14 @@
 html {
   background-color: var(--anv-ivory);
   color: var(--anv-text);
-  scroll-behavior: auto;
+  scroll-behavior: smooth;
   max-width: 100%;
   overflow-x: clip;
   -webkit-text-size-adjust: 100%;
+}
+
+section[id] {
+  scroll-margin-top: 72px;
 }
 
 body {

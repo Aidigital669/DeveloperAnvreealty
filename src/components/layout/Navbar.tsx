@@ -11,6 +11,7 @@ const NAV_LINKS = [
   { label: "Business Verticals", href: "/#capabilities" },
   { label: "Projects", href: "/#gallery" },
   { label: "Investor Corridor", href: "/#investor-corridor" },
+  { label: "FAQ", href: "/#faq" },
   { label: "Contact", href: "/#contact" },
 ];
 

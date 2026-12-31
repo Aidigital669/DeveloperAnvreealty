@@ -134,8 +134,8 @@ export default function HomePage() {
       <ParallaxBandSection />
 
       {/* SECTION 14 — CONTACT */}
-      <section id="contact" className="py-24 lg:py-32 bg-[#F8F5EF]">
-        <div className="max-w-[1440px] mx-auto px-6 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12">
+      <section id="contact" className="py-16 sm:py-24 lg:py-32 bg-[#F8F5EF]">
+        <div className="max-w-[1440px] mx-auto px-5 sm:px-6 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
           <div data-anim="from-left" className="lg:col-span-5 space-y-8">
             <div>
               <p className="text-xs uppercase tracking-[0.24em] text-[#B9974F] mb-3">
