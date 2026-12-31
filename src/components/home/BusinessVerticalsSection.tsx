@@ -205,13 +205,21 @@ export function BusinessVerticalsSection() {
                         transition={{ duration: 0.32, ease: [0.2, 0.8, 0.2, 1] }}
                         className="overflow-hidden"
                       >
-                        <div className="pl-10 pt-3 pr-6 space-y-2">
+                        <div className="pl-10 pt-3 pr-6 space-y-2.5">
                           <p className="text-[11px] uppercase tracking-[0.18em] text-[#B9974F]">
                             {vertical.subtitle}
                           </p>
                           <p className="text-sm text-[#77776E] leading-relaxed">
                             {vertical.description}
                           </p>
+                          <Link
+                            href="#contact"
+                            onClick={(e) => e.stopPropagation()}
+                            className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#17211E] hover:text-[#B9974F] pt-1 transition-colors"
+                          >
+                            <span>Enquire Now</span>
+                            <ArrowRight className="w-3.5 h-3.5" />
+                          </Link>
                         </div>
                       </motion.div>
                     )}
